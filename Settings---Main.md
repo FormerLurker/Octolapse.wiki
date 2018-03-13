@@ -8,8 +8,11 @@ The main settings tab allows you to do the following:
 <details>
 	<summary>click to see the tab</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_main.png|alt=The main settings tab]]
-        You can get to the main settings by opening the Octolapse [settings](https://github.com/FormerLurker/Octolapse/wiki/Settings) and clicking on the 'Main' tab. </details>
-
+        <br/>
+        <p>You can get to the main settings tab by opening the Octolapse <a href="https://github.com/FormerLurker/Octolapse/wiki/Settings">settings</a> 
+and clicking on the 'Main' tab.
+        </p>
+</details>
 <details>
 	<summary>click to see the main settings</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_main.png|alt=The main settings tab]]

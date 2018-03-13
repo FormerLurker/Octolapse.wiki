@@ -1,1 +1,2 @@
 # Octolapse Settings - Rendering 
+These profiles determine how your series of snapshots will be turned into a timelapse.  You can set the timelapse to have a fixed length (say 5 seconds) or use a constant FPS.  You can add pre or post-roll frames so that your timelapses don't start or stop abruptly.  The default output is MP4, which is required in order to (optionally) synchronize with the default timelapse plugin.  When synchronizing with the default plugin, your timelapses will appear in the native timelapse plugin tab after rendering is complete.

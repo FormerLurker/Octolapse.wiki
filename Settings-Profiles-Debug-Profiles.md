@@ -1,5 +1,12 @@
 # Octolapse Settings - Debug Profile
+##Logging Settings
+If you are having any issues you can check Octolapse's log.  You can find the log in the main settings page on the left-hand side under (Logs).  The log file is called plugin_octolapse.log.  The log file is useful to help me track down issues, so make sure you download a copy after any problems.
 
+By default, Octolapse will log any errors that occur.  If you need more information to track down an issue you can turn on information logging within the Octolapse settings in the Debug tab.
+
+You can change the logging settings or default debug profile at any time, and the logging settings will take effect immediately.  The only setting in debug that will NOT take effect until the next print is 'Test Mode'.
+
+Please note that some of the options within the debug profile can cause the log file to grow quickly which might affect performance.  Only use information logging when necessary.
 ## Test Mode
 Test mode can be used to try out timelapse settings without printing anything. Test mode must be activated BEFORE starting a print. Changing this setting mid-print won't alter any current prints.
 

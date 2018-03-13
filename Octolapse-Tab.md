@@ -5,7 +5,7 @@ Octolapse has a tab that allows you to see the current status, view the most rec
 # Change Profiles Quickly
 You can switch profiles right on the Octolapse tab.  Not only does this save time, but it gives you a chance to review and change your Octolapse settings before starting your print.
 
-[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/tab.png|alt=Octolapse Quick Profile Selection]]
+[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/tab_settings.png|alt=Octolapse Quick Profile Selection]]
 
 While a snapshot is running Octolapse will show you what settings are being used for the current timelapse, though you can change the logging settings at any time.  Any other settings changes made to your profile will not take effect until the next print starts.
 

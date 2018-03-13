@@ -9,6 +9,7 @@ These profiles determine how your series of snapshots will be turned into a time
 and clicking on the 'Rendering' tab.
         </p>
 </details>
+<details>
 	<summary>click to see the profile</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_rendering.png|alt=The main settings tab]]
 </details>

@@ -1,7 +1,7 @@
 <details>
 	<summary>click to see the tab</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_debig.png|alt=The main settings tab]]
-        You can get to the main settings by opening the Octolapse [[settings](https://github.com/FormerLurker/Octolapse/wiki/Settings)] and clicking on the 'Debug' tab. </details>
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_debug.png|alt=The main settings tab]]
+        You can get to the main settings by opening the Octolapse [[settings]](https://github.com/FormerLurker/Octolapse/wiki/Settings) and clicking on the 'Debug' tab. </details>
 
 <details>
 	<summary>click to see the profile</summary>

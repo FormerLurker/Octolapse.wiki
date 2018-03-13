@@ -3,10 +3,10 @@ These profiles determine how your series of snapshots will be turned into a time
 
 <details>
 	<summary>click to see the tab</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_main.png|alt=The main settings tab]]
-        You can get to the main settings by opening the Octolapse [settings](https://github.com/FormerLurker/Octolapse/wiki/Settings) and clicking on the 'Main' tab. </details>
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_rendering.png|alt=The main settings tab]]
+        You can get to the rendering profiles tab by opening the Octolapse [settings](https://github.com/FormerLurker/Octolapse/wiki/Settings) and clicking on the 'Rendering' tab. </details>
 
 <details>
 	<summary>click to see the profile</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_camera.png|alt=The main settings tab]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_rendering.png|alt=The main settings tab]]
 </details>

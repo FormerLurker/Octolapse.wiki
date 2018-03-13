@@ -17,6 +17,7 @@ Currently Octolapse is not listed in the [plugin repository](https://plugins.oct
 6.  Click 'Install'
 7.  After installation is complete, follow the prompts to restart Octoprint.
 8.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
+9.  If you were using a version of Octolapse prior to 2.1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings)
 
 If you want to install a specific branch, see 'Manually installing a specific branch' below
 ### Steps after installation

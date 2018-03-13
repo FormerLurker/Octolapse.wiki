@@ -2,6 +2,15 @@ Octolapse has a tab that allows you to see the current status, view the most rec
 
 [[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/tab.png|alt=The Octolapse tab]]
 
+# Change Profiles Quickly
+You can switch profiles right on the Octolapse tab.  Not only does this save time, but it gives you a chance to review and change your Octolapse settings before starting your print.
+
+[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/tab.png|alt=Octolapse Quick Profile Selection]]
+
+While a snapshot is running Octolapse will show you what settings are being used for the current timelapse, though you can change the logging settings at any time.  Any other settings changes made to your profile will not take effect until the next print starts.
+
+_Note regarding test mode: Even though you can change the debug profile, test mode will NOT take effect until the next print._
+
 # Info Panels
 Octolapse has four panels that can be activated via the [main settings](https://github.com/FormerLurker/Octolapse/wiki/Settings-Main) tab.  They can be useful for understanding how Octolapse works, for debugging issues, or just to look at!  These panels consume bandwidth, so disable them if you have issues.
 ## Trigger State Changes

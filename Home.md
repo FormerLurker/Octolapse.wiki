@@ -11,10 +11,6 @@ Octolapse is still in Beta, but has been confirmed to work on several printers:
 
 Please note that some settings may need to be adjusted depending on your slicer settings.   
 
-**Octolapse is provided without warranties of any kind.  By installing Octolapse you agree to accept all liability for any damage caused directly or indirectly by Octolapse.**  
-
-Use caution and never leave your printer unattended.
-
 ## Octolapse was designed with print quality in mind
 * Continuous tracking of the X,Y and Z axes.  Octolapse knows where your extruder and bed are at all times.
 * Extruder state detection enables Octolapse choose a good time to time to take a snapshot, minimizing defects.  Use existing presets, or use a custom configuration to maximize quality for your specific application.

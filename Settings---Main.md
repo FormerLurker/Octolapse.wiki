@@ -7,5 +7,5 @@ The main settings tab allows you to do the following:
 
 <details>
 	<summary>click to see the main settings tab</summary>
-	[[https://github.com/FormerLurker/Octoprint/blob/NoPause/Extras/Wiki/assets/img/settings_tab_main.png|alt=The main settings tab]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_main.png|alt=The main settings tab]]
 </details>

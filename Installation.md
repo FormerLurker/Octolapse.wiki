@@ -23,7 +23,7 @@ If you want to install a specific branch, see 'Manually installing a specific br
 ### Steps after installation
 1.  Make sure to select or add the appropriate printer profile.  Only the listed printers have been tested.  Check your slicer settings and your printer's documentation for the appropriate values for your printer.  Note that non-cartesian printers are NOT yet supported, and printers with center origins or inverted axes have NOT been tested.  Use extreme caution when attempting to add an unsupported printer.  
 2.  Make sure your webcam is working by editing the default camera profile and clicking the 'Test Camera Snapshot' button.
-3.  Unload any filament from your printer, and run a short print in 'Test Mode' to make sure things are working.  See 'Test Mode' below.
+3.  Unload any filament from your printer, and run a short print in 'Test Mode' to make sure things are working.  [See Test Mode in the wiki for instructions.](https://github.com/FormerLurker/Octolapse/wiki/Settings-Profiles-Debug-Profiles)
 
 ## Manually Install a specific branch via the Plugin Manager
 1.  Open and sign into Octoprint.
@@ -33,12 +33,3 @@ If you want to install a specific branch, see 'Manually installing a specific br
 5.  Paste the following link into the '... from URL' box and click 'Install':  https://github.com/FormerLurker/Octolapse/archive/{PutTheExactBranchNameHere_CaseMatters}.zip
 6.  After installation is complete, follow the prompts to restart Octoprint.
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
-
-## Test Mode
-Test mode can be used to try out timelapse settings without printing anything. Test mode must be activated BEFORE starting a print. Changing this setting mid-print won't alter any current prints.
-
-1.  Navigate to the Debug tab and select 'Test Mode'. Note: You shouldn't have to use any of the profiles marked 'Diagnostic' unless you suspect a bug.
-2.  UNLOAD YOUR FILAMENT! Even though I attempted to strip all extruder commands, there's a chance that I missed some cases. Please let me know if you see any 'cold extrusion prevented' errors in the terminal window. If you do, please send me your GCode!
-3.  Select a local GCode file and click print.
-
-Notes: Pay attention to your printer temps during the test print. Everything should remain cool! If not, please let me know, send me the GCode, and I'll try to remedy the situation. See the known issues for details.

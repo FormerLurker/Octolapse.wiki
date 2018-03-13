@@ -5,9 +5,12 @@ Notes: Note that all axis speeds are in millimeters per minute, instead of the m
 <details>
 	<summary>click to see the tab</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_printer.png|alt=The main settings tab]]
-        You can get to the main settings by opening the Octolapse [settings](https://github.com/FormerLurker/Octolapse/wiki/Settings) and clicking on the 'Main' tab. </details>
-
+        <br/>
+        <p>You can get to the printer profiles by opening the Octolapse <a href="https://github.com/FormerLurker/Octolapse/wiki/Settings">settings</a> 
+and clicking on the 'Printer' tab.
+        </p>
+</details>
 <details>
 	<summary>click to see the profile</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_printer.png|alt=The main settings tab]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_printer.png|alt=The printer tab]]
 </details>

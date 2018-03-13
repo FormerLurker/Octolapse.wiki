@@ -1,4 +1,13 @@
-# Octolapse Settings - Debug Profile
+<details>
+	<summary>click to see the tab</summary>
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_main.png|alt=The main settings tab]]
+        You can get to the main settings by opening the Octolapse [settings](https://github.com/FormerLurker/Octolapse/wiki/Settings) and clicking on the 'Main' tab. </details>
+
+<details>
+	<summary>click to see the profile</summary>
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_main.png|alt=The main settings tab]]
+</details>
+
 ## Logging Settings
 If you are having any issues you can check Octolapse's log.  You can find the log in the main settings page on the left-hand side under (Logs).  The log file is called plugin_octolapse.log.  The log file is useful to help me track down issues, so make sure you download a copy after any problems.
 

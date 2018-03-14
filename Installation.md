@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/ass
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
 8.  If you were using a version of Octolapse prior to 2.1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)
 
-Notes about branches as of 2018-03-14:
+## Notes about branches as of 2018-03-14:
 
 master - https://github.com/FormerLurker/Octolapse/archive/master.zip - Currently contains Octolapse V0.1.0, which is the original Beta version.  This branch is compatible with, at least, OctoPrint 1.3.6.  It also has some issues that could not be solved in the 1.3.6 version of OctoPrint, so use this version with extreme caution.  It has many known issues.
 

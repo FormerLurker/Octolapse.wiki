@@ -33,7 +33,7 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/ass
 https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager.png)
 4.  [Click on the 'Get More...' button towards the bottom of the Plugin Manager page.](
 https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_get_more.png)
-5.  Copy and paste the following url into the '... from URL' box:  _https://github.com/FormerLurker/Octolapse/archive/BRANCHNAME.zip_
+5.  Copy and paste the following url into the '... from URL' box:  `https://github.com/FormerLurker/Octolapse/archive/BRANCHNAME.zip`
 6.  [Replace BRANCHNAME in the URL with the EXACT NAME of the desired branch name and click 'Install'.](https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_install_branch.png)
 6.  After installation is complete, follow the prompts to restart Octoprint.
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).

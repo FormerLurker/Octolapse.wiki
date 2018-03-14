@@ -1,4 +1,3 @@
-# Installation
 Currently Octolapse is not currently listed in the [plugin repository](https://plugins.octoprint.org/), but it can be installed either manually or via the bundled [Plugin Manager](https://github.com/foosel/OctoPrint/wiki/Plugin:-Plugin-Manager).
 
 ## Steps prior to installation

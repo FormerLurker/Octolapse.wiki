@@ -1,4 +1,11 @@
-# Octolapse
+<div align="center">
+    <img src="https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/tab_mini.png" alt="Octolapse Tab"/>
+    <div> 
+        <i>Create a stabilized timelapse of your 3D prints.  Highly customizable, loads of presets, lots of fun.</i>
+    </div>
+    <br/>
+</div>
+
 Octolapse is designed to make stabilized timelapses of your prints with as little hassle as possible, and it's extremely configurable.  Now you can create a silky smooth timelapse without a custom camera mount.  No gcode customization required.
 
 Octolapse moves the print bed and extruder into position before taking each snapshot, giving you a crisp image in every frame.  Snapshots can be taken at each layer change, at specific height increments, after a period of time has elapsed, or when certain GCodes are detected.  You can even combine multiple methods in a single timelapse.

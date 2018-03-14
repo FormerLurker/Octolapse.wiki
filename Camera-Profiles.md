@@ -1,4 +1,3 @@
-# Octolapse Settings - Camera
 Here you can configure and fine-tune your camera.  Octolapse allows you to control the camera settings (if supported by your camera and streamer) before each print, giving you complete control of how your snapshots look.
 
 <details>

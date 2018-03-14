@@ -26,10 +26,14 @@ If you want to install a specific branch, see 'Manually installing a specific br
 3.  Unload any filament from your printer, and run a short print in 'Test Mode' to make sure things are working.  [See Test Mode in the wiki for instructions.](https://github.com/FormerLurker/Octolapse/wiki/Settings-Profiles-Debug-Profiles#test-mode)
 
 ## Manually Install a specific branch via the Plugin Manager
-1.  Open and sign into Octoprint.
-2.  Click the settings icon (wrench) at the top of the page.
-3.  Select the 'Plugin Manager' link on the left side of the settings popup.
-4.  Click on the 'Get More...' button towards the bottom of the Plugin Manager page.
-5.  Paste the following link into the '... from URL' box and click 'Install':  https://github.com/FormerLurker/Octolapse/archive/{PutTheExactBranchNameHere_CaseMatters}.zip
+1.  Open and sign into Octoprint. 
+2.  [Click the settings icon](
+[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_open.png)  at the top of the page.
+3.  [Select the 'Plugin Manager' link on the left side of the settings popup.}(
+[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager.png)
+4.  [Click on the 'Get More...' button towards the bottom of the Plugin Manager page.](
+[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_get_more.png)
+5.  Copy and paste the following url into the '... from URL' box:  https://github.com/FormerLurker/Octolapse/archive/BRANCHNAME.zip
+6.  [Replace BRANCHNAME in the URL with the EXACT NAME of the desired branch name and click 'Install'.](https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_install_branch.png)
 6.  After installation is complete, follow the prompts to restart Octoprint.
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).

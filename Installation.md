@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/ass
 5.  [Type 'octolapse' (without the 's) into the search box and click 'Intall' when the Octolapse plugin appears.](https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_install_from_repo.png)
 6.  After installation is complete, follow the prompts to restart Octoprint.
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
-9.  If you were using a version of Octolapse prior to 2.1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings)
+9.  If you were using a version of Octolapse prior to 2.1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)
 
 If you want to install a specific branch, see 'Manually installing a specific branch' below
 ### Steps after installation
@@ -39,3 +39,4 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/ass
 6.  [Replace BRANCHNAME in the URL with the EXACT NAME of the desired branch name and click 'Install'.](https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_install_branch.png)
 6.  After installation is complete, follow the prompts to restart Octoprint.
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
+8.  If you were using a version of Octolapse prior to 2.1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)

@@ -1,11 +1,11 @@
 # Installation
-Currently Octolapse is not listed in the [plugin repository](https://plugins.octoprint.org/), but it can be installed either manually or via the bundled [Plugin Manager](https://github.com/foosel/OctoPrint/wiki/Plugin:-Plugin-Manager).
+Currently Octolapse is not currently listed in the [plugin repository](https://plugins.octoprint.org/), but it can be installed either manually or via the bundled [Plugin Manager](https://github.com/foosel/OctoPrint/wiki/Plugin:-Plugin-Manager).
 
 ## Steps prior to installation
 1.  Update OctoPrint to the latest version.  Octolapse requires OctoPrint 1.3.7 or higher.  
-2.  Make sure your webcam is correctly configured within Octoprint.  Octolapse will try to discover your webcam settings when it is first installed, which will make setup easier.
-3.  Make sure FFMpeg is installed.  [It can be found here.](https://ffmpeg.org/)  If you can currently generate timelapses with Octoprint, it is likely already installed.
-4.  Make sure your FFMpeg path is correct in the Octoprint 'Timelapse Recordings' settings.  Again, if the built-in timelapse plugin is working, FFMpeg is likely correctly configured.
+2.  Make sure FFMpeg is installed.  [It can be found here.](https://ffmpeg.org/)  If you can currently generate timelapses with Octoprint, it is likely already installed.
+3.  Make sure your FFMpeg path is correct in the Octoprint 'Timelapse Recordings' settings.  Again, if the built-in timelapse plugin is working, FFMpeg is likely correctly configured.
+4.  Make sure your webcam is correctly configured within Octoprint.  Octolapse will try to discover your webcam settings when it is first installed, which will make setup easier.
 5.  It's a good idea to look at the [known issues](https://github.com/FormerLurker/Octolapse/issues) before installing Octolapse, especially the [Prusa MK2/MK2S/MK3 firmware issue](https://github.com/FormerLurker/Octolapse/issues/11) since it affects the only printers I've tested.  It just might save you some trouble even if you aren't using Octolapse!
 
 ## Install via the plugin manager
@@ -40,3 +40,11 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/ass
 6.  After installation is complete, follow the prompts to restart Octoprint.
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
 8.  If you were using a version of Octolapse prior to 2.1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)
+
+Notes about branches as of 2018-03-14:
+
+master - https://github.com/FormerLurker/Octolapse/archive/master.zip - Currently contains Octolapse V0.1.0, which is the original Beta version.  This branch is compatible with, at least, OctoPrint 1.3.6.  It also has some issues that could not be solved in the 1.3.6 version of OctoPrint, so use this version with extreme caution.  It has many known issues.
+
+BetaDevelopment - https://github.com/FormerLurker/Octolapse/archive/BetaDevelopment.zip - This repo has the same requirements as the current master branch, but contains numerous enhancements and bug fixes, and additional printer support.  There are still several unsolvable race conditions in this version.  Use with caution.
+
+NoPause - https://github.com/FormerLurker/Octolapse/archive/NoPause.zip - This repo requires OctoPrint V1.3.7, but has most (all hopefully) race conditions eliminated.  A new feature within OctoPrint is utilized (job_on_hold) that allows Octolapse to run without pausing the print, and without dangerous race conditions.

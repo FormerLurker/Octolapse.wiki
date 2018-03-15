@@ -14,3 +14,8 @@ and clicking on the 'Printer' tab.
 	<summary>click to see the profile</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_printer.png|alt=The printer tab]]
 </details>
+
+## Printer Profile Settings
+
+### Retraction Length
+Listed in MM

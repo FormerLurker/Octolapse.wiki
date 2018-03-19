@@ -1,7 +1,5 @@
 Here you can configure retraction length, speed, axis speeds, home position, print volume, the printer snapshot command, as well as other printer/slicer related settings. It is very important that the printer profile is correctly configured.
 
-Notes: Note that all axis speeds are in millimeters per minute, instead of the mm/s that most slicers use. To convert from mm/s to mm/min, simply multiply mm/s by 60.
-
 <details>
 	<summary>click to see the tab</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_printer.png|alt=The main settings tab]]
@@ -16,6 +14,66 @@ and clicking on the 'Printer' tab.
 </details>
 
 ## Printer Profile Settings
+### Retract/Z-Hop Distance
+Used both to detect retraction/detraction and to control snapshot GCode generation for lift and retract.
+#### Retraction Length
+The amount of filament that is retracted in millimeters.  Octolapse uses this both to retract when moving, and to detect the extruder state.
+#### Z-Hop Height
+The amount of lift in millimeters during a lift.  Octolapse uses this to detect Z-Hops, and to determine how much to lift during snapshot movements.  Set to 0 to disable lift detection and lifting during movements.
+### Axis Settings
+Set the default axis mode, control detraction/retraction speed and length. Used for both snapshot GCode generation and position/state detection.
+#### Axis Speeds
+Set to 0 to use the previous axis speed (not recommended)
 
-### Retraction Length
-Listed in MM
+Note that all axis speeds are in millimeters per minute, instead of the mm/s that most slicers use. To convert from mm/s to mm/min, simply multiply mm/s by 60.  
+##### Movement Speed
+This is the speed Octolapse will use for travel when taking a snapshot.  Set to 0 to use the previous axis speed (not recommended)
+##### Retraction Speed
+This is the speed Octolapse will use when retracting.  Set to 0 to use the previous axis speed (not recommended)
+##### Detraction Speed
+This is the speed Octolapse will use for detracting. If you are unsure of this setting, use the retraction speed.  
+##### Z Movement Speed
+When performing a Z-Hop, Octolapse will use the speed provided here.  This value can be hard to find without looking through sliced gcode, but is generally the same as the Movement (travel) speed.
+#### Axis Mode
+Set the default axis relative/absolute mode. It is highly recommended that you require explicit commands to set the axis modes, but some slicers do not do this by default. Use caution when settings a default mode.
+##### X/Y/Z Axis Mode
+This is the default mode (relative/absolute) for the X,Y and Z axes.  The safest setting here is 'Require Explicit G90/G91', which means that Octolapse will not track the bed/extruder position before it receives a G90 or G91 command.  This is a good practice.
+##### E Axis Mode
+This is the default mode (relative/absolute) for the extruder.  The safest setting here is 'Require Explicit M82/M83', which means that Octolapse will not track the extruder position before it receives an M82 or M83 command.  This is a good practice.
+##### G90/G91 influences extruder
+This setting can be used to override the setting for this feature within OctoPrint.  For some printers running a G90 or G91 also sets the extruder mode (like M82 or M83).  This was mostly included to make users aware of the impact of this setting, and to make it easier to switch printers.
+##### Default Units
+This should be set to Millimeters for most printers.  Octolapse does NOT work with imperial units (yet, it may at some point), and will stop the timelapse if any position altering commands are detected while in 'Inches' mode.  However, if your printer does default to inches (is this true for any printer out there?), it is still possible to make a timelapse by including the G21 command before any position altering commands.
+## Home/Mesh Bed Leveling Position
+Octolapse can detect the origin position in two ways:
+1.  Auto-Detect Position
+2.  Enter a known origin
+3.  Search for absolute positions within the gcode
+
+### Auto Detect Position
+This is the preferred option.  In this mode Octolapse will wait for a home command, and will then request a position once the home is complete.  I have tested this on several printers and it seems to work well.
+### Enter a known origin
+However, if your printer homes to the same coordinates every time, you can use option 2 to save a bit of time.
+### No 'Auto-Detect Position' and no known origin
+Without auto detection and a known origin, you can let Octolapse discover the position by watching the gcode commands.  This doesn't work if your gcode uses relative coordinates, however.  This feature may be deprecated at some point since the addition of the 'Auto Detect Position' option.
+## Print Volume
+Octolapse will not take a snapshot out of the bounds of the printer.  The print volume is especially important if you are taking snapshots on the edge of the printer.
+### Override OctoPrint Printer Profile
+Octolapse can either use the default printer profile volume, or you can customize the volume here.  When enabled the print volume within your current Octoprint Printer Profile will be overridden. This does not affect the function of Octoprint, only the Octolapse plugin.
+
+When entering a print volume, keep in mind that some printers use auto-leveling, which can slightly change the reported bed coordinates.  If you have problems with out-of-bounds positions, either expand the volume, or move your snapshot position away from the edge of the bed.
+
+### Abort Snapshot When Out-Of-Bounds
+When this is enabled, octolapse will skip any snapshots that put the extruder or bed in an out of bounds position.  When disabled, Octolapse will use the nearest in-bounds position.
+
+## Miscellaneous Settings
+### Printer Position Tolerance
+Octolapse needs to compare lots of floating point numbers.  Also, your printer is likely reporting positions that are slightly different than what you'd expect based on the GCode commands you've sent due to mechanical limitations.  When appropriate, Octolapse will use this tolerance to determine if two values are close enough to be considered equal.  If you absolutely must change this value, try using 0.001 or 0.01
+
+### Snapshot Command
+When GCode Triggering is enabled (snapshot settings) This command will be detected by Octolapse.  When it appears in the gcode file, a snapshot will be taken (depending on the gcode trigger settings).
+
+### Priming Height
+Some printers prime at some height above the print bed.  This confuses Octolapse into believing that layer 1 is at this priming height.  
+
+If the priming height is set, extrusion must occur BELOW the priming height before layer detection begins.

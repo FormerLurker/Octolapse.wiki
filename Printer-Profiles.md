@@ -12,6 +12,7 @@ and clicking on the 'Printer' tab.
 	<summary>click to see the profile</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_printer.png|alt=The printer tab]]
 </details>
+
 ## Retract/Z-Hop Distance
 Used both to detect retraction/detraction and to control snapshot GCode generation for lift and retract.
 ### Retraction Length
@@ -54,6 +55,8 @@ This is the preferred option.  In this mode Octolapse will wait for a home comma
 However, if your printer homes to the same coordinates every time, you can use option 2 to save a bit of time.
 ### No 'Auto-Detect Position' and no known origin
 Without auto detection and a known origin, you can let Octolapse discover the position by watching the gcode commands.  This doesn't work if your gcode uses relative coordinates, however.  This feature may be deprecated at some point since the addition of the 'Auto Detect Position' option.
+### Additional Location Detection Commands
+Some commands change the bed/extruder position in a similar way to the home command (G28) or mesh bed leveling (G29).  The MK2 and MK3 allow M80 to trigger mesh bed leveling.  Adding that command here will cause Octolapse to query a position (m114) before continuing.  So far I have not found this necessary for getting good timelapses, but this could help with some edge cases.
 ## Print Volume
 Octolapse will not take a snapshot out of the bounds of the printer.  The print volume is especially important if you are taking snapshots on the edge of the printer.
 ### Override OctoPrint Printer Profile

@@ -12,37 +12,35 @@ and clicking on the 'Printer' tab.
 	<summary>click to see the profile</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_printer.png|alt=The printer tab]]
 </details>
-
-## Printer Profile Settings
-### Retract/Z-Hop Distance
+## Retract/Z-Hop Distance
 Used both to detect retraction/detraction and to control snapshot GCode generation for lift and retract.
-#### Retraction Length
+### Retraction Length
 The amount of filament that is retracted in millimeters.  Octolapse uses this both to retract when moving, and to detect the extruder state.
-#### Z-Hop Height
+### Z-Hop Height
 The amount of lift in millimeters during a lift.  Octolapse uses this to detect Z-Hops, and to determine how much to lift during snapshot movements.  Set to 0 to disable lift detection and lifting during movements.
-### Axis Settings
+## Axis Settings
 Set the default axis mode, control detraction/retraction speed and length. Used for both snapshot GCode generation and position/state detection.
-#### Axis Speeds
+### Axis Speeds
 Set to 0 to use the previous axis speed (not recommended)
 
 Note that all axis speeds are in millimeters per minute, instead of the mm/s that most slicers use. To convert from mm/s to mm/min, simply multiply mm/s by 60.  
-##### Movement Speed
+#### Movement Speed
 This is the speed Octolapse will use for travel when taking a snapshot.  Set to 0 to use the previous axis speed (not recommended)
-##### Retraction Speed
+#### Retraction Speed
 This is the speed Octolapse will use when retracting.  Set to 0 to use the previous axis speed (not recommended)
-##### Detraction Speed
+#### Detraction Speed
 This is the speed Octolapse will use for detracting. If you are unsure of this setting, use the retraction speed.  
-##### Z Movement Speed
+#### Z Movement Speed
 When performing a Z-Hop, Octolapse will use the speed provided here.  This value can be hard to find without looking through sliced gcode, but is generally the same as the Movement (travel) speed.
-#### Axis Mode
+### Axis Mode
 Set the default axis relative/absolute mode. It is highly recommended that you require explicit commands to set the axis modes, but some slicers do not do this by default. Use caution when settings a default mode.
-##### X/Y/Z Axis Mode
+#### X/Y/Z Axis Mode
 This is the default mode (relative/absolute) for the X,Y and Z axes.  The safest setting here is 'Require Explicit G90/G91', which means that Octolapse will not track the bed/extruder position before it receives a G90 or G91 command.  This is a good practice.
-##### E Axis Mode
+#### E Axis Mode
 This is the default mode (relative/absolute) for the extruder.  The safest setting here is 'Require Explicit M82/M83', which means that Octolapse will not track the extruder position before it receives an M82 or M83 command.  This is a good practice.
-##### G90/G91 influences extruder
+#### G90/G91 influences extruder
 This setting can be used to override the setting for this feature within OctoPrint.  For some printers running a G90 or G91 also sets the extruder mode (like M82 or M83).  This was mostly included to make users aware of the impact of this setting, and to make it easier to switch printers.
-##### Default Units
+#### Default Units
 This should be set to Millimeters for most printers.  Octolapse does NOT work with imperial units (yet, it may at some point), and will stop the timelapse if any position altering commands are detected while in 'Inches' mode.  However, if your printer does default to inches (is this true for any printer out there?), it is still possible to make a timelapse by including the G21 command before any position altering commands.
 ## Home/Mesh Bed Leveling Position
 Octolapse can detect the origin position in two ways:

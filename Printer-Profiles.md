@@ -58,9 +58,12 @@ Without auto detection and a known origin, you can let Octolapse discover the po
 ### Additional Location Detection Commands
 Some commands change the bed/extruder position in a similar way to the home command (G28) or mesh bed leveling (G29).  The MK2 and MK3 allow M80 to trigger mesh bed leveling.  Adding that command here will cause Octolapse to query a position (m114) before continuing.  So far I have not found this necessary for getting good timelapses, but this could help with some edge cases.
 ## Print Volume
-Octolapse will not take a snapshot out of the bounds of the printer.  The print volume is especially important if you are taking snapshots on the edge of the printer.
+Octolapse will not take a snapshot out of the bounds of the printer.  The print volume is especially important if you are taking snapshots on the edge of the printer.  
+
+Please note that some printers allow negative axes.  For example, the Prusa Mk2 can print on the Y axis from about -3 to 210, though the space between -3 and 0 is typically reserved for priming.  It's important to include this space within the print volume, else Octolapse may report out-of-bounds errors and will be unable to take snapshots within this area.
+
 ### Override OctoPrint Printer Profile
-Octolapse can either use the default printer profile volume, or you can customize the volume here.  When enabled the print volume within your current Octoprint Printer Profile will be overridden. This does not affect the function of Octoprint, only the Octolapse plugin.
+Octolapse can either use the default printer profile volume, or you can customize the volume here.  When enabled the print volume within your current OctoPrint Printer Profile will be overridden. This does not affect the function of OctoPrint, only the Octolapse plugin.
 
 When entering a print volume, keep in mind that some printers use auto-leveling, which can slightly change the reported bed coordinates.  If you have problems with out-of-bounds positions, either expand the volume, or move your snapshot position away from the edge of the bed.
 

@@ -28,12 +28,19 @@ Height changes are detected in much the same way as layer detection, except Octo
 Before the first layer, the increment height is 0.0mm
 
 layer 1 - z=0.2 - Increment Height:0.3 since 0.0 <= z 
+
 layer 2 - z=0.4 - Increment Height:0.6 since 0.3 <  z 
+
 layer 3 - z=0.6 - Increment Height:0.6 since 0.6 <  z is FALSE
+
 layer 4 - z=0.8 - Increment Height:0.9 since 0.6 <  z 
+
 layer 5 - z=1.0 - Increment Height:1.2 since 0.9 <  z 
+
 layer 6 - z=1.2 - Increment Height:1.2 since 0.9 <  z is FALSE
+
 layer 7 - z=1.4 - Increment Height:1.5 since 1.2 <  z 
+
 
 You may want to set the trigger height to a value higher than 0 the following situations:
 1.  Vase Mode - You MUST set a trigger height here, else a snapshot will be taken after EVERY extrusion!

@@ -7,9 +7,17 @@
 
 # Start Your Octolapse!
 
-Once Octolapse is enabled and configured, you're all set!  [Printing from the printer's internal SD card is not supported](https://github.com/FormerLurker/Octolapse/issues/18), so be sure you're printing a local file.  You can filter from the file browser in Octoprint by clicking the wrench icon and selecting 'Only show files stored locally'.
+Be sure to check over your settings.  This can be done quickly within the [Octolapse Tab.](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab#change-profiles-quickly) 
+
+Once Octolapse is enabled, and you've selected your configuration, you're all set!  Your first print should be something fast and easy, [like the 50mm tower from this excellent collection]().  I recommend that you use the default settings for the Stabilization (Fixed - Extruder at Center) and Snapshot (Layer Change) profiles.  Vase mode or multi-color prints are not advisable for your first octolapse, since they require a bit more configuration.
+
+Please note that [printing from the printer's internal SD card is not supported](https://github.com/FormerLurker/Octolapse/issues/18), so be sure you're printing a local file.  You can filter from the file browser in Octoprint by clicking the wrench icon and selecting 'Only show files stored locally'.
 
 After print starts Octolapse will do its magic.  You'll be able to tell that it is running by looking at the [Octolapse Tab.](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab)  Hover over the icons to see a tool tip that will help you interpret the meaning of each icon.  Additionally, the second O in OCTOLAPSE in the menu bar will change to a camera icon while the timelapse is active.
+
+Within the Tab you'll be able to see when a snapshot is triggered and when it is completed.  You'll also see a running total of the number of snapshots taken as well as how much time the snapshots have added to the print.
+
+You might also want to take a look at the various [info panels available within the Octolapse tab,](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab#info-panels) they can be quite useful for understanding how Octolapse works, and for debugging any issues.  You can enable/disable each panel from within the [Main Settings](https://github.com/FormerLurker/Octolapse/wiki/Main-Settings) or within the Octolapse Tab under [Current Settings.](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab#change-profiles-quickly).  The Info Panels will only display during a print when Octolapse is enabled and running and will hide automatically when not printing.
 
 If Octolapse detects a critical issue and cannot start the timelapse, it will report the issue and cancel the print automatically, letting you know why the print was stopped.  If you want to print anyway, you'll need to disable Octolapse within the [Main Settings](https://github.com/FormerLurker/Octolapse/wiki/Main-Settings) page.  In general, Octolapse will not cancel a print once it's started, even if there is an exception.  Instead it will try to disable the timelapse and continue the print.
 

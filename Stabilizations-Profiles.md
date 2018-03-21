@@ -27,7 +27,7 @@ There are currently five options:
 * List of Relative Coordinates - The snapshot will be taken at each relative coordinate in order.  Each coordinate is separated by a comma.  See Stabilization Paths for details.
 
 ### Fixed vs Relative Coordinates
-Fixed coordinates are just like any absolute printer coordinates. If your print bed is 200mmx200mm, coordinate 100,100 would represent the center of the bed. Please note that some printers allow negative axis.  For example, the Prusa Mk2 can print on the Y axis from -3 to 210, though this space is typically reserved for priming.  
+Fixed coordinates are just like any absolute printer coordinates. If your print bed is 200mmx200mm, coordinate 100,100 would represent the center of the bed. Please note that some printers allow negative axes.  For example, the Prusa Mk2 can print on the Y axis from -3 to 210, though this space is typically reserved for priming.  It's important to include this space within the print volume, else Octolapse may report out-of-bounds errors.
 
 When using relative coordinates, the center of the bed is at 50,50. Position 0,0 is at one corner and position 100,100 would be the corner opposite from 0,0 diagonally.
 

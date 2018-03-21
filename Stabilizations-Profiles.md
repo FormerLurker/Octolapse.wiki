@@ -1,6 +1,4 @@
-Here you can control the position of the bed and extruder before each snapshot.  Positions can be fixed or relative.  Fixed coordinates are just like any absolute printer coordinates.  If your print bed is 200mmx200mm, coordinate 100,100 would represent the center of the bed.  When using relative coordinates, the center of the bed is at 50,50, and 0,0 is at the origin (home position).  100,100 would be the corner opposite the origin.
-
-You can also provide a stabilization path.  In this case, each point in the path is used for each subsequent snapshot.  The points can be either fixed or bed-relative coordinates.  Once each coordinate is used once, the final coordinate will be used for each subsequent snapshot.  Selecting the ‘Loop’ option will cause the path to start over from the beginning after the end has been reached.  You can also invert the loop so that once it reaches the end, the path will continue in reverse.  Take a look at the ‘animated’ stabilizations for examples.
+Here you can control the position of the bed and extruder before each snapshot.  For the fast/high quality prints, keep the snapshot position as close to your part as possible.  However, it is pretty neat to move the extruder out of the way entirely!
 
 <details>
 	<summary>click to see the tab</summary>
@@ -28,6 +26,10 @@ There are currently five options:
 * Relative Coordinate - The snapshot will be taken at at a position relative to bed size.  Each coordinate is separated by a comma.  These coordinates depend on the print volume.  See Printer Profile Settings for more details.
 * List of Relative Coordinates - The snapshot will be taken at each relative coordinate in order.  Each coordinate is separated by a comma.  See Stabilization Paths for details.
 
+### Fixed vs Relative Coordinates
+Fixed coordinates are just like any absolute printer coordinates. If your print bed is 200mmx200mm, coordinate 100,100 would represent the center of the bed. Please note that some printers allow negative axis.  For example, the Prusa Mk2 can print on the Y axis from -3 to 210, though this space is typically reserved for priming.  
+
+When using relative coordinates, the center of the bed is at 50,50. Position 0,0 is at one corner and position 100,100 would be the corner opposite from 0,0 diagonally.
 
 ### Stabilization Paths
 If you select 'List of Fixed Coordinates' or 'List of Relative Coordinates' as your stabilization type, there are some additional options

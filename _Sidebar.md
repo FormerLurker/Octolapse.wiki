@@ -2,6 +2,8 @@
 
 [Installation](https://github.com/FormerLurker/Octolapse/wiki/Installation)
 
+[Usage](https://github.com/FormerLurker/Octolapse/wiki/Usage)
+
 [Octolapse Tab](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab)
 
 [Settings](https://github.com/FormerLurker/Octolapse/wiki/Settings)

@@ -1,3 +1,5 @@
+Here you can find Test Mode and loads of logging options to help you test and debug Octolapse.  Thanks in advance for reporting errors!  I like to quash all possible bugs with dispatch, so be sure to create an Issue!  
+
 <details>
 	<summary>click to see the tab</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_debug.png|alt=The debug profiles tab]]
@@ -11,7 +13,8 @@ and clicking on the 'Debug' tab.</p>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_debug_1.png|alt=The debug profile]]
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_debug_2.png|alt=The debug profile]]
 </details>
-## Log File
+
+## Logging and the Log File
 If you are having any issues you can check Octolapse's log.  You can find the log in the main settings page on the left-hand side under (Logs).  The log file is called plugin_octolapse.log.  The log file is useful to help me track down issues, so make sure you download a copy after any problems.
 
 By default, Octolapse will log any exceptions that occur.  It does NOT log any other data by default. See 'Log Additional Information' below.
@@ -19,7 +22,6 @@ By default, Octolapse will log any exceptions that occur.  It does NOT log any o
 You can change the logging settings or default debug profile at any time, and the logging settings will take effect immediately.  The only setting in debug that will NOT take effect until the next print is 'Test Mode'.
 
 Please note that some of the options within the debug profile can cause the log file to grow quickly which might affect performance.  Only use information logging when necessary.
-
 ## Test Mode
 Test mode can be used to try out timelapse settings without printing anything. Test mode must be activated BEFORE starting a print. Changing this setting mid-print won't alter any current prints.
 

@@ -17,5 +17,5 @@ _It's good practice to restart OctoPrint after you restore the default settings.
 
 <details>
 	<summary>Click to locate the 'Restore All Default Settings' button</summary>
-[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_restore_default_button.png|alt=Restore Default Settings]]
+[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_restore_default_button.png|alt=Restore Default Settings]]
 </details>

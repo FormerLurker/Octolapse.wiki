@@ -5,7 +5,7 @@ Here you can define exactly when a snapshot will be triggered.  There are 3 trig
 
 <details>
 	<summary>click to see the tab</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_snapshot.png|alt=The snapshot settings tab]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_tab_snapshot.png|alt=The snapshot settings tab]]
         <br/>
         <p>You can get to the snapshot profiles by opening the Octolapse <a href="https://github.com/FormerLurker/Octolapse/wiki/Settings">settings</a> 
 and clicking on the 'Snapshot' tab.
@@ -14,7 +14,7 @@ and clicking on the 'Snapshot' tab.
 
 <details>
 	<summary>click to see the profile</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_snapshot.png|alt=The snapshot profile]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_snapshot.png|alt=The snapshot profile]]
 </details>
 
 ## Layer/Height Trigger

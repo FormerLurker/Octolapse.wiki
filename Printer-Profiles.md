@@ -16,9 +16,9 @@ and clicking on the 'Printer' tab.
 ## Retract/Z-Hop Distance
 Used both to detect retraction/detraction and to control snapshot GCode generation for lift and retract.
 ### Retraction Length
-The amount of filament that is retracted in millimeters.  Octolapse uses this both to retract when moving, and to detect the extruder state.
+The amount of filament that is retracted in millimeters.  Octolapse uses this both to retract when moving and to detect the extruder state.
 ### Z-Hop Height
-The amount of lift in millimeters during a lift.  Octolapse uses this to detect Z-Hops, and to determine how much to lift during snapshot movements.  Set to 0 to disable lift detection and lifting during movements.
+The amount of lift in millimeters during a lift.  Octolapse uses this to detect Z-Hops and to determine how much to lift during snapshot movements.  Set to 0 to disable lift detection and lifting during movements.
 ## Axis Settings
 Set the default axis mode, control detraction/retraction speed and length. Used for both snapshot GCode generation and position/state detection.
 ### Axis Speeds

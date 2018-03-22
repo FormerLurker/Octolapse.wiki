@@ -10,12 +10,12 @@ Currently Octolapse is not currently listed in the [plugin repository](https://p
 ## Install via the plugin manager
 1.  Open and sign into Octoprint.
 2.  [Click the settings icon](
-https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_open.png)  at the top of the page.
+https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_open.png)  at the top of the page.
 3.  [Select the 'Plugin Manager' link on the left side of the settings popup.](
-https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager.png)
+https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/installation_plugin_manager.png)
 4.  [Click on the 'Get More...' button towards the bottom of the Plugin Manager page.](
-https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_get_more.png)
-5.  [Type 'octolapse' (without the 's) into the search box and click 'Intall' when the Octolapse plugin appears.](https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_install_from_repo.png)
+https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/installation_plugin_manager_get_more.png)
+5.  [Type 'octolapse' (without the 's) into the search box and click 'Intall' when the Octolapse plugin appears.](https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/installation_plugin_manager_install_from_repo.png)
 6.  After installation is complete, follow the prompts to restart Octoprint.
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
 9.  If you were using a version of Octolapse prior to 2.1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)  You can find the Octolapse version number from within the Octolapse settings in the About tab.
@@ -29,21 +29,21 @@ If you want to install a specific branch, see 'Manually installing a specific br
 ## Manually Install a specific branch via the Plugin Manager
 1.  Open and sign into Octoprint. 
 2.  [Click the settings icon](
-https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_open.png)  at the top of the page.
+https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_open.png)  at the top of the page.
 3.  [Select the 'Plugin Manager' link on the left side of the settings popup.](
-https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager.png)
+https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/installation_plugin_manager.png)
 4.  [Click on the 'Get More...' button towards the bottom of the Plugin Manager page.](
-https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_get_more.png)
+https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/installation_plugin_manager_get_more.png)
 5.  Copy and paste the following url into the '... from URL' box:  `https://github.com/FormerLurker/Octolapse/archive/BRANCHNAME.zip`
-6.  [Replace BRANCHNAME in the URL with the EXACT NAME of the desired branch name and click 'Install'.](https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/installation_plugin_manager_install_branch.png)
+6.  [Replace BRANCHNAME in the URL with the EXACT NAME of the desired branch name and click 'Install'.](https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/installation_plugin_manager_install_branch.png)
 6.  After installation is complete, follow the prompts to restart Octoprint.
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
 8.  If you were using a version of Octolapse prior to 2.1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)
 
 ## Notes about branches as of 2018-03-14:
 
-master - https://github.com/FormerLurker/Octolapse/archive/master.zip - Currently contains Octolapse V0.1.0, which is the original Beta version.  This branch is compatible with, at least, OctoPrint 1.3.6.  It also has some issues that could not be solved in the 1.3.6 version of OctoPrint, so use this version with extreme caution.  It has many known issues.
+master - https://github.com/FormerLurker/Octolapse/archive/master.zip - Currently contains Octolapse V0.2.2, which is the most recent version.  This branch is compatible with OctoPrint 1.3.7 and above.  
 
-BetaDevelopment - https://github.com/FormerLurker/Octolapse/archive/BetaDevelopment.zip - This repo has the same requirements as the current master branch, but contains numerous enhancements and bug fixes, and additional printer support.  There are still several unsolvable race conditions in this version.  Use with caution.
+BetaDevelopment - https://github.com/FormerLurker/Octolapse/archive/BetaDevelopment.zip - This repo has a version of Octolapse that will work with OctoPrint versions below 1.3.7 (not sure how much below).  This version requires that the print be paused to take snapshots.  Not recommended for installation at this time due to several known issues, most of which have been resolved in the NoPause branch.  This branch may go away.
 
-NoPause - https://github.com/FormerLurker/Octolapse/archive/NoPause.zip - This repo requires OctoPrint V1.3.7, but has most (all hopefully) race conditions eliminated.  A new feature within OctoPrint is utilized (job_on_hold) that allows Octolapse to run without pausing the print, and without dangerous race conditions.
+NoPause - https://github.com/FormerLurker/Octolapse/archive/NoPause.zip - As of 2018-03-22 NoPause and Master contain the same code, except for some image references to the NoPause branch.  This branch may go away.  This branch started when new features were added to OctoPrint 1.3.7 that allowed me to implement a snapshot routine that does not need to pause the printer.  This greatly simplified the code, eliminated some intractable race conditions, reduced snapshot time, and improved quality.  Thank you so much for implementing the new job lock and gcode tags Gina!

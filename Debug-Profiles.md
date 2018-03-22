@@ -2,7 +2,7 @@ Here you can find Test Mode and loads of logging options to help you test and de
 
 <details>
 	<summary>click to see the tab</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_debug.png|alt=The debug profiles tab]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_tab_debug.png|alt=The debug profiles tab]]
 <br/>
         <p>You can get to the main settings by opening the Octolapse <a href="https://github.com/FormerLurker/Octolapse/wiki/Settings">settings</a> 
 and clicking on the 'Debug' tab.</p>
@@ -10,8 +10,8 @@ and clicking on the 'Debug' tab.</p>
 
 <details>
 	<summary>click to see the profile</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_debug_1.png|alt=The debug profile]]
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_debug_2.png|alt=The debug profile]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_debug_1.png|alt=The debug profile]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_debug_2.png|alt=The debug profile]]
 </details>
 
 ## Logging and the Log File

@@ -6,7 +6,7 @@ The main settings tab allows you to do the following:
 * Show or hide various information panels that can be useful for debugging or testing
 
 <details>
-	<summary>click to see the tab</summary>
+	<summary>Click to view a screenshot of the main settings tab.</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_main.png|alt=The main settings tab]]
         <br/>
         <p>You can get to the main settings tab by opening the Octolapse <a href="https://github.com/FormerLurker/Octolapse/wiki/Settings">settings</a> 
@@ -36,3 +36,20 @@ When enabled Octolapse will automatically download the most recent snapshot as s
 
 ### Animation Frames
 If auto-reload is enabled, Octolapse will keep a number of frames within your browser's cache and will attempt to build up a preview of the final timelapse.  Set to 1 to disable.
+
+## Info Panels
+Also available within the main [Octolapse tab](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab), here you have the option to enable or disable several informational panels that will display when Octolapse is running.  They appear on the main Octolapse tab.
+
+Note that these panels can use quite a bit of bandwidth, so be sure to disable them if you need to limit your bandwidth at all.
+
+### Show Position State Changes
+Octolapse will not track position if the axes are not homed, or if it encounters imperial units, or for some various other reasons.  This is a good place to look if Octolapse is not capturing any snapshots.
+
+### Show Position Changes
+Here you can see where Octoprint thinks your printhead will be based on the commands that have queued.  You can also see any offsets caused by the G21 command.
+
+### Show Extruder State Changes
+See if filament is primed, extruding, or if it's retracting or detracting.  If Octolapse isn't taking snapshots, and you suspect your snapshot settings, this is another place to look.  See the [Extruder State Requirements](https://github.com/FormerLurker/Octolapse/wiki/Snapshot-Profiles#extruder-state-requirements) within the snapshot profile.
+
+### Show Trigger State Changes
+Here you can see when snapshots are being captured, and by which trigger.  You'll see when each trigger is waiting to come into position, or waiting on the extruder state.  This is a great place to debug problems with you snapshot profile, or to understand the effects of many of the snapshot settings.

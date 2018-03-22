@@ -19,14 +19,14 @@ and clicking on the 'Camera' tab.
 ### Base Address
 This is the full path to the web camera.  This address can be used in the Snapshot Address Template and the Camera Settings Request Templates by using the {camera_address} replacement token.
 
-The initial setting (after install or after you restore the default settings) is based on the OctoPrint settings within the 'Webcam & Timelapse' screen.  The OctoPrint default is (I believe) http://127.0.0.1:8080/
+The initial setting (after install or after you restore the default settings) is based on the OctoPrint settings within the 'Webcam & Timelapse' screen.  The OctoPrint default is (I believe) `http://127.0.0.1:8080/`
 
 ### Snapshot Address Template
 You can either enter the full path for your webcam's snapshot page, or you can use the {camera_address} template.
 
 The default value is {camera_address}?action=snapshot.  
 
-The default full url would be http://127.0.0.1:8080/webcam/?action=snapshot
+The default full url would be `http://127.0.0.1:8080/webcam/?action=snapshot`
 
 ### Test Webcam Snapshot Address
 Click this button to make sure a snapshot can be downloaded from the provided Snapshot Address Template.  Octolapse also performs this test at the beginning of a print to make sure the webcam is working.  If it fails the test, the print will be cancelled and you'll receive an appropriate error message.

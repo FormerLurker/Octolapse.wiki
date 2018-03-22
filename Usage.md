@@ -12,7 +12,7 @@ Once Octolapse is enabled, and you've selected your configuration, you're all se
 
 When you upload your gcode to OctoPrint, make sure you upload it to the local drive, and not to the printer's built in SD card.  [Printing from the printer's internal SD card is not supported.](https://github.com/FormerLurker/Octolapse/issues/18)  You can filter from the file browser in Octoprint by clicking the wrench icon and selecting 'Only show files stored locally'.
 
-After print starts Octolapse will do its magic.  You'll be able to tell that it is running by looking at the [Octolapse Tab.](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab)  Hover over the icons to see a tool tip that will help you interpret the meaning of each icon.  Additionally, the second O in OCTOLAPSE in the menu bar will change to a camera icon while the timelapse is active.
+After the print starts Octolapse will do its magic.  You'll be able to tell that it is running by looking at the [Octolapse Tab.](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab)  Hover over the icons to see a tool tip that will help you interpret the meaning of each icon.  Additionally, the second O in OCTOLAPSE in the menu bar will change to a camera icon while the timelapse is active.
 
 Within the Tab you'll be able to see when a snapshot is triggered and when it is completed.  You'll also see a running total of the number of snapshots taken as well as how much time the snapshots have added to the print.
 

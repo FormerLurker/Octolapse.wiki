@@ -2,7 +2,7 @@ Here you can configure retraction length, speed, axis speeds, home position, pri
 
 <details>
 	<summary>click to see the tab</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_tab_printer.png|alt=The main settings tab]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_tab_printer.png|alt=The main settings tab]]
         <br/>
         <p>You can get to the printer profiles by opening the Octolapse <a href="https://github.com/FormerLurker/Octolapse/wiki/Settings">settings</a> 
 and clicking on the 'Printer' tab.
@@ -10,7 +10,7 @@ and clicking on the 'Printer' tab.
 </details>
 <details>
 	<summary>click to see the profile</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/NoPause/Extras/Wiki/assets/img/settings_profile_printer.png|alt=The printer tab]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_printer.png|alt=The printer tab]]
 </details>
 
 ## Retract/Z-Hop Distance

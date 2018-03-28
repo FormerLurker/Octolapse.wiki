@@ -3,7 +3,7 @@ Octolapse is now listed in the [plugin repository](https://plugins.octoprint.org
 As of 3/28/2018, OctoPrint v1.3.7 stable is not released.  If you want to run the latest version of Octolapse, you'll need to upgrade to the latest Maintenance RC (release candidate) of Octoprint, [which you can do directly within Octoprint!](https://discourse.octoprint.org/t/how-to-use-the-release-channels-to-help-test-release-candidates/402)  Be sure to test drive the new OctoPrint release candidate before installing Octolapse to make sure things are working properly.
 
 ## Steps prior to installation
-1.  Update OctoPrint to the latest version.  Octolapse requires OctoPrint 1.3.7 or higher.  You can check your version number by looking in the lower left hand corner of the OctoPrint home page.  [As of 3/28/2018, you must update to the latest maintenance release candidate.
+1.  Update OctoPrint to the latest version.  Octolapse requires OctoPrint 1.3.7 or higher.  You can check your version number by looking in the lower left hand corner of the OctoPrint home page.  As of 3/28/2018, you must update to the latest maintenance release candidate.
 2.  Make sure FFMpeg is installed.  [It can be found here.](https://ffmpeg.org/)  If you can currently generate timelapses with Octoprint, it is likely already installed.
 3.  Make sure your FFMpeg path is correct in the Octoprint 'Timelapse Recordings' settings.  Again, if the built-in timelapse plugin is working, FFMpeg is likely correctly configured.
 4.  Make sure your webcam is correctly configured within Octoprint.  Octolapse will try to discover your webcam settings when it is first installed, which will make setup easier.

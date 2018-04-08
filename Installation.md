@@ -44,7 +44,9 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/asse
 
 ## Notes about branches as of 2018-03-14:
 
-master - `https://github.com/FormerLurker/Octolapse/archive/master.zip` - Currently contains Octolapse V0.2.2, which is the most recent version.  This branch is compatible with OctoPrint 1.3.7 and above.  
+master - `https://github.com/FormerLurker/Octolapse/archive/master.zip` - Currently contains Octolapse V0.2.6. This branch is compatible with OctoPrint 1.3.7 and above.  
+
+rc/maintenance - `https://github.com/FormerLurker/Octolapse/archive/rc/maintenance.zip` - Currently contains Octolapse V0.3.0rc3, which is the most recent version.  This branch is compatible with OctoPrint 1.3.7 and above.  
 
 BetaDevelopment - `https://github.com/FormerLurker/Octolapse/archive/BetaDevelopment.zip` - This repo has a version of Octolapse that will work with OctoPrint versions below 1.3.7 (not sure how much below).  This version requires that the print be paused to take snapshots.  Not recommended for installation at this time due to several known issues, most of which have been resolved in the NoPause branch.  This branch may go away.
 

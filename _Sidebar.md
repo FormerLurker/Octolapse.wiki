@@ -2,6 +2,8 @@
 
 [Installation](https://github.com/FormerLurker/Octolapse/wiki/Installation)
 
+[Troubleshooting](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting)
+
 [Usage](https://github.com/FormerLurker/Octolapse/wiki/Usage)
 
 [Octolapse Tab](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab)
@@ -23,5 +25,3 @@
 --[Camera](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles)
 
 --[Debug](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)
-
--[Troubleshooting](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting)

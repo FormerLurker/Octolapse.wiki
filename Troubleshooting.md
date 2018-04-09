@@ -22,7 +22,7 @@ To fix this issue go into the Octolapse settings for your printer profile and se
 # I only see 'Welcome to Octolapse' when I go to the Octolapse tab, what gives?
 This image is a placeholder, and will be replaced with the most recent snapshot that Octolapse takes.  In other words, start a print with Octolapse enabled, and as soon as Octolapse takes a snapshot, this image will be updated.
 
-If you NEVER see any snapshot here, even after running a print, please look at the [Octolapse isn't taking any picture at all](https://github.com/FormerLurker/Octolapse/wiki/_new#octolapse-isnt-taking-any-picture-at-all) section
+If you NEVER see any snapshot here, even after running a print, please look at the [Octolapse isn't taking any picture at all](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting#octolapse-isnt-taking-any-picture-at-all) section
 
 # How do I get rid of that annoying navbar button
 Some people don't like the quick link in the navbar, and I totally understand!  Go to Settings->Octolapse and click on the main tab to control the navbar options.  You can disable it when Octolapse isn't running, or turn it off entirely!

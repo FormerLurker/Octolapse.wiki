@@ -21,6 +21,9 @@ and clicking on the 'Main' tab.
 ## Plugin Status
 Here you can enable or disable Octolapse entirely.  Note that if timelapse is currently running, it will still complete.
 
+## Snapshot Time
+Octolapse can determine the exact amount of time that it adds to your print, but this requires multiple M400 commands to be sent which can reduce quality on some printers in some situations. Because of this the snapshot time calculation has been disabled by default.  I've not personally had any issues with this option, but have heard some reports that it can cause a brief delay before/after retraction which can leave blobs on the print.
+
 ## Navbar Control
 
 When enabled, a control will appear in the navbar (to the  left of the settings button).  This control shows you when Octolapse is running, taking a snapshot, or rendering a timelapse.  If you click on the navbar control it will open the Octolapse tab.

@@ -1,0 +1,54 @@
+Having trouble getting Octolapse to work?  I'm sure you aren't alone, and I'm working hard to make the setup process faster and easier.  Hopefully these steps can help get you on your way.  If not, please create an [issue here.]()  Be sure to fill out the entire ticket!  This will help me respond quickly and keep me from pestering you for more info.
+
+# Octolapse isn't taking any picture at all
+For the most part this problem is usually related to either the start GCode in your slicer, or your printer profile in Octolapse.  I recommend turning on the position state info panel (can be done after opening the 'current settings' from the main Octolapse tab) and checking to make sure all axes get homed after you start a print, and that there are no question marks next to 'XYZ Relative' or 'Extruder Relative' (An X is fine, and means your Axes are in absolute mode).  If you see a question mark here you have two options for:
+
+* For XYZ
+Set your XYZ axis mode in your start gcode -  For the XYZ axis, this usually involves adding a G90(Absolute) or G91(Relative).  Which code you need depends on your slicer settings, but typically this is set to Absolute (g90)
+Set your XYZ mode within Octolapse to 'Absolute' or 'Relative'.  If you are SURE that your printer's XYZ axis will always be in either relative or absolute mode, you can set this here without adding G90/G91 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
+
+* For Extruder
+Set your extruder axis mode in your start gcode -  For the E axis, this usually involves adding a M84(Absolute) or M83(Relative).  Which code you need depends on your slicer settings. If you are SURE that your printer's E axis will always be in either relative or absolute mode, you can set this here without adding M84/M83 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
+
+If that doesn't help, you can try restoring the default settings, especially if you had a previous version of Octolapse installed.  It's a good idea to start with the 'Layer Trigger' snapshot profile without making any modifications since this makes it easier to debug.
+
+If you continue to have problems, please fill out an issue [here.](https://github.com/FormerLurker/Octolapse/issues)  I try to respond quickly.
+
+# Octolapse only takes a single image right at the start of my print
+This is usually caused by the printer's priming routine.  Some printers prime quite high from the bed (15mm is common), which can trick Octolapse into thinking that the first layer is at a height of 15mm.
+
+To fix this issue go into the Octolapse settings for your printer profile and set the 'priming height' option.  This height must be ABOVE the height of your first layer and AT OR BELOW the height at which your printer primes.  In version 0.3.1 all of the default printer profiles have the priming height set to 0.75mm by default (you may have to restore the default settings if you were using an earlier version to see these changes).
+
+# I only see 'Welcome to Octolapse' when I go to the Octolapse tab, what gives?
+This image is a placeholder, and will be replaced with the most recent snapshot that Octolapse takes.  In other words, start a print with Octolapse enabled, and as soon as Octolapse takes a snapshot, this image will be updated.
+
+If you NEVER see any snapshot here, even after running a print, please look at the [Octolapse isn't taking any picture at all](https://github.com/FormerLurker/Octolapse/wiki/_new#octolapse-isnt-taking-any-picture-at-all) section
+
+# How do I get rid of that annoying navbar button
+Some people don't like the quick link in the navbar, and I totally understand!  Go to Settings->Octolapse and click on the main tab to control the navbar options.  You can disable it when Octolapse isn't running, or turn it off entirely!
+
+# Why is my webcam image rotated/flipped/mirrored, but my webcam stream is not?
+Octolapse by default grabs an image from the raw stream.  This is done because multi-camera support is coming, and OctoPrint has no built in mechanism to control orientation for multiple streams.  It's easy to fix, though!  Go into your camera profile (Settings->Octolapse->Camera tab) and look for 'Snapshot Transposition Options'
+
+# Why can't I change contrast, zoom, focus, etc?
+Unfortunately at the moment I have only one webcam to test (a Logitech C920), and have been testing with mjpegstreamer (not yawcam yet).  Octolapse may be able to support your camera, but I'll need some details and someone willing to use the browser's debugger to help me determine what needs to be done.  
+
+1. Make sure your webcam works by clicking the 'Test' button inside of the camera profile.
+2. First make sure you have 'Custom Image Preferences' enabled.
+3. Test your settings via the 'Apply Now' button inside of the camera profiles.  You should (hopefully) see a change in your camera stream in 10-15 seconds.  I usually set contrast and brightness to 1 in order to test to make the change as obvious as possible (very dark image).
+4. If that doesn't work you can go into Settings->Octolapse->Debug, edit the current profile, enable 'Log Additional Information' and check the 'Log Camera Settings Changes' box.  This will create log entries in plugin_octolapse.log that might help to debug the problem.  You can download the log from Settings->Logs right from Octoprint!  Just be sure to disable 'Log Additional Info' when you are done since excess logging can cause performance problems.
+
+Please create an [issue here](https://github.com/FormerLurker/Octolapse/issues) if you can help me get other cameras working!
+
+# Cancelling/emergency stop is not working right with Octolapse
+First, try to cancel/emergency stop without Octolapse enabled to make sure it isn't some other issue.  I am actively debugging this most irritating issue, and apologize for any inconvenience.  Disconnecting and reconnecting the printer should fix the problem if it occurs for now, but look for an update soon!
+
+# I just updated Octolapse, but nothing has changed
+Octoprint may cache the old javascript and other things that will keep Octolapse UI from working properly.  Please try flushing your browser's cache.  This can usually be done in the following ways:
+
+Windows/Linux - Press "Ctrl + F5" or press "Ctrl + Shift + R"
+Mac - Press "Command + Shift + R"
+
+If that doesn't help, please submit an issue [here.](https://github.com/FormerLurker/Octolapse/issues)
+
+

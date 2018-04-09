@@ -23,3 +23,5 @@
 --[Camera](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles)
 
 --[Debug](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)
+
+-[Troubleshooting](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting)

@@ -22,13 +22,15 @@ The amount of lift in millimeters during a lift.  Octolapse uses this to detect 
 ## Axis Settings
 Set the default axis mode, control detraction/retraction speed and length. Used for both snapshot GCode generation and position/state detection.
 ### Axis Speeds
-Set to 0 to use the previous axis speed (not recommended)
+Octolapse needs to know about your axis speeds so that it can retract, lift, and travel at the proper speeds.  Improper settings here can slow down your prints and reduce quality, so be sure to check your slicer settings for the correct settings.
 
-Note that all axis speeds are in millimeters per minute, instead of the mm/s that most slicers use. To convert from mm/s to mm/min, simply multiply mm/s by 60.  
+Note:  Setting the axis speed to 0 will cause Octolapse to use the current printer speed.  This is not usually recommended because this speed is unpredictable.
+#### Axis Speed Display Units
+This option allows you to switch between millimeters per minute (mm/min) and millimeters per second (mm/sec).  
 #### Movement Speed
-This is the speed Octolapse will use for travel when taking a snapshot.  Set to 0 to use the previous axis speed (not recommended)
+This is the speed Octolapse will use for travel when taking a snapshot.
 #### Retraction Speed
-This is the speed Octolapse will use when retracting.  Set to 0 to use the previous axis speed (not recommended)
+This is the speed Octolapse will use when retracting.
 #### Detraction Speed
 This is the speed Octolapse will use for detracting. If you are unsure of this setting, use the retraction speed.  
 #### Z Movement Speed
@@ -78,6 +80,6 @@ Octolapse needs to compare lots of floating point numbers.  Also, your printer i
 When GCode Triggering is enabled (snapshot settings) This command will be detected by Octolapse.  When it appears in the gcode file, a snapshot will be taken (depending on the gcode trigger settings).
 
 ### Priming Height
-Some printers prime at some height above the print bed.  This confuses Octolapse into believing that layer 1 is at this priming height.  
+Some printers prime at some height above the print bed.  This confuses Octolapse's layer trigger into believing that layer 1 is at this priming height.  The priming height must be set HIGHER than your layer height but AT OR BELOW the height at which your printer primes.  The default profiles use 0.75mm as a default since this is usually well above the maximum layer height, and well below the height at which your printer primes.
 
-If the priming height is set, extrusion must occur BELOW the priming height before layer detection begins.
+Note that some printers prime directly on the bed (Prusa MK2/MK3 as an example), usually at a slightly higher level than your first layer height.  This can cause a snapshot to be taken BEFORE the prime when using a layer/height trigger.  If this is a problem, you can set the priming height to match the priming layer height exactly providing that the priming is taking place ABOVE your first layer height.  Generally this doesn't cause a problem, though.

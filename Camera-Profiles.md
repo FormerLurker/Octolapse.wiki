@@ -43,6 +43,16 @@ In general if your delay needs to be very high in order to get a clear image, th
 4.  SECURE YOUR CAMERA!  A loose or wobbly camera will affect your timelapse.  There is no way to get a smooth timelapse if the camera is bouncing around or sliding.
 5.  Consider adding vibration dampening to your camera/printer, or move your camera to another structure. 
 
+### Snapshot Transposition Options
+Are your snapshots upside-down, rotated or transposed?  You can fix this with the snapshot transposition option.  These options are available:
+
+* Flip Left and Right
+* Flip Top and Bottom
+* Rotate 90 Degrees
+* Rotate 180 Degrees
+* Rotate 270 Degrees
+* Transpose
+
 ## Custom Image Preferences
 When enabled, Octolapse will attempt to apply your custom settings to the camera before every print.  Not all cameras are capable of using all of the settings, sorry.
 

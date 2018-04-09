@@ -1,6 +1,6 @@
 Octolapse is now listed in the [plugin repository](https://plugins.octoprint.org/) as long as you are running OctoPrint v1.3.7 rc1 or higher!  There are older versions of Octolapse that sort of work with older versions of OctoPrint, but you really want the newest version.  There were several unsolvable issues that have been fixed due to a new feature that was first included in v1.3.7 rc1.  A big thanks to Gina Häußge, who is an excellent programmer and a great person, for adding the key features that made a stable version Octolapse (eventually) possible.
 
-As of 3/28/2018, OctoPrint v1.3.7 stable is not released.  If you want to run the latest version of Octolapse, you'll need to upgrade to the latest Maintenance RC (release candidate) of Octoprint, [which you can do directly within Octoprint!](https://discourse.octoprint.org/t/how-to-use-the-release-channels-to-help-test-release-candidates/402)  Be sure to test drive the new OctoPrint release candidate before installing Octolapse to make sure things are working properly.
+Update: As of 4/9/2018, OctoPrint v1.3.7 stable is out, so update today!  
 
 ## Steps prior to installation
 1.  Update OctoPrint to the latest version.  Octolapse requires OctoPrint 1.3.7 or higher.  You can check your version number by looking in the lower left hand corner of the OctoPrint home page.  As of 3/28/2018, you must update to the latest maintenance release candidate.

@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/asse
 5.  [Type 'octolapse' (without the 's) into the search box and click 'Intall' when the Octolapse plugin appears.](https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/installation_plugin_manager_install_from_repo.png)
 6.  After installation is complete, follow the prompts to restart Octoprint.
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
-9.  If you were using a version of Octolapse prior to v0.2.2 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)  You can find the Octolapse version number from within the Octolapse settings in the About tab.
+9.  If you were using a version of Octolapse prior to v0.3.0rc1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)  You can find the Octolapse version number from within the Octolapse settings in the About tab.
 
 If you want to install a specific branch, see 'Manually installing a specific branch' below
 ### Steps after installation

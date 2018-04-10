@@ -75,7 +75,7 @@ Unfortunately at the moment I have only one webcam to test (a Logitech C920), an
 Please create an [issue here](https://github.com/FormerLurker/Octolapse/issues) if you can help me get other cameras working!
 
 # Cancelling/emergency stop is not working right with Octolapse
-First, try to cancel/emergency stop without Octolapse enabled to make sure it isn't some other issue.  I am actively debugging this most irritating issue, and apologize for any inconvenience.  Disconnecting and reconnecting the printer should fix the problem if it occurs for now, but look for an update soon!
+First, try to cancel/emergency stop without Octolapse enabled to make sure it isn't some other issue.  There are a few known issues within OctoPrint involving cancel and disconnect, and I'm not 100% sure if any of these problems are related to that.  I am actively debugging this at the moment and apologize for any inconvenience.  Disconnecting and reconnecting the printer should fix the problem if it occurs for now, but look for an update soon, either for OctoPrint or Octolapse!
 
 # I just updated Octolapse, but nothing has changed
 Octoprint may cache the old javascript and other things that will keep Octolapse UI from working properly.  Please try flushing your browser's cache.  This can usually be done in the following ways:

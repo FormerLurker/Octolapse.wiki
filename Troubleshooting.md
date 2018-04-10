@@ -1,14 +1,46 @@
 Having trouble getting Octolapse to work?  I'm sure you aren't alone, and I'm working hard to make the setup process faster and easier.  Hopefully these steps can help get you on your way.  If not, please create an [issue here.]()  Be sure to fill out the entire ticket!  This will help me respond quickly and keep me from pestering you for more info.
 
 # Octolapse isn't taking any picture at all
-For the most part this problem is usually related to either the start GCode in your slicer, or your printer profile in Octolapse.  I recommend turning on the position state info panel (can be done after opening the 'current settings' from the main Octolapse tab) and checking to make sure all axes get homed after you start a print, and that there are no question marks next to 'XYZ Relative' or 'Extruder Relative' (An X is fine, and means your Axes are in absolute mode).  If you see a question mark here you have two options for:
+For the most part this problem is usually related to either the start GCode in your slicer, or your printer profile in Octolapse.  I recommend turning on the position state info panel (can be done after opening the 'current settings' from the main Octolapse tab) and checking to make sure all axes get homed after you start a print, and that there are no question marks next to 'XYZ Relative' or 'Extruder Relative' (An X is fine, and means your Axes are in absolute mode).  If you see a question mark here you have two options for XYZ and E:
 
-* For XYZ
-Set your XYZ axis mode in your start gcode -  For the XYZ axis, this usually involves adding a G90(Absolute) or G91(Relative).  Which code you need depends on your slicer settings, but typically this is set to Absolute (g90)
-Set your XYZ mode within Octolapse to 'Absolute' or 'Relative'.  If you are SURE that your printer's XYZ axis will always be in either relative or absolute mode, you can set this here without adding G90/G91 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
+## For XYZ
 
-* For Extruder
-Set your extruder axis mode in your start gcode -  For the E axis, this usually involves adding a M84(Absolute) or M83(Relative).  Which code you need depends on your slicer settings. If you are SURE that your printer's E axis will always be in either relative or absolute mode, you can set this here without adding M84/M83 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
+1.  Set your XYZ axis mode in your start gcode.  This usually involves adding a G90(Absolute) or a G91(Relative) command to the start GCode.  Which code you need depends on your slicer settings, but typically this is set to Absolute (g90)
+2.  Set your XYZ mode within Octolapse to 'Absolute' or 'Relative' within the Octolapse printer profile.  If you are SURE that your printer's XYZ axis will always be in either relative or absolute mode, you can set this here without adding G90/G91 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
+
+## For Extruder (E)
+1.  Set your extruder axis mode in your start gcode.  This usually involves adding a M84(Absolute) or M83(Relative) command to the start GCode.  Which code you need depends on your slicer settings. 
+2.  Set your E axis mode to 'Absolute' or 'Relative' within the Octolapse printer profile.  If you are SURE that your printer's E axis will always be in either relative or absolute mode, you can set this here without adding M84/M83 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
+
+When adding these gcodes, it's important that you understand what is happening.  If you change the start XYZ or E axis coordinate system incorrectly, your printhead might rampage around to unexpected locations (which is why Octolapse defaults to requiring and explicit command to set the coordinate system).
+
+Example start gcode WITHOUT G90/G91 and M84/M83:
+; Start G-Code sequence START
+T? ; Select the proper tool
+M104 S[first_layer_temperature]
+M140 S[first_layer_bed_temperature]
+M109 S[first_layer_temperature]
+M190 S[first_layer_bed_temperature]
+G21 ; set units to millimeters
+G28 W ; Home without mesh leveling
+G80 ; Prusa specific mesh bed leveling command
+G92 E0.0 ; force E to 0.0
+
+Example after adding gcodes for Absolute XYZ and Relative extrusion:
+; Start G-Code sequence START
+T? ; Select the proper tool
+M104 S[first_layer_temperature]
+M140 S[first_layer_bed_temperature]
+M109 S[first_layer_temperature]
+M190 S[first_layer_bed_temperature]
+G21 ; set units to millimeters
+G90 ; use absolute coordinates
+M83 ; use relative distances for extrusion
+G28 W ; Home without mesh leveling
+G80 ; Prusa specific mesh bed leveling command
+G92 E0.0 ; force E to 0.0
+
+I STRONGLY recommend running a short test print with Octolapse DISABLED once you change your start gcode.  This is to ensure that the GCode is working properly.  Be ready to stop the print in case it goes haywire!  Using the wrong coordinate system might crash your nozzle into the bed, so be ready!  Once you are sure the print has started properly with the new codes added (maybe after the first layer completes), turn Octolapse back on and give it a go!
 
 If that doesn't help, you can try restoring the default settings, especially if you had a previous version of Octolapse installed.  It's a good idea to start with the 'Layer Trigger' snapshot profile without making any modifications since this makes it easier to debug.
 

@@ -51,6 +51,8 @@ This is usually caused by the printer's priming routine.  Some printers prime qu
 
 To fix this issue go into the Octolapse settings for your printer profile and set the 'priming height' option.  This height must be ABOVE the height of your first layer and AT OR BELOW the height at which your printer primes.  In version 0.3.1 all of the default printer profiles have the priming height set to 0.75mm by default (you may have to restore the default settings if you were using an earlier version to see these changes).
 
+If you continue to have problems, please fill out an issue [here.](https://github.com/FormerLurker/Octolapse/issues)
+
 # I only see 'Welcome to Octolapse' when I go to the Octolapse tab, what gives?
 This image is a placeholder, and will be replaced with the most recent snapshot that Octolapse takes.  In other words, start a print with Octolapse enabled, and as soon as Octolapse takes a snapshot, this image will be updated.
 

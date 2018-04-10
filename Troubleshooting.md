@@ -60,7 +60,9 @@ If you NEVER see any snapshot here, even after running a print, please look at t
 Some people don't like the quick link in the navbar, and I totally understand!  Go to Settings->Octolapse and click on the main tab to control the navbar options.  You can disable it when Octolapse isn't running, or turn it off entirely!
 
 # Why is my webcam image rotated/flipped/mirrored, but my webcam stream is not?
-Octolapse by default grabs an image from the raw stream.  This is done because multi-camera support is coming, and OctoPrint has no built in mechanism to control orientation for multiple streams.  It's easy to fix, though!  Go into your camera profile (Settings->Octolapse->Camera tab) and look for 'Snapshot Transposition Options'
+Octolapse by default grabs an unaltered image from the snapshot url.  It does NOT honor the OctoPrint stream settings (Settings->Webcam & Timelapse-> Flip/Rotate)!  This is done because multi-camera support is coming, and OctoPrint has no built in mechanism to control orientation for multiple streams.  It's easy to fix, though!  Go into your camera profile (Settings->Octolapse->Camera tab) and look for 'Snapshot Transposition Options'.  Select the proper option here.
+
+IMPORTANT NOTE:  The 'latest snapshot image' on the Octolapse tab will NOT update right away.  The new setting will take effect starting with you NEXT print and should be visible immediately after Octolapse takes its next snapshot.
 
 # Why can't I change contrast, zoom, focus, etc?
 Unfortunately at the moment I have only one webcam to test (a Logitech C920), and have been testing with mjpegstreamer (not yawcam yet).  Octolapse may be able to support your camera, but I'll need some details and someone willing to use the browser's debugger to help me determine what needs to be done.  

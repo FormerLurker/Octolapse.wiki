@@ -3,12 +3,12 @@ Having trouble getting Octolapse to work?  I'm sure you aren't alone, and I'm wo
 # Octolapse isn't taking any picture at all
 For the most part this problem is usually related to either the start GCode in your slicer, or your printer profile in Octolapse.  I recommend turning on the position state info panel (can be done after opening the 'current settings' from the main Octolapse tab) and checking to make sure all axes get homed after you start a print, and that there are no question marks next to 'XYZ Relative' or 'Extruder Relative' (An X is fine, and means your Axes are in absolute mode).  If you see a question mark here you have two options for XYZ and E:
 
-## For XYZ
+## For XYZ, choose one of the following options:
 
 1.  Set your XYZ axis mode in your start gcode.  This usually involves adding a G90(Absolute) or a G91(Relative) command to the start GCode.  Which code you need depends on your slicer settings, but typically this is set to Absolute (g90)
 2.  Set your XYZ mode within Octolapse to 'Absolute' or 'Relative' within the Octolapse printer profile.  If you are SURE that your printer's XYZ axis will always be in either relative or absolute mode, you can set this here without adding G90/G91 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
 
-## For Extruder (E)
+## For Extruder (E), choose one of the following options:
 1.  Set your extruder axis mode in your start gcode.  This usually involves adding a M84(Absolute) or M83(Relative) command to the start GCode.  Which code you need depends on your slicer settings. 
 2.  Set your E axis mode to 'Absolute' or 'Relative' within the Octolapse printer profile.  If you are SURE that your printer's E axis will always be in either relative or absolute mode, you can set this here without adding M84/M83 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
 

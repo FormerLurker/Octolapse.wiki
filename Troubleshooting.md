@@ -16,30 +16,33 @@ For the most part this problem is usually related to either the start GCode in y
 When adding these gcodes, it's important that you understand what is happening.  If you change the start XYZ or E axis coordinate system incorrectly, your printhead might rampage around to unexpected locations (which is why Octolapse defaults to requiring and explicit command to set the coordinate system).
 
 Example start gcode WITHOUT G90/G91 and M84/M83:
-; Start G-Code sequence START
-T? ; Select the proper tool
-M104 S[first_layer_temperature]
-M140 S[first_layer_bed_temperature]
-M109 S[first_layer_temperature]
-M190 S[first_layer_bed_temperature]
-G21 ; set units to millimeters
-G28 W ; Home without mesh leveling
-G80 ; Prusa specific mesh bed leveling command
-G92 E0.0 ; force E to 0.0
+
+; Start G-Code sequence START<br/>
+T? ; Select the proper tool<br/>
+M104 S[first_layer_temperature]<br/>
+M140 S[first_layer_bed_temperature]<br/>
+M109 S[first_layer_temperature]<br/>
+M190 S[first_layer_bed_temperature]<br/>
+G21 ; set units to millimeters<br/>
+G28 W ; Home without mesh leveling<br/>
+G80 ; Prusa specific mesh bed leveling command<br/>
+G92 E0.0 ; force E to 0.0<br/>
 
 Example after adding gcodes for Absolute XYZ and Relative extrusion:
-; Start G-Code sequence START
-T? ; Select the proper tool
-M104 S[first_layer_temperature]
-M140 S[first_layer_bed_temperature]
-M109 S[first_layer_temperature]
-M190 S[first_layer_bed_temperature]
-G21 ; set units to millimeters
-G90 ; use absolute coordinates
-M83 ; use relative distances for extrusion
-G28 W ; Home without mesh leveling
-G80 ; Prusa specific mesh bed leveling command
-G92 E0.0 ; force E to 0.0
+
+; Start G-Code sequence START<br/>
+T? ; Select the proper tool<br/>
+M104 S[first_layer_temperature]<br/>
+M140 S[first_layer_bed_temperature]<br/>
+M109 S[first_layer_temperature]<br/>
+M190 S[first_layer_bed_temperature]<br/>
+G21 ; set units to millimeters<br/>
+G90 ; use absolute coordinates<br/>
+M83 ; use relative distances for extrusion<br/>
+G28 W ; Home without mesh leveling<br/>
+G80 ; Prusa specific mesh bed leveling command<br/>
+G92 E0.0 ; force E to 0.0<br/>
+
 
 I STRONGLY recommend running a short test print with Octolapse DISABLED once you change your start gcode.  This is to ensure that the GCode is working properly.  Be ready to stop the print in case it goes haywire!  Using the wrong coordinate system might crash your nozzle into the bed, so be ready!  Once you are sure the print has started properly with the new codes added (maybe after the first layer completes), turn Octolapse back on and give it a go!
 

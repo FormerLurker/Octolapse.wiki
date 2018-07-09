@@ -56,6 +56,19 @@ Are your snapshots upside-down, rotated or transposed?  You can fix this with th
 ## Custom Image Preferences
 When enabled, Octolapse will attempt to apply your custom settings to the camera before every print.  Not all cameras are capable of using all of the settings, sorry.
 
+### Required octopi.txt changes to use custom image preferences
+If you are using octopi, to use the custom image preferences you'll need to make a small adjustment to your boot/octopi.txt file.  [See this troubleshooting guide](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting#why-cant-i-change-contrast-zoom-focus-etc) to enable custom printer settings by allowing access to webcam/control.htm.
+
+### Configuring your image
+
+After you click 'Apply Now' (under general image preferences) you may have very poor image quality visible in your camera stream.  This is because every camera is different, and the default settings will probably make your image look terrible.  Expect to spend 10-15 minutes tweaking your image settings to get a good image.  I recommend the following procedure:
+
+1. Start by making sure the following options are set to automatic:  Auto White Balance Temperature = Checked, Exposure type = Auto, Autofocus Enabled = Checked
+2. Click Apply Now and note the image changes in your camera stream.
+3. Adjust the brightness, contrast, saturation and sharpness one at a time, clicking 'Apply Now' and checking the image between settings changes.  The goal is not yet to get to the image perfect, just try to improve it a bit.  You'll come back to these later probably.
+4. Put an object on your 3d printer in the center of the bed and point your camera right at it.  You want your object and printer bed to be in the same place you want to take a snapshot for your timelapse.  
+5. Uncheck 'Autofocus Enabled'.  Set the 'Absolute Focus' to 15 and click apply now. 
+
 ### General Image Preferences
 #### Apply Now
 You can test your settings by clicking the 'Apply Now' button and looking at your camera's web stream.  It may take a few seconds for the settings to be applied, so be patient.  I recommend using two browser windows, one for the Octolapse settings, and another showing your webcam.  Octolapse does not currently have an image preview, but this is coming.

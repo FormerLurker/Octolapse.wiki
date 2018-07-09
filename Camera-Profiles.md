@@ -61,13 +61,21 @@ If you are using octopi, to use the custom image preferences you'll need to make
 
 ### Configuring your image
 
-After you click 'Apply Now' (under general image preferences) you may have very poor image quality visible in your camera stream.  This is because every camera is different, and the default settings will probably make your image look terrible.  Expect to spend 10-15 minutes tweaking your image settings to get a good image.  I recommend the following procedure:
+After you click 'Apply Now' (under general image preferences) you may have very poor image quality visible in your camera stream.  This is because every camera is different, and the default settings will probably make your image look terrible.  Expect to spend 10-15 minutes tweaking your image settings to get a good image.  Make sure you have good lighting, and close the blinds!  Also, it's best if your camera is running at minimum 4FPS (250MS camera delay per frame), preferably 8FPS(125MS camera delay per frame) to get a good image without having a large camera delay.
+
+I recommend the following procedure:
 
 1. Start by making sure the following options are set to automatic:  Auto White Balance Temperature = Checked, Exposure type = Auto, Autofocus Enabled = Checked
 2. Click Apply Now and note the image changes in your camera stream.
 3. Adjust the brightness, contrast, saturation and sharpness one at a time, clicking 'Apply Now' and checking the image between settings changes.  The goal is not yet to get to the image perfect, just try to improve it a bit.  You'll come back to these later probably.
 4. Put an object on your 3d printer in the center of the bed and point your camera right at it.  You want your object and printer bed to be in the same place you want to take a snapshot for your timelapse.  
-5. Uncheck 'Autofocus Enabled'.  Set the 'Absolute Focus' to 15 and click apply now. 
+5. Uncheck 'Autofocus Enabled'.  Set the 'Absolute Focus' to 15 and click 'apply now'. If your image is not sharp (it won't be), increment your focus by about 5 and repeat this step.  Once it gets clear(ish) such that the next adjustment makes the image LESS SHARP, start reducing the focus by 1 or 2 until you are happy with the focus.
+6. Set 'Exposure Type' to 'Manual'.  Start with the gain at 0 and exposure at 3.  Keep increasing exposure until you have a good image.  Now bump up the gain by about 20 until the image is both bright enough and has good color.  Then decrease the exposure by 10 and see if raising the gain can give you a good image.  The goal here is to reduce the exposure by as much as possible without having terrible color (due to the gain).
+7.  Uncheck 'Auto White Balance Temperature' and change the 'White Balance Temperature' to 2000 and click 'Apply Now'.  Increase the color temp by 500 until the colors start to look accurate.  Note that the colors will shift from blueish to reddish.
+8.  Go back to brightness/contrast/saturation and tweak some more.  If you are not satisfied with the color/brightness here try going back to the exposure settings and raise the exposure if the image is too dark or lower it if it's washed out.  Lower the gain/saturation if the colors are fuzzy and over-saturated.
+9.  SAVE YOUR CHANGES BEFORE EXITING YOUR PROFILE!  Otherwise you'll have to go through all of this again!
+
+Now you should have a camera profile with no automatic settings at all.  This should give you (as long as your lighting conditions are stable) minimize lighting changes between snapshots, giving you that butter smooth timelapse that you're craving :)
 
 ### General Image Preferences
 #### Apply Now

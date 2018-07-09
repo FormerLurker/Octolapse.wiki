@@ -71,6 +71,21 @@ Octolapse by default grabs an unaltered image from the snapshot url.  It does NO
 IMPORTANT NOTE:  The 'latest snapshot image' on the Octolapse tab will NOT update right away.  The new setting will take effect starting with you NEXT print and should be visible immediately after Octolapse takes its next snapshot.
 
 # Why can't I change contrast, zoom, focus, etc?
+In recent versions of Octopi, the default mjpegstreamer control.htm page is disabled.  In order to automatically adjust camera settings, Octolapse needs access to control.htm.  To enable access you must manually edit boot/octopi.txt and change the following lines:
+
+`camera_http_webroot="./www-octopi"`
+`camera_http_options="-n"`
+
+to this:
+
+`camera_http_webroot="./www"`
+`camera_http_options=""`
+
+Then reboot your pi.  You should be able to test the changes by opening a browser window to your camera's stream (the OctoPrint control panel works well for this), and open your Octolapse camera profile in another browser window.  In the camera profile make sure Custom Image Preferences are enabled.  Next, Change a few of the camera preferences and click 'Apply Now'.  If your camera stream image changes within about 10 seconds you should be good to go! Not all settings will work with all cameras, so I recommend starting with a more common setting, like brightness or contrast, for testing purposes.
+ 
+
+**Warning:**  If your instance of Octopi is accessible from the internet and you have enabled control.htm, unauthorized users WILL be able to change your camera settings (focus, white balance, zoom, pan, etc...).  Consider this before implementing the above changes. 
+
 Unfortunately at the moment I have only one webcam to test (a Logitech C920), and have been testing with mjpegstreamer (not yawcam yet).  Octolapse may be able to support your camera, but I'll need some details and someone willing to use the browser's debugger to help me determine what needs to be done.  
 
 1. Make sure your webcam works by clicking the 'Test' button inside of the camera profile.

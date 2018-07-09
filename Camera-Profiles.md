@@ -57,6 +57,9 @@ Are your snapshots upside-down, rotated or transposed?  You can fix this with th
 When enabled, Octolapse will attempt to apply your custom settings to the camera before every print.  Not all cameras are capable of using all of the settings, sorry.
 
 ### Required octopi.txt changes to use custom image preferences
+
+_**these changes are required in order to use the custom image preferences**_
+
 If you are using octopi, to use the custom image preferences you'll need to make a small adjustment to your boot/octopi.txt file.  [See this troubleshooting guide](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting#why-cant-i-change-contrast-zoom-focus-etc) to enable custom printer settings by allowing access to webcam/control.htm.
 
 ### Configuring your image
@@ -75,7 +78,7 @@ I recommend the following procedure:
 8.  Go back to brightness/contrast/saturation and tweak some more.  If you are not satisfied with the color/brightness here try going back to the exposure settings and raise the exposure if the image is too dark or lower it if it's washed out.  Lower the gain/saturation if the colors are fuzzy and over-saturated.
 9.  SAVE YOUR CHANGES BEFORE EXITING YOUR PROFILE!  Otherwise you'll have to go through all of this again!
 
-Now you should have a camera profile with no automatic settings at all.  This should give you (as long as your lighting conditions are stable) minimize lighting changes between snapshots, giving you that butter smooth timelapse that you're craving :)
+Now you should have a camera profile with no automatic settings at all.  This should (as long as your lighting conditions are stable) minimize change between snapshots, giving you that butter smooth timelapse that you're craving :)
 
 ### General Image Preferences
 #### Apply Now

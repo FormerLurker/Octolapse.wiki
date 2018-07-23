@@ -53,6 +53,25 @@ Also check the `Single instance only` checkbox in the top right corner.
 
 You can check your run configuration by running it (`Run > Run... > Run OctoPrint server with Octolapse`). You should see a terminal pop up with the OctoPrint server's `stdout` stream. Open your browser to [`http://localhost:5000/`](http://localhost:5000/) to visit the OctoPrint server. Make sure Octolapse is installed as well.
 
+### Running on a Raspberry Pi
+**One time only**
+- Generate SSH key.
+- Copy to Raspberry Pi.
+
+**How to run**
+- Zip the plugin up. `zip -FSr /tmp/octolapse-local-dev.zip Octolapse/`
+- sFTP the fle over to the Pi. `sftp pi@<ip-address-of-pi>:/tmp <<< $'put /tmp/octolapse-local-dev.zip'`
+- Uninstall/Install/Cleanup. `ssh pi@<ip-address-of-pi> "/home/pi/oprint/bin/python -m pip uninstall --yes Octolapse && /home/pi/oprint/bin/python -m pip install /tmp/octolapse-local-dev.zip --no-cache-dir && rm /tmp/octolapse-local-dev.zip"`
+
+**Integration into Pycharm**
+Create a new Run Configuration with the following fields:
+
+**Name:** `Install local Octolapse to Pi`
+**Script:** `zip -FSr /tmp/octolapse-local-dev.zip Octolapse/ && sftp pi@<ip-address-of-pi>:/tmp <<< $'put /tmp/octolapse-local-dev.zip' && ssh pi@<ip-address-of-pi> "/home/pi/oprint/bin/python -m pip uninstall --yes Octolapse && /home/pi/oprint/bin/python -m pip install /tmp/octolapse-local-dev.zip --no-cache-dir && rm /tmp/octolapse-local-dev.zip"`
+**Interpreter path:** `/bin/bash`
+**Interpreter options:** `-c`
+**Working directory:** `<path-to-octolapse>`
+
 ## Logging
 Octolapse uses OctoPrint's logging interfaces where possible. These logs are by default stored in `~/.octoprint/logs/plugin_octolapse.log`.
 

@@ -1,5 +1,5 @@
 # Installing OctoPrint
-Since Octolapse is an OctoPrint plugin, you'll need OctoPrint to run basically anything. Follow the instructions [here](https://github.com/foosel/OctoPrint#installation) to install OctoPrint.
+Since Octolapse is an OctoPrint plugin, you'll need OctoPrint to run basically anything. Follow the instructions [here](https://github.com/foosel/OctoPrint#installation) to install OctoPrint. Some useful reading about OctoPrint plugins is available [here](http://docs.octoprint.org/en/master/plugins/index.html).
 
 # Pulling Octolapse source
 Clone Octolapse into its own folder.
@@ -9,20 +9,18 @@ Clone Octolapse into its own folder.
 # Pycharm setup
 Go to `File > Settings > Project > Project Interpreter` and change the project interpreter to the one you created during the OctoPrint install (it should point to `OctoPrint/venv/bin/python2.7`).
 
-In order to standardize formatting across many editors and IDEs, we use EditorConfig. Go to `File > Settings > Plugins` and install the EditorConfig plugin. This will automatically detect the `.editorconfig` file at the root level of the repository and load the correct settings.
+In order to standardize formatting across many editors and IDEs, we use [**EditorConfig**](https://editorconfig.org/). Go to `File > Settings > Plugins` and install the [**EditorConfig plugin**](https://plugins.jetbrains.com/plugin/7294-editorconfig). This will automatically detect the `.editorconfig` file at the root level of the repository and load the correct settings.
 
 ## Configuring and running unit tests
 Right click on `octoprint_octolapse/test` and select **Run Twisted Trial in test** to run all tests.
 
 ## Running an OctoPrint server
-Go to `File > Settings > Plugins` and install the **BashSupport** plugin.
+Go to `File > Settings > Plugins` and install the [**BashSupport plugin**](https://plugins.jetbrains.com/plugin/4230-bashsupport).
 
 ### Install Octolapse
 Start by setting up a run configuration that will install Octolapse.
 
 Go to `Run > Edit Configurations` Add a new run configuration for Bash. Fill out the following fields:
-
-Then go to `Run > Run... > Edit Configurations` Add a new run configuration for Bash. Fill out the following fields:
 
 **Name:** `Install Octolapse`
 
@@ -53,13 +51,15 @@ Return to `Run > Run... > Edit Configurations` Add another new run configuration
 
 Also check the `Single instance only` checkbox in the top right corner.
 
-You can check your run configuration by running it (`Run > Run... > Run OctoPrint server with Octolapse`). You should see a terminal pop up with the OctoPrint server's `stdout` stream. Open your browser to `http://localhost:5000/` to visit the OctoPrint server. Make sure Octolapse is installed as well.
+You can check your run configuration by running it (`Run > Run... > Run OctoPrint server with Octolapse`). You should see a terminal pop up with the OctoPrint server's `stdout` stream. Open your browser to [`http://localhost:5000/`](http://localhost:5000/) to visit the OctoPrint server. Make sure Octolapse is installed as well.
 
 # Running on a Raspberry Pi
 Uninstall any current version of Octolapse and install a new version directly via `Plugin Manager > Get More...` You may wish to use _...from URL_ or _...from an uploaded archive_.
 
-# Test mode/Test printer
+# Virtual printer/Test mode
 OctoPrint includes a virtual printer for testing purposes. Read more [here](http://docs.octoprint.org/en/master/development/virtual_printer.html).
+
+Octolapse also includes a test mode in which all heating and extrusion commands are stripped. Documentation on that is available [here](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles#test-mode).
 
 # Release cycle
 1. Development is done on the `devel` branch.

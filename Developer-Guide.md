@@ -53,6 +53,11 @@ Also check the `Single instance only` checkbox in the top right corner.
 
 You can check your run configuration by running it (`Run > Run... > Run OctoPrint server with Octolapse`). You should see a terminal pop up with the OctoPrint server's `stdout` stream. Open your browser to [`http://localhost:5000/`](http://localhost:5000/) to visit the OctoPrint server. Make sure Octolapse is installed as well.
 
+## Logging
+Octolapse uses OctoPrint's logging interfaces where possible. These logs are by default stored in `~/.octoprint/logs/plugin_octolapse.log`.
+
+Your browser may also show useful JavaScript errors if you are working on the UI.
+
 # Running on a Raspberry Pi
 Uninstall any current version of Octolapse and install a new version directly via `Plugin Manager > Get More...` You may wish to use _...from URL_ or _...from an uploaded archive_.
 

@@ -96,6 +96,7 @@ by removing the # at the front of the line.
 I put my script in /home/pi/scripts like so:
 
 `cd /home/pi/scripts`
+
 `nano take-snapshot.sh`
 
 Paste in the script above and press ctrl + o and then Enter to save.  Then press ctrl + x to exit.

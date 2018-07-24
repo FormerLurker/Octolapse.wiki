@@ -20,7 +20,9 @@ Go to `File > Settings > Plugins` and install the [**BashSupport plugin**](https
 ### Install Octolapse
 Start by setting up a run configuration that will install Octolapse.
 
-Go to `Run > Edit Configurations` Add a new run configuration for Bash. Fill out the following fields:
+Go to `Run > Edit Configurations` Add a new run configuration for Bash. Fill out the fields as follows:
+
+![install octolapse pycharm run configuration](https://user-images.githubusercontent.com/8551479/43109097-0547f550-8eb3-11e8-80f2-4674022de3f8.png)
 
 **Name:** `Install Octolapse`
 
@@ -37,7 +39,9 @@ Also check the `Single instance only` checkbox in the top right corner.
 You can check your run configuration by running it (`Run > Run... > Install Octolapse`).
 
 ### Run OctoPrint
-Return to `Run > Run... > Edit Configurations` Add another new run configuration for Bash. Fill out the following fields:
+Return to `Run > Run... > Edit Configurations`. Add another new run configuration for Bash. Again, fill out the fields as follows:
+
+![run octoprint locally pycharm run configuration](https://user-images.githubusercontent.com/8551479/43109098-0557400a-8eb3-11e8-8f35-bd82ca5ed8ef.png)
 
 **Name:** `OctoPrint Server with Octolapse`
 
@@ -55,16 +59,22 @@ You can check your run configuration by running it (`Run > Run... > Run OctoPrin
 
 ### Running on a Raspberry Pi
 **One time only**
-- Generate SSH key.
-- Copy to Raspberry Pi.
+For your first setup, you'll need to setup SSH access via public/private key.
+1. Generate SSH key. Run `ssh-keygen` and follow the prompts. It's fine to leave everything as defaults.
+2. Copy to Raspberry Pi. `ssh-id-copy pi@<ip-address-of-pi>` can be useful for this.
+3. You should now be able to log into the Raspberry Pi without entering a password. Test with `ssh pi@<ip-address-of-pi>`.
 
 **How to run**
-- Zip the plugin up. `zip -FSr /tmp/octolapse-local-dev.zip Octolapse/`
-- sFTP the fle over to the Pi. `sftp pi@<ip-address-of-pi>:/tmp <<< $'put /tmp/octolapse-local-dev.zip'`
-- Uninstall/Install/Cleanup. `ssh pi@<ip-address-of-pi> "/home/pi/oprint/bin/python -m pip uninstall --yes Octolapse && /home/pi/oprint/bin/python -m pip install /tmp/octolapse-local-dev.zip --no-cache-dir && rm /tmp/octolapse-local-dev.zip"`
+The steps we'll be following to run the local copy of Octolapse on a remote Raspberry Pi is as follows:
+
+1. Zip the plugin up. `zip -FSr /tmp/octolapse-local-dev.zip Octolapse/`
+2. sFTP the fle over to the Pi. `sftp pi@<ip-address-of-pi>:/tmp <<< $'put /tmp/octolapse-local-dev.zip'`
+3. Uninstall/Install/Cleanup. `ssh pi@<ip-address-of-pi> "/home/pi/oprint/bin/python -m pip uninstall --yes Octolapse && /home/pi/oprint/bin/python -m pip install /tmp/octolapse-local-dev.zip --no-cache-dir && rm /tmp/octolapse-local-dev.zip"`
 
 **Integration into Pycharm**
-Create a new Run Configuration with the following fields:
+You guessed it: create a new Run Configuration with the following fields:
+
+![install local octolapse to raspberry pi pycharm run configuration](https://user-images.githubusercontent.com/8551479/43109096-053ae64e-8eb3-11e8-8831-d9ebd3e32952.png)
 
 **Name:** `Install local Octolapse to Pi`
 **Script:** `zip -FSr /tmp/octolapse-local-dev.zip Octolapse/ && sftp pi@<ip-address-of-pi>:/tmp <<< $'put /tmp/octolapse-local-dev.zip' && ssh pi@<ip-address-of-pi> "/home/pi/oprint/bin/python -m pip uninstall --yes Octolapse && /home/pi/oprint/bin/python -m pip install /tmp/octolapse-local-dev.zip --no-cache-dir && rm /tmp/octolapse-local-dev.zip"`

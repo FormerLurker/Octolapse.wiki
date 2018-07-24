@@ -77,18 +77,19 @@ You guessed it: create a new Run Configuration with the following fields:
 ![install local octolapse to raspberry pi pycharm run configuration](https://user-images.githubusercontent.com/8551479/43109096-053ae64e-8eb3-11e8-8831-d9ebd3e32952.png)
 
 **Name:** `Install local Octolapse to Pi`
+
 **Script:** `zip -FSr /tmp/octolapse-local-dev.zip Octolapse/ && sftp pi@<ip-address-of-pi>:/tmp <<< $'put /tmp/octolapse-local-dev.zip' && ssh pi@<ip-address-of-pi> "/home/pi/oprint/bin/python -m pip uninstall --yes Octolapse && /home/pi/oprint/bin/python -m pip install /tmp/octolapse-local-dev.zip --no-cache-dir && rm /tmp/octolapse-local-dev.zip"`
+
 **Interpreter path:** `/bin/bash`
+
 **Interpreter options:** `-c`
+
 **Working directory:** `<path-to-octolapse>`
 
 ## Logging
 Octolapse uses OctoPrint's logging interfaces where possible. These logs are by default stored in `~/.octoprint/logs/plugin_octolapse.log`.
 
 Your browser may also show useful JavaScript errors if you are working on the UI.
-
-# Running on a Raspberry Pi
-Uninstall any current version of Octolapse and install a new version directly via `Plugin Manager > Get More...` You may wish to use _...from URL_ or _...from an uploaded archive_.
 
 # Virtual printer/Test mode
 OctoPrint includes a virtual printer for testing purposes. Read more [here](http://docs.octoprint.org/en/master/development/virtual_printer.html).

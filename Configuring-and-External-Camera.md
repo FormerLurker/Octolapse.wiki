@@ -7,8 +7,8 @@ In order to access the new feature you need to download v0.3.3rc1.dev.  This is 
 
 Simply go into the plugin manager, click 'Get More' and enter the above url into the box labeled '... from URL'.  Restart when prompted.  After the restart, make sure you clear your browser cache by pressing ctrl + F5
 
-##Linux - OctoPi Installation
-This example install uses [GPhoto2](http://gphoto.org/) to acquire the images from your DSLR.  I had some trouble with installation on my pi, so let me know if you have problems installing.
+## Step 2 - OctoPi Installation
+Similar steps would be needed for a non/raspberry pi Linux setup.  This example install uses [GPhoto2](http://gphoto.org/) to acquire the images from your DSLR.  I had some trouble with installation on my pi, so let me know if you have problems installing.
 
 [Here is a list of compatible cameras.](http://gphoto.org/proj/libgphoto2/support.php)
 
@@ -43,10 +43,11 @@ You should now see a new image in the current folder.  If you have problems here
 
 Now you will need to create a script to download your images.  Below is a sample script I used on my pi that creates the proper directory if it doesn't exist, and saves the resulting image to the new directory:
 
-`#!/bin/sh`
 
-`# Put the arguments sent by Octolapse into variables for easy use`
+
 ```
+#!/bin/sh
+# Put the arguments sent by Octolapse into variables for easy use
 SNAPSHOT_NUMBER=$1
 DELAY_SECONDS=$2
 DATA_DIRECTORY=$3
@@ -67,7 +68,7 @@ fi
 # Capture and download a snapshot with sudo
 echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
 ```
-For some reason I can't get gphoto2 to work without using sudo, but it could be an installation problem.  You can either
+For some reason I can't get gphoto2 to work without using sudo, but it could be an installation problem.  I could download images within the shell, but the image download failed with a permissions error when running through Octolapse (even though creating the directory worked fine).  You can either:
 
 1.  Put your root password (the same one you use for SSH) in the above script.
 

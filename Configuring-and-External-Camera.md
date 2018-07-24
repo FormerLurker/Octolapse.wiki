@@ -21,15 +21,17 @@ Now plug in your DSLR via usb, power it up, and execute the following command to
 `gphoto2 --auto-detect`
 
 If things are working properly You should get something similar to the following:
-
-`Model                          Port`
-`----------------------------------------------------------`
-`Nikon DSC D5200                usb:001,016`
-
+```
+Model                          Port
+----------------------------------------------------------
+Nikon DSC D5200                usb:001,016
+```
 If there are no cameras detected you will get the following output:
 
-`Model                          Port`
-`----------------------------------------------------------`
+```
+Model                          Port
+----------------------------------------------------------
+```
 
 If things are working you should be able to run the following command to acquire an image:
 

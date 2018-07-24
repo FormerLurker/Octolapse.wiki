@@ -1,3 +1,5 @@
+Note:  These instructions are in beta.  Please notify me with any issues or corrections, or just to say things worked for you.
+
 Octolapse now supports external cameras by calling an external script.  The script is responsible for acquiring an image.  Optionally the script can put the resulting image in the proper place so that Octolapse can render the resulting timelapse.
 
 ## Step 1 - Installing the Latest Octolapse
@@ -13,8 +15,13 @@ Similar steps would be needed for a non/raspberry pi Linux setup.  This example 
 [Here is a list of compatible cameras.](http://gphoto.org/proj/libgphoto2/support.php)
 
 Use SSH or some other method to open a shell and execute the following command:
-
-`sudo apt-get install gphoto2`
+```
+sudo apt-get install gphoto2`
+```
+Note:  If you have problems with the above install command you might need to install libgphoto2.  Please let me know if you need to install it by running this command and then retrying the gphoto2 install:
+```
+sudo apt-get install libgphoto2-dev
+```
 
 Now plug in your DSLR via usb, power it up, and execute the following command to make sure GPhoto2 is detecting your camera:
 

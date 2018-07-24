@@ -16,7 +16,7 @@ Similar steps would be needed for a non/raspberry pi Linux setup.  This example 
 
 Use SSH or some other method to open a shell and execute the following command:
 ```
-sudo apt-get install gphoto2`
+sudo apt-get install gphoto2
 ```
 Note:  If you have problems with the above install command you might need to install libgphoto2.  Please let me know if you need to install it by running this command and then retrying the gphoto2 install:
 ```

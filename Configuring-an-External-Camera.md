@@ -75,7 +75,7 @@ fi
 # uncomment this line and comment out the next
 # gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
 # Capture and download a snapshot with sudo
-echo "raspberry" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
 
 if [ ! -f "${SNAPSHOT_FULL_PATH}" ];
 then

@@ -65,7 +65,7 @@ SNAPSHOT_FILENAME=$5
 SNAPSHOT_FULL_PATH=$6
 
 # Check to see if the snapshot directory exists
-if [ ! -d "{$SNAPSHOT_DIRECTORY}" ];
+if [ ! -d "${SNAPSHOT_DIRECTORY}" ];
 then
   echo "Creating directory: ${SNAPSHOT_DIRECTORY}"
   mkdir -p "${SNAPSHOT_DIRECTORY}"
@@ -75,7 +75,13 @@ fi
 # uncomment this line and comment out the next
 # gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
 # Capture and download a snapshot with sudo
-echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+echo "raspberry" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+
+if [ ! -f "${SNAPSHOT_FULL_PATH}" ];
+then
+  echo "The snapshot was not found in the expected directory: '${SNAPSHOT_FULL_PATH}'." >&2 
+  exit 1
+fi
 ```
 For some reason I can't get gphoto2 to work without using sudo, but it could be an installation problem.  I could download images within the shell, but the image download failed with a permissions error when running through Octolapse (even though creating the directory worked fine).  You can either:
 

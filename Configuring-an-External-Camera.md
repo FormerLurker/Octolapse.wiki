@@ -5,7 +5,7 @@ Octolapse now supports external cameras by calling an external script.  The scri
 ## Step 1 - Installing the Latest Octolapse
 In order to access the new feature you need to download v0.3.3rc1.dev.  This is currently not available as a public release, but can be installed here for the time being:
 
-`https://github.com/FormerLurker/Octolapse/archive/devel.zip`
+`https://github.com/FormerLurker/Octolapse/archive/7c631dfb78411135399953f7e92dda641ff32419.zip`
 
 Simply go into the plugin manager, click 'Get More' and enter the above url into the box labeled '... from URL'.  Restart when prompted.  After the restart, make sure you clear your browser cache by pressing ctrl + F5
 

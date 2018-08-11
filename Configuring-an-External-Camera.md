@@ -124,7 +124,7 @@ Finally set the 'Snapshot Delay' to 0 and save your profile.
 
 That should be it as far as configuration goes!  Now run a short test print.  You should hear your camera snapping away during the snapshot phase.  Also, there should be some snapshots going into a new folder created within the following directory:
 ```
-/home/pi/.octoprint/data/octolapse/tempsnapshots/SOME_DIRECTORY_NAME_HERE/
+/home/pi/.octoprint/data/octolapse/snapshots/SOME_GUID_HERE/THE_CAMERA_GUID_HERE
 ```
 If images aren't going into the above directory you may need to use the 'sudo' version above.  I need to figure that out.
 

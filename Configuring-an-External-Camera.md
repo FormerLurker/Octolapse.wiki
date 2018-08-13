@@ -120,7 +120,7 @@ Next enter the following for 'Snapshot Acquire Script'
 
 `/home/pi/scripts/take-snapshot.sh`
 
-Finally set the 'Snapshot Delay' to 0 and save your profile.
+Set the 'Snapshot Delay' to 0 since the script won't exit until the photo is taken and downloaded.  It's a good idea to turn the snapshot timeout up to 10000 (10 seconds) while you are testing to make sure your camera has enough time to take and download the photo, especially at higher resolutions.  Finally save your profile.
 
 That should be it as far as configuration goes!  Now run a short test print.  You should hear your camera snapping away during the snapshot phase.  Also, there should be some snapshots going into a new folder created within the following directory:
 ```

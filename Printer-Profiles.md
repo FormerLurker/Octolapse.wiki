@@ -21,20 +21,41 @@ The amount of filament that is retracted in millimeters.  Octolapse uses this bo
 The amount of lift in millimeters during a lift.  Octolapse uses this to detect Z-Hops and to determine how much to lift during snapshot movements.  Set to 0 to disable lift detection and lifting during movements.
 ## Axis Settings
 Set the default axis mode, control detraction/retraction speed and length. Used for both snapshot GCode generation and position/state detection.
-### Axis Speeds
-Octolapse needs to know about your axis speeds so that it can retract, lift, and travel at the proper speeds.  Improper settings here can slow down your prints and reduce quality, so be sure to check your slicer settings for the correct settings.
-
-Note:  Setting the axis speed to 0 will cause Octolapse to use the current printer speed.  This is not usually recommended because this speed is unpredictable.
+### Slicer Speed Settings
+It is very important that you copy all speed Octolapse needs to know about your axis speeds so that it can retract, lift, and travel at the proper speeds.  Improper settings here can slow down your prints and reduce quality, so be sure to check your slicer settings for the correct settings.  
 #### Axis Speed Display Units
-This option allows you to switch between millimeters per minute (mm/min) and millimeters per second (mm/sec).  
+This option allows you to switch between millimeters per minute (mm/min) and millimeters per second (mm/sec).  Some small rounding changes can occur when switching to/from each unit.
 #### Movement Speed
-This is the speed Octolapse will use for travel when taking a snapshot.
+Also called travel speed.  This is the speed Octolapse will use for travel when taking a snapshot.  It is also used detect movement/travel for 'feature detection' within the snapshot profile.
 #### Retraction Speed
-This is the speed Octolapse will use when retracting.
+This is the speed Octolapse will use when retracting.  It is also used detect movement/travel for 'feature detection' within the snapshot profile.
 #### Detraction Speed
-This is the speed Octolapse will use for detracting. If you are unsure of this setting, use the retraction speed.  
+This is the speed Octolapse will use for detracting. If you are unsure of this setting, use the retraction speed.  It is also used detect movement/travel for 'feature detection' within the snapshot profile.
 #### Z Movement Speed
-When performing a Z-Hop, Octolapse will use the speed provided here.  This value can be hard to find without looking through sliced gcode, but is generally the same as the Movement (travel) speed.
+When performing a Z-Hop, Octolapse will use the speed provided here.  This value can be hard to find without looking through sliced gcode, but is generally the same as the Movement (travel) speed.  It is also used detect movement/travel for 'feature detection' within the snapshot profile.
+#### Perimeter Speed
+The speed at which perimeters are printed.  An optional settings used for 'feature detection'.
+#### Small Perimeter Speed
+The speed at which small perimeters are printed.  These are often external perimeters too!  This is an optional settings used for 'feature detection'.
+#### External Perimeter Speed
+The speed at which the all-important external perimeters are printed.  This is an optional settings used for 'feature detection'.
+#### Infill Speed
+The speed at which non-solid infill is printed.  This is an optional settings used for 'feature detection'.
+#### Solid Infill Speed
+The speed at which solid infill is printed.  This is an optional settings used for 'feature detection'.
+#### Top Solid Infill Speed
+The speed at which top solid infill is printed.  This is an optional settings used for 'feature detection'.
+#### Support Speed
+The speed at which supports are printed.  This is an optional settings used for 'feature detection'.
+#### Bridging Speed
+The speed at which bridges are printed.  This is an optional settings used for 'feature detection'.
+#### Gap Fill Speed
+The speed at which gaps are filled.  This is an optional settings used for 'feature detection'.
+#### First Layer Speed
+Some slicers allow you to set a fixed first layer speed.  This is an optional settings used for 'feature detection'.
+#### Speed Tolerance
+A tolerance that can be applied when checking to see if your current printer speed matches the speed settings above.  This is useful to handle rounding and precision error when converting to and from mm/min to mm/sec.
+
 ### Axis Mode
 Set the default axis relative/absolute mode. It is highly recommended that you require explicit commands to set the axis modes, but some slicers do not do this by default. Use caution when settings a default mode.
 #### X/Y/Z Axis Mode

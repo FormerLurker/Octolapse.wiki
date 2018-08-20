@@ -34,8 +34,24 @@ For example, a 10 second fixed length video with 1 second of pre roll and 1 seco
 
 that will fit to the Choose from Fixed Run Length or Fixed FPS (Frames per Second).
 
+
+#### Fixed Run Length
+The number of seconds, not including any pre or post roll, that the timelapse be after rendering.  A fixed run length is achieved by changing the number of frames per second.
+
+#### Minimum FPS
+When calculating a fixed run length, this will be the lowest framerate allowed.
+
+#### Maximum FPS
+When calculating a fixed run length, this will be the highest framerate allowed.
+
 ### FPS Type - Fixed FPS
 The entered FPS will be used regardless of the number of snapshots taken.
+
+### Pre-Roll
+Pre-roll can be used to eliminate an abrupt start to your timelapse by copying the first snapshot.  Currently pre-roll does NOT take a video.  The first frame will be visible for the number of seconds entered.
+
+### Post-Roll
+Post-roll can be used to eliminate an abrupt end to your timelapse by copying the final snapshot.  Currently post-roll does NOT take a video.  The first frame will be visible for the number of seconds entered.
 
 ### Bitrate
 This determines how much data is packed into every second of video.  In general a higher bitrate video will be better quality than a lower one.  However there are diminishing returns for higher (and lower) bitrates, and your final video will never exceed the quality of the snapshots used.

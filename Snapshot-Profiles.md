@@ -20,10 +20,13 @@ and clicking on the 'Snapshot' tab.
 ## Layer/Height Trigger
 This is the trigger you'll probably use most often.  You can trigger on every layer or at specific height increments.
 
-### Layer Change Detection - Trigger Height <= 0.0
+### Trigger Height
 To detect a layer Octolapse watches for extrusion.  After Octolapse detects that all axes are homed to a known position, it watches for extrusion below the priming height (see priming height in the printer profile settings).  The height of this extrusion determines the current layer height.  The next time an extrusion is performed on a higher layer, Octolapse will detect a layer change.
 
-### Height Change Detection - Trigger Height > 0
+#### Trigger on all layers
+To trigger on all layers, set the trigger height to 0.  Warning:  if you are printing in vase mode settings height = 0 will cause Octolapse to trigger with every movement, causing serious performance issues.  
+
+#### Trigger on height incriments
 Height changes are detected in much the same way as layer detection, except Octolapse will take at most one snapshot every increment.  For example, if your model is sliced with a layer height of 0.2mm and you set set the Trigger Height to 0.3mm, Octolapse will take a snapshots on the following layers:
 
 Before the first layer, the increment height is 0.0mm

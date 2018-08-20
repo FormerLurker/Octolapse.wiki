@@ -75,8 +75,13 @@ The lift distance is calculated by looking at the z height of the most recent ex
 
 If you use this option incorrectly no snapshots will be taken.  For example, if there are no z-hops in your print, and this setting is enabled, no snapshots will be taken.  However, if there are a LOT of z-hops, this can improve quality.
 
-## Lift and Retract
-Octolapse will optionally lift and retract before a snapshot.  This can reduce stringing and oozing.  
+## Print Quality Settings
+There are many settings available to improve print quality.  Octolapse can restrict snapshots only to certain positions, or while printing certain features (infill, perimeters, etc), and can optionally lift and retract before a snapshot.  Depending on the settings it is possible that Octolapse will not take snapshots on some layers, so make sure you understand these settings before using them.
+
+### Feature Detection
+If your printer profile speed settings match your slicer settings (and your current gcode file), these settings will allow you to enable or prevent snapshots from occurring over certain elements.  Feature detection works best if every feature is set to a unique speed.  If more than one element is printed at the same speed, Octolapse will use the most permissive setting.  For example, if you are printing infill and solid infill at the same speed, but only have enabled 'Solid Infill' within the feature detection, Octolapse will take pictures over both features.
+
+If you have auto-cooling enabled, or any other feature that slows (or speeds up) the current layer, Octolapse will not be able to detect the features, or may misidentify the feature being printed.
 
 ### Retract Before Move
 Enabling this option will cause Octolapse to retract before moving to the snapshot position, and to detract after returning to the print position.  Retraction happens before lift, if both options are enabled.  Octolapse will detract after the snapshot movement is complete and after returning to the original z height.

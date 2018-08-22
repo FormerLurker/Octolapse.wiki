@@ -99,7 +99,7 @@ Snapshot Number: {current_time}
 Current Time: {current_time}
 Time Elapsed: {time_elapsed}
 ```
-#### Overlay Size
+#### Overlay Text Size
 This is the font size that will be used to render your text overlay.  Keep in mind that larger fonts will likely be needed for higher camera resolutions.
 #### Overlay Vertical alignment
 Choose between top, bottom and middle (center) to align your overlay text along the vertical axis.

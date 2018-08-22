@@ -105,38 +105,38 @@ This script can be used to prepare your camera before any printing starts.  I us
 This script will be called after the printer has stabilized, but before any snapshots are taken.  It might be useful to turn on lighting, to send a notification, or other things I haven't even thought of.
 
 The following parameters, in order, are currently supplied to this script:
-```
-Snapshot Number - an integer value that increments after each successful snapshot
-Delay Seconds - the camera delay in seconds
-Data Directory - the path to the Octolapse data folder
-Snapshot Directory - The path to the current camera's snapshot folder for the current print job.
-Snapshot File Name - The expected file name of the snapshot after it has been taken
-Snapshot Full Path - the full path and filename of the expected snapshot.
-```
+
+* Snapshot Number - an integer value that increments after each successful snapshot
+* Delay Seconds - the camera delay in seconds
+* Data Directory - the path to the Octolapse data folder
+* Snapshot Directory - The path to the current camera's snapshot folder for the current print job.
+* Snapshot File Name - The expected file name of the snapshot after it has been taken
+* Snapshot Full Path - the full path and filename of the expected snapshot.
+
 Note that the directories above may not exist, and there will be no file at the 'Snapshot Full Path' when this script is executed.
 
 ### After Snapshot Script
 This script is executed after ALL cameras have completed (or failed) taking a snapshot.  The parameters are the same as for the Before Snapshot Script
-```
-Snapshot Number - an integer value that increments after each successful snapshot
-Delay Seconds - the camera delay in seconds
-Data Directory - the path to the Octolapse data folder
-Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not exist, so be sure to create it before using the path!
-Snapshot File Name - The expected file name of the snapshot after it has been taken.
-Snapshot Full Path - the full path and filename of the expected snapshot.
-```
+
+* Snapshot Number - an integer value that increments after each successful snapshot
+* Delay Seconds - the camera delay in seconds
+* Data Directory - the path to the Octolapse data folder
+* Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not  exist, so be sure to create it before using the path!
+* Snapshot File Name - The expected file name of the snapshot after it has been taken.
+* Snapshot Full Path - the full path and filename of the expected snapshot.
+
 Note that the directories above may not exist, and there may be no file at the 'Snapshot Full Path' when this script is executed.
 
 ### Before Render Script
 This script is executed before rendering begins for this camera. This script runs with no timeout, so make sure it returns, else your rendering will never complete.  It will only run if rendering is enabled, and will run even if there are no snapshots at the proper location to generate a timelapse.  I used this script to download all images from my DSLR in order to reduce the amount of time it took to take snapshots (reduced it by more than half) for high res images.  It could be used to apply custom image filters, and a whole lot more.  Please let me know what you are using this for!
 
 Parameters:
-```
-Camera Name - The name of the camera profile used to generate the images
-Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not exist, so be sure to create it before using the path!
-Snapshot File Name Template - A template that can be used to format the filenames so that ffmpeg can turn them into a timelapse.  
-Snapshot Full Path Template - Combines the snapshot directory and the file name template.  
-```
+
+* Camera Name - The name of the camera profile used to generate the images
+* Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not exist, so be sure to create it before using the path!
+* Snapshot File Name Template - A template that can be used to format the filenames so that ffmpeg can turn them into a timelapse.  
+* Snapshot Full Path Template - Combines the snapshot directory and the file name template.  
+
 Here is a bash script that I used to move and rename all of the images that I downloaded from my DSLR in order to render a timelapse from them:
 ```
 a=0
@@ -152,16 +152,16 @@ This is called after rendering is completed successfully (not on error), but bef
 
 Parameters:
 ```
-Camera Name - The name of the camera profile used to generate the images
-Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not exist, so be sure to create it before using the path!
-Snapshot File Name Template - A template that can be used to format the filenames so that ffmpeg can turn them into a timelapse.  
-Snapshot Full Path Template - Combines the snapshot directory and the file name template.  
-Timelapse Output Directory - The directory containing the final rendered timelapse.
-Timelapse Output Filename - The final timelapse file name without extension
-Timelapse Extension - The output extension of the rendered timelapse.
-Timelapse Full Path - The current location of any rendered timelapse.
-Synchronization Directory - The path to OctoPrint's Timelapse Folder.
-Synchronization Full Path - The full path to OctoPrint's Timelapse Folder.  This path is guaranteed to be unique.
+* Camera Name - The name of the camera profile used to generate the images
+* Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not exist, so be sure to create it before using the path!
+* Snapshot File Name Template - A template that can be used to format the filenames so that ffmpeg can turn them into a timelapse.  
+* Snapshot Full Path Template - Combines the snapshot directory and the file name template.  
+* Timelapse Output Directory - The directory containing the final rendered timelapse.
+* Timelapse Output Filename - The final timelapse file name without extension
+* Timelapse Extension - The output extension of the rendered timelapse.
+* Timelapse Full Path - The current location of any rendered timelapse.
+* Synchronization Directory - The path to OctoPrint's Timelapse Folder.
+* Synchronization Full Path - The full path to OctoPrint's Timelapse Folder.  This path is guaranteed to be unique.
 ```
 
 ## Custom Image Preferences

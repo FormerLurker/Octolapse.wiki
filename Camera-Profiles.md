@@ -14,22 +14,62 @@ and clicking on the 'Camera' tab.
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_camera_2.png|alt=The camera profile Page 2]]
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_camera_3.png|alt=The camera profile Page 3]]
 </details>
+## Camera Types
+Three types of cameras are supported in Octolapse:  Webcams, external (script) cameras, and Gcode triggered cameras.
 
-## Webcam Setup
-### Base Address
+### Webcams
+Webcams must be accessible via http or https and must deliver jpg images (currently).  Octolapse supports mjpegstreamer, yawcam, or any other streaming server or camera that can provide an image via a browser link.
+
+#### Base Address
 This is the full path to the web camera.  This address can be used in the Snapshot Address Template and the Camera Settings Request Templates by using the {camera_address} replacement token.
 
-The initial setting (after install or after you restore the default settings) is based on the OctoPrint settings within the 'Webcam & Timelapse' screen.  The OctoPrint default is (I believe) `http://127.0.0.1:8080/`
+The initial setting (after install or after you restore the default settings) is based on the OctoPrint settings within the 'Webcam & Timelapse' screen.  The OctoPrint default is (I believe) ```http://127.0.0.1:8080/```
 
-### Snapshot Address Template
-You can either enter the full path for your webcam's snapshot page, or you can use the {camera_address} template.
+For Yawcam the default port is 8888, so if you haven't changed that and as long as your Yawcam instance is running on the same computer as OctoPrint, you should be able to use this as your base address:  ```http://127.0.0.1:8888/```
 
-The default value is {camera_address}?action=snapshot.  
+Notice that there is a trailing / on the address.  This is important if you want to take advantage of some of the default settings (and you probably do).
 
-The default full url would be `http://127.0.0.1:8080/webcam/?action=snapshot`
+If you are using a remote camera, that will work too as long as you enter the proper URL, and that the URL you are using is accessible from the host computer.  If you are using HTTPS without a trusted certificate or a username/password, please see the advanced settings below.
 
-### Test Webcam Snapshot Address
-Click this button to make sure a snapshot can be downloaded from the provided Snapshot Address Template.  Octolapse also performs this test at the beginning of a print to make sure the webcam is working.  If it fails the test, the print will be cancelled and you'll receive an appropriate error message.
+#### Snapshot Address Template
+You can either enter the full path for your webcam's snapshot page, or you can use the {camera_address} template.  Using the {camera_address} token is preferred if for no other reason than to verify that the base address is correct.  The base address is used for custom image preferences as well as some error checking, and it's important that you get it correct.
+
+The default value is ```{camera_address}?action=snapshot```, which works well for mjpgstreamer (bundled with octopi).  If you are using Yawcam you probably want to use ```{camera_address}out.jpg```
+
+The default full url after replacing the {camera_address} token with the default 'Base Address' above would be would be ```http://127.0.0.1:8080/?action=snapshot``` for mjpegstreamer and ```http://127.0.0.1:8888/out.jpg``` for Yawcam.
+
+#### Test Webcam Snapshot Address
+Click this button to make sure a snapshot can be downloaded from the provided Snapshot Address Template.  Octolapse also performs this test at the beginning of a print to make sure the webcam is working.  If it fails the test, the print will be cancelled and you'll receive an appropriate error message.  
+
+If you have custom image preferences enabled, 'Test Camera' will also test the application of your custom camera settings.  Currently this is only available when using mjpegstreamer.
+
+### External Camera - Script
+This camera type can be used to call a script when a snapshot needs to be taken.  The primary use here is for DSLR cameras that support triggering, though there are lots of interesting things you could probably do here.  I haven't done it yet, but I believe you could also use this to trigger a camera via GPIO.
+
+[See this beta guide](https://github.com/FormerLurker/Octolapse/wiki/Configuring-an-External-Camera) for setting up a DSLR camera on Linux using [gPhoto2](http://gphoto.org/).  I have also gotten this to work on Windows using [digiCamControl](http://digicamcontrol.com/), but have not finished up the guide for that part yet.
+
+#### Snapshot Acquire Script
+This script will be executed after the printer position as stabilized and after any camera delay that you have configured.  Normally a delay is not needed for a DSLR, but might be necessary in some situations.
+
+The following parameters, in order, are sent to the script.
+```
+Snapshot Number - an integer value that increments after each successful snapshot
+Delay Seconds - the camera delay in seconds
+Data Directory - the path to the Octolapse data folder
+Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not exist, so be sure to create it before using the path!
+Snapshot File Name - The expected file name of the snapshot after it has been taken
+Snapshot Full Path - the full path and filename of the expected snapshot.  If this file exists after the script has returned, Octolapse will treat it like any other snapshot, and will apply transposition, record metadata (for rendering overlays), and will generate a thumbnail that will be sent to the client.
+```
+
+### Gcode Camera
+If your printer contains an internal camera that can be triggered via gcode, normally via M240, you can use this camera type to take trigger your printer's camera.  I've actually not tested this except through the debugger since I do not have a printer with a built-in camera, so I'm not 100% sure it will work.  For this reason I'd welcome any feedback on this camera type!
+
+#### Gcode
+Here you can enter any gcode that you want to execute to acquire a snapshot.  You can enter as many lines as you like.  Each line will be stripped of any comments, and sent to the printer.  The gcode is sent after all script/webcam images start, but before they are completed.  The snapshot will only complete once all of the script has been executed and the printer movements are completed.  Octolapse will send an M400 followed by an M114 after the script has been sent, and will wait for a reply from the M114 before continuing.
+
+It is NOT recommended that you change the position of the print head or any of the axis modes during this process, since it is possible that you will mess up the return script.
+
+## General Settings
 
 ### Snapshot Delay
 This value is in milliseconds, where 1000 milliseconds = 1 second.  The delay will be applied after Octolapse moves the bed and extruder into position, but before a snapshot is taken.  This can be used to give the camera enough time to adjust, keeping your images clear.  If you set this value too high, you're prints will take longer and you may have stringing/quality issues.  The default value is 125, but I've gotten good results with significantly lower values.  Some users have reported needing to double this setting or more.
@@ -42,6 +82,8 @@ In general if your delay needs to be very high in order to get a clear image, th
  Increasing the lighting and reducing the exposure time can lower the required delay and improve the output video quality significantly.
 4.  SECURE YOUR CAMERA!  A loose or wobbly camera will affect your timelapse.  There is no way to get a smooth timelapse if the camera is bouncing around or sliding.
 5.  Consider adding vibration dampening to your camera/printer, or move your camera to another structure. 
+### Snapshot Timeout
+Controls how long a snapshot can take before timing out in milliseconds (1000 milliseconds = 1 second).  This applies to all camera types.  If your snapshot takes longer than this, it will be cancelled as best as possible.  Warning:  If you are using a gcode camera, and it takes longer than the timeout to execute, but it eventually DOES execute, Octolapse may mistake the response as belonging to another request.  This would be highly unusual to occur in practice, but in general you want to make sure any gcode cameras script does NOT time out.
 
 ### Snapshot Transposition Options
 Are your snapshots upside-down, rotated or transposed?  You can fix this with the snapshot transposition option.  These options are available:
@@ -53,8 +95,79 @@ Are your snapshots upside-down, rotated or transposed?  You can fix this with th
 * Rotate 270 Degrees
 * Transpose
 
+## Custom Camera Scripts
+Here you can add scripts to be executed, per camera.  The Before and After snapshot scripts will obey the 'Snapshot Timeout' while the initialization and rendering scripts will run until they are completed.
+
+### Before Print Start Script
+This script can be used to prepare your camera before any printing starts.  I used this script to erase all of the existing images on my DSLR and to adjust the settings.  It could be used for a variety of purposes.  Currently only one parameter is passed into the script, the camera's name, but only because I'm not sure what might be useful here.  Let me know what arguments would be useful and I'll consider adding them.
+
+### Before Snapshot Script
+This script will be called after the printer has stabilized, but before any snapshots are taken.  It might be useful to turn on lighting, to send a notification, or other things I haven't even thought of.
+
+The following parameters, in order, are currently supplied to this script:
+```
+Snapshot Number - an integer value that increments after each successful snapshot
+Delay Seconds - the camera delay in seconds
+Data Directory - the path to the Octolapse data folder
+Snapshot Directory - The path to the current camera's snapshot folder for the current print job.
+Snapshot File Name - The expected file name of the snapshot after it has been taken
+Snapshot Full Path - the full path and filename of the expected snapshot.
+```
+Note that the directories above may not exist, and there will be no file at the 'Snapshot Full Path' when this script is executed.
+
+### After Snapshot Script
+This script is executed after ALL cameras have completed (or failed) taking a snapshot.  The parameters are the same as for the Before Snapshot Script
+```
+Snapshot Number - an integer value that increments after each successful snapshot
+Delay Seconds - the camera delay in seconds
+Data Directory - the path to the Octolapse data folder
+Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not exist, so be sure to create it before using the path!
+Snapshot File Name - The expected file name of the snapshot after it has been taken.
+Snapshot Full Path - the full path and filename of the expected snapshot.
+```
+Note that the directories above may not exist, and there may be no file at the 'Snapshot Full Path' when this script is executed.
+
+### Before Render Script
+This script is executed before rendering begins for this camera. This script runs with no timeout, so make sure it returns, else your rendering will never complete.  It will only run if rendering is enabled, and will run even if there are no snapshots at the proper location to generate a timelapse.  I used this script to download all images from my DSLR in order to reduce the amount of time it took to take snapshots (reduced it by more than half) for high res images.  It could be used to apply custom image filters, and a whole lot more.  Please let me know what you are using this for!
+
+Parameters:
+```
+Camera Name - The name of the camera profile used to generate the images
+Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not exist, so be sure to create it before using the path!
+Snapshot File Name Template - A template that can be used to format the filenames so that ffmpeg can turn them into a timelapse.  
+Snapshot Full Path Template - Combines the snapshot directory and the file name template.  
+```
+Here is a bash script that I used to move and rename all of the images that I downloaded from my DSLR in order to render a timelapse from them:
+```
+a=0
+for i in *.JPG *.jpg *.JPEG *.jpeg; do
+  new=$(printf "${SNAPSHOT_FILENAME_TEMPLATE}" "${a}")
+  mv -- "${i}" "${new}"
+  a=$((a+1))
+done
+```
+I plan to add this to the DSLR guide soon.
+### After Render Script
+This is called after rendering is completed successfully (not on error), but before any prepossessed images are deleted and before the rendered timelapse is optionally moved into the OctoPrint timelapse folder.  This has not been tested too much because I haven't had a use for it yet.  It was requested by a user who wanted to move completed timelapses to another server after rendering.
+
+Parameters:
+```
+Camera Name - The name of the camera profile used to generate the images
+Snapshot Directory - The path to the current camera's snapshot folder for the current print job.  This directory may not exist, so be sure to create it before using the path!
+Snapshot File Name Template - A template that can be used to format the filenames so that ffmpeg can turn them into a timelapse.  
+Snapshot Full Path Template - Combines the snapshot directory and the file name template.  
+Timelapse Output Directory - The directory containing the final rendered timelapse.
+Timelapse Output Filename - The final timelapse file name without extension
+Timelapse Extension - The output extension of the rendered timelapse.
+Timelapse Full Path - The current location of any rendered timelapse.
+Synchronization Directory - The path to OctoPrint's Timelapse Folder.
+Synchronization Full Path - The full path to OctoPrint's Timelapse Folder.  This path is guaranteed to be unique.
+```
+
 ## Custom Image Preferences
 When enabled, Octolapse will attempt to apply your custom settings to the camera before every print.  Not all cameras are capable of using all of the settings, sorry.
+
+Currently Octolapse only supports mjpegstreamer and will NOT let you enable these features unless it detects that the camera is running from mjpegstreamer and that control.htm is accessible (read the notes below to see how to do this).
 
 ### Required octopi.txt changes to use custom image preferences
 

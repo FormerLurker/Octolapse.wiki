@@ -81,12 +81,32 @@ The plugin attempts to verify the resulting filename, but there are some potenti
 
 If you have a failure, please send me an error report, and be sure to include the template you used!
 
-### Flip Horizontal
-Flip the resulting video along the horizontal axis.
-
-### Flip Vertical
-Flip the resulting video along the vertical axis.
-### Rotate 90 Degrees
-Rotate the resulting video 90 degrees
 ### Embed Watermark
-There are issues with this option, please do not use for now, else your renderings may fail.
+Here you can upload a custom watermark image and embed it within your timelapse.  Select 'enabled' here to embed the selected watermark.
+
+### Text Overlay
+Add an text overlay using various tokens to add some interesting information to your final rendering.
+#### Overlay Text
+Any text entered here will appear within your final rendering.  There are several replacement tokens that can be used to embed information about your print.
+* {snapshot_number} - Starting with 1, this token will be replaced with the snapshot number of the current camera.  If a camera fails to take an image for any reason this number will not be incremented.
+* {current_time} - Shows the current time based on the internal clock of the computer running Octoprint
+* {time_elapsed} - Shows how much time has passed since the start of the print
+* More tokens are coming!
+#### Overlay Size
+This is the font size that will be used to render your text overlay.  Keep in mind that larger fonts will likely be needed for higher camera resolutions.
+#### Overlay Vertical alignment
+Choose between top, bottom and middle (center) to align your overlay text along the vertical axis.
+#### Horizontal Alignment 
+Choose between left, center and right to align your text along the horizontal axis.
+#### Text Alignment
+When using multiple lines of text, use this option to either left, right, or center align the text within its bounding box.
+#### Position Offset
+This can be used to add some margins around your text.
+#### Color
+Choose the color of your text here, including transparency.
+#### Font selection
+Currently fonts are only automatically detected for Windows or Linux where fontconfig is installed.  If you don't see any fonts here, overlay cannot be used.  I am working on improving font detection.
+
+If fonts are displayed, select one to use by clicking on it.
+#### Image Preview
+Here you can view a preview of your text overlay.  Octolapse will attempt to grab an image from the first active webcam that it detects (DSLR support is not available here yet) and use it to generate the preview.  If it cannot acquire an image it will use a 640x480 sample image.

@@ -86,27 +86,34 @@ Here you can upload a custom watermark image and embed it within your timelapse.
 
 ### Text Overlay
 Add an text overlay using various tokens to add some interesting information to your final rendering.
-#### Overlay Text
+#### Overlay Text and Replacement Tokens
 Any text entered here will appear within your final rendering.  There are several replacement tokens that can be used to embed information about your print.
 * {snapshot_number} - Starting with 1, this token will be replaced with the snapshot number of the current camera.  If a camera fails to take an image for any reason this number will not be incremented.
 * {current_time} - Shows the current time based on the internal clock of the computer running Octoprint
 * {time_elapsed} - Shows how much time has passed since the start of the print
 * More tokens are coming!
+
+Here is a sample using all three of the available tokens:
+```
+Snapshot Number: {current_time}
+Current Time: {current_time}
+Time Elapsed: {time_elapsed}
+```
 #### Overlay Size
 This is the font size that will be used to render your text overlay.  Keep in mind that larger fonts will likely be needed for higher camera resolutions.
 #### Overlay Vertical alignment
 Choose between top, bottom and middle (center) to align your overlay text along the vertical axis.
-#### Horizontal Alignment 
+#### Overlay Horizontal Alignment 
 Choose between left, center and right to align your text along the horizontal axis.
-#### Text Alignment
+#### Overlay Text Alignment
 When using multiple lines of text, use this option to either left, right, or center align the text within its bounding box.
-#### Position Offset
+#### Overlay Text Position Offset
 This can be used to add some margins around your text.
-#### Color
+#### Overlay Text Color
 Choose the color of your text here, including transparency.
-#### Font selection
+#### Overlay Font Selection
 Currently fonts are only automatically detected for Windows or Linux where fontconfig is installed.  If you don't see any fonts here, overlay cannot be used.  I am working on improving font detection.
 
 If fonts are displayed, select one to use by clicking on it.
-#### Image Preview
+#### Overlay Image Preview
 Here you can view a preview of your text overlay.  Octolapse will attempt to grab an image from the first active webcam that it detects (DSLR support is not available here yet) and use it to generate the preview.  If it cannot acquire an image it will use a 640x480 sample image.

@@ -14,6 +14,7 @@ and clicking on the 'Camera' tab.
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_camera_2.png|alt=The camera profile Page 2]]
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_camera_3.png|alt=The camera profile Page 3]]
 </details>
+
 ## Camera Types
 Three types of cameras are supported in Octolapse:  Webcams, external (script) cameras, and Gcode triggered cameras.
 

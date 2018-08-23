@@ -27,6 +27,9 @@ This only works when using MP4 video (need to look into this), but is HIGHLY rec
 
 ## Quality and Duration
 
+### FPS Types
+Octolapse has two methods for determining the rendered video's framerate.  You can either choose a static framerate, or you can have Octolapse automatically adjust the framerate to achieve a video with a fixed length.
+
 ### FPS Type - Fixed Run Length
 Fixed run length video features a calculated FPS so that your timelapses have the proper duration.  Please note that pre and post roll time is NOT included, and that the Minimum and Maximum FPS will be applied if the calculated FPS is higher or lower than these settings.
 

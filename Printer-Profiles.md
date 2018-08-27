@@ -27,14 +27,14 @@ Octolapse will be easier to configure if you select the slicer you are using.  Y
 
 #### Cura
 <details>
-	<summary>click to see Cura settings</summary>
+	<summary>click to see Cura settings within the Octolapse printer profile</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura.png|alt=Printer Profile - Cura Settings]]
         <br/>
 </details>
 
 ##### Cura Material Settings
 <details>
-	<summary>click to see Cura material settings</summary>
+	<summary>click to see the material settings within the Cura slicer</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura_material.png|alt=Printer Profile - Cura Material Settings]]
         <br/>
 </details>
@@ -51,7 +51,7 @@ Determines the detraction (prime) speed for Octolapse moves.  Also used to detec
 ##### Cura Speed Settings
 Determines the travel and lift speeds for Octolapse moves.  These settings are also used in conjunction with the 'Feature Detection' quality settings within the snapshot profile.  These can be used to dramatically increase print quality when using Octolapse.
 <details>
-	<summary>click to see Cura speed settings</summary>
+	<summary>click to see the speed settings within the Cura slicer</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura_speed.png|alt=Printer Profile - Cura Speed Settings]]
         <br/>
 </details>
@@ -98,7 +98,7 @@ If the travel speed is above this value, z moves will be printed at this speed, 
 ##### Travel
 
 <details>
-	<summary>click to see Cura travel settings</summary>
+	<summary>click to see the travel settings within the Cura slicer</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura_travel.png|alt=Printer Profile - Cura Settings]]
         <br/>
 </details>
@@ -106,6 +106,23 @@ If the travel speed is above this value, z moves will be printed at this speed, 
 ###### Z-Hop Height
 
 The height that Octolapse will lift before moving when 'Lift Before Move' is enabled within the snapshot profile.  Also used to detect lifting for use with the 'Trigger on Z-Hop' only snapshot profile setting.  If set to 0, lifting and lift detection will be disabled.
+
+#### Simplify 3D Settings
+<details>
+	<summary>click to see Simplify 3D settings within the Octolapse printer profile</summary>
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_simplify_3d.png|alt=Printer Profile - Simplify 3D Settings]]
+        <br/>
+</details>
+
+##### Extruder - Ooze Control
+<details>
+	<summary>click to see 'Ooze Control' settings within Simplify 3D.</summary>
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_simplify_3d_extruder_ooze_control.png|alt=Printer Profile - Simplify 3D Ooze Control Settings]]
+        <br/>
+</details>
+
+###### Retraction Distance
+
 
 ## Axis Settings
 

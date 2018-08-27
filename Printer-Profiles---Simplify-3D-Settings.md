@@ -104,5 +104,5 @@ The speed at which Octolapse will lift.  Used with the 'Lift Before Move' and 'F
 
 ### Bridging Speed Multiplier
 The speed multiplier used to calculate bridging speed.  This setting is used for 'Feature Detection' print quality settings within the snapshot profile.  This speed is calculated in the following way:
-```[Bridging Speed Multiplier] * [Default Printing Speed] = [Support Structure Speed]```
+```[Bridging Speed Multiplier] * [Default Printing Speed] = [Bridging Speed]```
 You must fill in the 'Default Printing Speed' for this to work.

@@ -39,6 +39,9 @@ The speed at which perimeters are printed. This setting is used within the 'Feat
 ### Small Perimeter Speed
 The speed at which small perimeters are printed. This setting is used within the 'Feature Detection' print quality setting within the snapshot profile.
 
+### External Perimeter Speed
+The speed at which external perimeters are printed. This setting is used within the 'Feature Detection' print quality setting within the snapshot profile.
+
 ### Infill Speed
 The speed at which infill is printed. This setting is used within the 'Feature Detection' print quality setting within the snapshot profile.
 

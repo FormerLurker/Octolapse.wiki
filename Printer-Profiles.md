@@ -28,14 +28,14 @@ Octolapse will be easier to configure if you select the slicer you are using.  Y
 #### Cura
 <details>
 	<summary>click to see Cura settings</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/printer_profile_cura.png|alt=Printer Profile - Cura Settings]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura.png|alt=Printer Profile - Cura Settings]]
         <br/>
 </details>
 
 ##### Cura Material Settings
 <details>
 	<summary>click to see Cura material settings</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/printer_profile_cura_material.png|alt=Printer Profile - Cura Material Settings]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura_material.png|alt=Printer Profile - Cura Material Settings]]
         <br/>
 </details>
 
@@ -52,7 +52,7 @@ Determines the detraction (prime) speed for Octolapse moves.  Also used to detec
 Determines the travel and lift speeds for Octolapse moves.  These settings are also used in conjunction with the 'Feature Detection' quality settings within the snapshot profile.  These can be used to dramatically increase print quality when using Octolapse.
 <details>
 	<summary>click to see Cura speed settings</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/printer_profile_cura_speed.png|alt=Printer Profile - Cura Speed Settings]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura_speed.png|alt=Printer Profile - Cura Speed Settings]]
         <br/>
 </details>
 
@@ -99,7 +99,7 @@ If the travel speed is above this value, z moves will be printed at this speed, 
 
 <details>
 	<summary>click to see Cura travel settings</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/printer_profile_cura_travel.png|alt=Printer Profile - Cura Settings]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura_travel.png|alt=Printer Profile - Cura Settings]]
         <br/>
 </details>
 

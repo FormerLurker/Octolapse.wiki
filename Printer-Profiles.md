@@ -123,6 +123,18 @@ The height that Octolapse will lift before moving when 'Lift Before Move' is ena
 
 ###### Retraction Distance
 
+###### Retraction Vertical Lift
+
+###### Retraction Speed
+
+##### Layer
+<details>
+	<summary>click to see 'Layer' settings within Simplify 3D.</summary>
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_simplify_3d_layer_first_layer_settings.png|alt=Printer Profile - Simplify 3D Layer Settings]]
+        <br/>
+</details>
+
+
 
 ## Axis Settings
 

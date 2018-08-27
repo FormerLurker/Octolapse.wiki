@@ -37,11 +37,13 @@ Can be found in 'Print Settings->Speed section in Slic3r PE.
 A collection of speeds used for print moves, found within the Print Settings->Speed->Speed for print moves section
 
 #### Perimeter Speed
+The speed at which perimeters are printed. This setting is used within the 'Feature Detection' print quality setting within the snapshot profile.
 
 #### Small Perimeters
+The speed at which small perimeters are printed. This setting is used within the 'Feature Detection' print quality setting within the snapshot profile.
 
 #### External Perimeters
-The speed at which external infill is printed. This setting is used within the 'Feature Detection' print quality setting within the snapshot profile.
+The speed at which external perimeters are is printed. This setting is used within the 'Feature Detection' print quality setting within the snapshot profile.
 
 #### Infill
 The speed at which infill is printed. This setting is used within the 'Feature Detection' print quality setting within the snapshot profile.

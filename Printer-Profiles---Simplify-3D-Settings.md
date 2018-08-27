@@ -1,3 +1,5 @@
+Your printer profile within Octolapse can be customized to work with Simplify 3D, making it easier and more intuitive to copy your slicer settings into Octolapse.  All of the controls have been tailored to match Simplify 3D as closely as possible.  Just select 'Simplify 3D' from the 'Slicer Type' drop down within your current printer profile.  This will also customize the 'Feature Detection' print quality settings within your snapshot profile to match Simplify 3D.
+
 <details>
 	<summary>click to see Simplify 3D settings within the Octolapse printer profile</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_simplify_3d.png|alt=Printer Profile - Simplify 3D Settings]]
@@ -12,10 +14,13 @@
 </details>
 
 ### Retraction Distance
+Controls the retraction distance for Octolapse moves. Also used for 'Extruder State Requirements' quality setting within the snapshot profiles.
 
 ### Retraction Vertical Lift
+The height that Octolapse will lift before moving when 'Lift Before Move' is enabled within the snapshot profile. Also used to detect lifting for use with the 'Trigger on Z-Hop' only snapshot profile setting. If set to 0, lifting and lift detection will be disabled.
 
 ### Retraction Speed
+Determines the retraction and detraction speed for Octolapse moves. Also used to detect retraction/detraction within the snapshot 'Feature Detection' quality settings.
 
 ## Layer
 <details>

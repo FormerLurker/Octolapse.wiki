@@ -19,10 +19,10 @@ When enabled Octolapse will allow snapshots while printer speed matches the 'Nor
 When enabled Octolapse will allow snapshots while printer speed matches the 'Perimeter Speed' within the printer profile.  In general it is safe to enable this feature for high print quality as long as the perimeter speed is unique.  This feature is enabled by default within the 'High Quality' profiles.
 
 ## Small Perimeters
-When enabled Octolapse will allow snapshots while printer speed matches the 'Perimeter Speed' within the printer profile.  Enabling this feature can reduce print quality since small perimeters can exterior perimeters.
+When enabled Octolapse will allow snapshots while printer speed matches the 'Small Perimeter Speed' within the printer profile.  Enabling this feature can reduce print quality since small perimeters can be exterior perimeters.
 
 ## External Perimeters
-When enabled Octolapse will allow snapshots while printer speed matches the 'Perimeter Speed' within the printer profile.  Disabling this feature can increase print quality greatly by preventing artifacts on exterior perimeters.  It is VERY important that this feature is printed at a unique speed, and that no other slicer speed matches this setting.
+When enabled Octolapse will allow snapshots while printer speed matches the 'External Perimeter Speed' within the printer profile.  Disabling this feature can increase print quality greatly by preventing artifacts on exterior perimeters.  It is VERY important that this feature is printed at a unique speed, and that no other slicer speed matches this setting.
 
 ## Infill
 When enabled Octolapse will allow snapshots while printer speed matches the 'Infill Speed' within the printer profile.  Enabling this feature can increase print quality greatly since infill is not visible and is therefore very suitable for capturing a snapshot.  It is VERY important that this feature is printed at a unique speed, and that no other slicer speed matches this setting.  This feature is enabled by default within the 'High Quality' profiles.

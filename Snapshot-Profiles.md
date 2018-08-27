@@ -71,32 +71,8 @@ See Other Trigger Options below for details about Z-Hop Only and GCode Trigger O
 
 Warning - This is the least tested trigger, and was developed WAY back in the beginning.  I plan on running more tests, but until then use with caution.
 
-## Trigger on Z-Hop Only
-If this option is enabled, Octolapse will monitor the gcode looking for Z-Hops, and will only trigger a snapshot while lifted, according to your Print Profile settings.
-
-The lift distance is calculated by looking at the z height of the most recent extrusion.  If this is equal to or above the Z-Hop print profile setting, a snapshot can proceed, else Octolapse will wait for a z-hop before triggering a snapshot
-
-If you use this option incorrectly no snapshots will be taken.  For example, if there are no z-hops in your print, and this setting is enabled, no snapshots will be taken.  However, if there are a LOT of z-hops, this can improve quality.
-
 ## Print Quality Settings
 There are many settings available to improve print quality.  Octolapse can restrict snapshots only to certain positions, or while printing certain features (infill, perimeters, etc), and can optionally lift and retract before a snapshot.  Depending on the settings it is possible that Octolapse will not take snapshots on some layers, so make sure you understand these settings before using them.
-
-### Feature Detection
-If your printer profile speed settings match your slicer settings (and your current gcode file), these settings will allow you to enable or prevent snapshots from occurring over certain elements.  Feature detection works best if every feature is set to a unique speed.  If more than one element is printed at the same speed, Octolapse will use the most permissive setting.  For example, if you are printing infill and solid infill at the same speed, but only have enabled 'Solid Infill' within the feature detection, Octolapse will take pictures over both features.
-
-If you have auto-cooling enabled, or any other feature that slows (or speeds up) the current layer, Octolapse will not be able to detect the features, or may misidentify the feature being printed.
-
-### Retract Before Move
-Enabling this option will cause Octolapse to retract before moving to the snapshot position, and to detract after returning to the print position.  Retraction happens before lift, if both options are enabled.  Octolapse will detract after the snapshot movement is complete and after returning to the original z height.
-
-To configure the retraction distance and the retraction/detraction speed, go to your printer profile within the Octolapse settings screen.  You want to set 'Retraction Length', 'Retraction Speed' and 'Detraction Speed' to control this behavior.
-
-### Lift Before Move
-Enabling this option will cause Octolapse to lift, if possible, before moving to the snapshot position, and to detract after returning to the print position.  The Lift movement happens after retraction, if both options are enabled.  Octolapse will return to the original z-height after the snapshot movement is complete, and before detracting.
-
-To configure the retraction distance and the retraction/detraction speed, go to your printer profile within the Octolapse settings screen.  You want to set 'Retraction Length', 'Retraction Speed' and 'Detraction Speed' to control this behavior.
-
-## Advanced Trigger Options
 
 ### Extruder State Requirements
 
@@ -124,6 +100,41 @@ Each extruder state can be true or false.  Here are the available extruder state
 In many cases you'll want to set all of these to either 'Trigger' or 'Ignore'.  This is usually true for spiral vases, or prints that have no retraction at all.  In other cases you'll want to trigger snapshots only when the extruder is fully retracted and lifted.  This is also possible.
 
 There are currently many combinations that don't make any sense at all.  I would like to compile a list viable extruder states for the various scenarios so that I can add some presets.
+
+### Feature Detection
+
+If your printer profile speed settings match your slicer settings (and your current gcode file), these settings will allow you to enable or prevent snapshots from occurring over certain elements.  Feature detection works best if every feature is set to a unique speed.  If more than one element is printed at the same speed, Octolapse will use the most permissive setting.  For example, if you are printing infill and solid infill at the same speed, but only have enabled 'Solid Infill' within the feature detection, Octolapse will take pictures over both features.
+
+If you have auto-cooling enabled, or any other feature that slows (or speeds up) the current layer, Octolapse will not be able to detect the features, or may misidentify the feature being printed.
+
+The features that can be detected vary by the slicer type selected within your printer profile, and each feature is named to correspond as closely as possible with the slicer terminology.  If you change your slicer, be sure to update the slicer type and settings within your printer profile, and be sure to adjust any feature detection settings you have configured within your snapshot profile.  See the links below for slicer specific details:
+
+* [Cura](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection-for-Cura)
+* [Simplify 3D](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection-for-Simplify-3D)
+* [Slic3r Prusa Edition](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection-for-Slic3r-PE)
+* [Other (generic) Slicer](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection-for-Other-Slicers)
+
+### Lift and Retract
+Here you can enable lift and/or retract before Octolapse movements, or restrict snapshots to be taken ONLY when z-hop (z-lift) is detected.
+
+#### Trigger on Z-Hop Only
+If this option is enabled, Octolapse will monitor the gcode looking for Z-Hops, and will only trigger a snapshot while lifted, according to your Print Profile settings.
+
+The lift distance is calculated by looking at the z height of the most recent extrusion.  If this is equal to or above the Z-Hop print profile setting, a snapshot can proceed, else Octolapse will wait for a z-hop before triggering a snapshot
+
+If you use this option incorrectly no snapshots will be taken.  For example, if there are no z-hops in your print, and this setting is enabled, no snapshots will be taken.  However, if there are a LOT of z-hops, this can improve quality.
+
+#### Retract Before Move
+Enabling this option will cause Octolapse to retract before moving to the snapshot position, and to detract after returning to the print position.  Retraction happens before lift, if both options are enabled.  Octolapse will detract after the snapshot movement is complete and after returning to the original z height.
+
+To configure the retraction distance and the retraction/detraction speed, go to your printer profile within the Octolapse settings screen.  You want to set 'Retraction Length', 'Retraction Speed' and 'Detraction Speed' to control this behavior.
+
+#### Lift Before Move
+Enabling this option will cause Octolapse to lift, if possible, before moving to the snapshot position, and to detract after returning to the print position.  The Lift movement happens after retraction, if both options are enabled.  Octolapse will return to the original z-height after the snapshot movement is complete, and before detracting.
+
+To configure the retraction distance and the retraction/detraction speed, go to your printer profile within the Octolapse settings screen.  You want to set 'Retraction Length', 'Retraction Speed' and 'Detraction Speed' to control this behavior.
+
+## Advanced Trigger Options
 
 ## Position Restrictions
 These are a gem, and can dramatically increase print quality depending on the settings.  They can also hog a lot of CPU time if you add too many of them.

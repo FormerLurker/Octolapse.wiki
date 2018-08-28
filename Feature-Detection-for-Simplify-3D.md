@@ -16,8 +16,11 @@ When enabled Octolapse will allow snapshots while printer speed matches the 'Ooz
 ## Default Printing Speed
 When enabled Octolapse will allow snapshots while printer speed matches the 'Default Printing Speed' within the printer profile. Enabling this feature can reduce print quality since the normal print speed can be used for many different features.
 
-## Outlines
+## Exterior Outlines
 When enabled Octolapse will allow snapshots while printer speed matches the 'Outline Speed' within the printer profile. Disabling this feature can increase print quality greatly by preventing artifacts on exterior perimeters. It is VERY important that this feature is printed at a unique speed, and that no other slicer speed matches this setting.
+
+## Interior Outlines
+When enabled Octolapse will allow snapshots while printer speed matches the 'Interior Outline Speed' within the printer profile. The interior outline speed is halfway between the exterior outline speed and the default printing speed.  In general it is safe to enable this feature for high print quality as long as the interior outline speed is unique. This feature is enabled by default within the 'High Quality' profiles.
 
 ## Solid Infill
 When enabled Octolapse will allow snapshots while printer speed matches the 'Solid Infill Speed' within the printer profile. Enabling this feature can have a slight negative effect on print quality, but can allow Octolapse to take snapshots on some layers that might otherwise be missed. This feature is enabled by default within the 'High Quality' profiles.

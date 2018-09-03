@@ -52,6 +52,7 @@ After installation, [checkout the project's wiki pages](https://github.com/Forme
 Use caution and never leave your printer unattended.
 
 ## Octolapse was designed with print quality in mind
+* **Feature detection** can be used to take snapshots only over non-critical areas of your print, like inner perimeters or infill, virtually eliminating artifacts that could be caused by previous versions.
 * **Continuous tracking** of the X,Y, and Z axes.  Octolapse knows where your extruder and bed will be at all times.
 * **Extruder state detection** enables Octolapse to choose a good time take a snapshot, minimizing defects.
 * Choose from dozens of existing **presets,** or use a **custom configuration** to maximize quality for your specific application.
@@ -67,13 +68,19 @@ Use caution and never leave your printer unattended.
 * **Synchronize your timelapses** with OctoPrint's built in plugin, keeping all of your videos in one place.
 * Choose between **fixed frame rate** or **fixed length rendering.**  Octolapse will automatically adjust the frame rate to match any desired length.  You can even set a minimum or maximum acceptable frame rate.
 * Add **pre or post roll frames** (not videos yet, sorry) to your snapshot preventing an abrupt start or finish.
-* Choose from several output formats including **MP4, AVI, FLV, VOB, and MPEG.**  *More coming soon, suggestions welcome.*
+* Choose from several output formats including **MP4, AVI, FLV, VOB, GIF, and MPEG.**  *More coming soon, suggestions welcome.*
+* Upload and embed custom **watermark** images to your videos.
+* Add text overlay to your timelapses including the time elapsed, current time and current snapshot number.
+* Run *custom rendering scripts* per camera before or after rendering.
 * **Control the bitrate** of your video.
 * **Flip and rotate** your videos.
+* **Speed up your rendering** with thread control.
 ## To make good timelapses, you need good snapshots
 * Slow camera or low frame rate?  Octolapse allows you to **set a snapshot delay** before taking a snapshot to allow your camera enough time to get a clear image.
 * **Control your camera settings** including: contrast, brightness, focus, white balance, pan, tilt, zoom, and much more.  You can apply your custom settings before each print.
 * **Rotate, flip, and transpose your snapshots**
+* Connect to an *External Camera (DSLR)* by using custom camera scripts.
+* *Trigger external equipment* via a script before or after taking a snapshot.  Could be used to trigger a *flash*, to actuate a servo, or anything else you can think of!
 
 # Usage
 [Learn how to start your first print here.](https://github.com/FormerLurker/Octolapse/wiki/Usage)  It's a good idea to read about the settings before using Octolapse.

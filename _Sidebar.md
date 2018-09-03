@@ -14,7 +14,7 @@
 --[**Stabilization**](https://github.com/FormerLurker/Octolapse/wiki/Stabilizations-Profiles)<br/>
 --[**Snapshot**](https://github.com/FormerLurker/Octolapse/wiki/Snapshot-Profiles)<br/>
 ---Print Quality<br/>
-----[Extruder State](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection)<br/>
+----[Extruder State](https://github.com/FormerLurker/Octolapse/wiki/Extruder-State)<br/>
 ----[Feature Detection](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection)<br/>
 ----[Position Restrictions](https://github.com/FormerLurker/Octolapse/wiki/Position-Restrictions)<br/>
 --[**Rendering**](https://github.com/FormerLurker/Octolapse/wiki/Rendering-Profiles)<br/>

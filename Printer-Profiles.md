@@ -8,11 +8,6 @@ Here you can configure retraction length, speed, axis speeds, home position, pri
 and clicking on the 'Printer' tab.
         </p>
 </details>
-<details>
-	<summary>click to see the profile</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_printer.png|alt=The printer tab]]
-</details>
-
 <hr/>
 
 ## Current Slicer Settings

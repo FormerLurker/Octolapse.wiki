@@ -1,4 +1,3 @@
-## Extruder State Quality Settings
 Here you can control when and how Octolapse triggers a snapshot based on the current state of your extruder.  You can force Octolapse to lift and retract while taking snapshots, or put limits on when snapshots can be taken based on what your extruder is doing.
 
 <hr/>

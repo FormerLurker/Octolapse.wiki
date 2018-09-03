@@ -28,6 +28,9 @@
 [**Rendering Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Rendering-Profiles)<br/>
 ***
 [**Camera Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles)<br/>
-***
+*** 
 [**Debug Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)<br/>
+***
+** Tutorials **
+* [External Cameras (DSLR)](https://github.com/FormerLurker/Octolapse/wiki/Configuring-an-External-Camera)
 <br/>

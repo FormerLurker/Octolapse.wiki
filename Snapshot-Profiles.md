@@ -52,8 +52,6 @@ You may want to set the trigger height to a value higher than 0 the following si
 3.  Infill on different layers - Sometimes infill/support is printed at a different heights which can cause a lot more snapshots to be generated than you'd normally expect.
 4.  Very tall items - If you want to keep your FPS reasonable and your timelapse length reasonable for a very tall print, you may want to set a height increment to a value slightly larger than your layer height.  This will reduce total snapshot time too!
 
-See Other Trigger Options below for details about Z-Hop Only and Advanced Layer/Height Trigger Options
-
 ## Timer Trigger
 The timer trigger allows you to take snapshots on a time interval.  This is useful for prints that are short, or prints that have a large surface area.  It allows you to capture more frames than the layer trigger.  The resulting timelapses will speed up on layers that take less time to print, so it gives you a pretty good sense of how long the different layers took to print.
 
@@ -62,14 +60,9 @@ Octolapse will wait at least this amount of time before taking a snapshot.  If t
 
 Don't set this value too low, especially for a very long print, else you might have way too many snapshots and poor quality.
 
-See Other Trigger Options below for details about Z-Hop Only and Advanced Timer Trigger Options
-
 ## Gcode Trigger
-This trigger is designed to be used with custom gcode.  You can add the snapshot command (see printer profile settings) to the gcode anywhere you like, and Octolapse will take a snapshot.
+This trigger is designed to be used with custom gcode.  You can add the [snapshot command](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles#snapshot-command) to the gcode anywhere you like, and Octolapse will take a snapshot.
 
-See Other Trigger Options below for details about Z-Hop Only and GCode Trigger Options
-
-Warning - This is the least tested trigger, and was developed WAY back in the beginning.  I plan on running more tests, but until then use with caution.
 
 ## Print Quality Settings
 There are many settings available to improve print quality.  Octolapse can restrict snapshots only to certain positions, or while printing certain features (infill, perimeters, etc), and can optionally lift and retract before a snapshot.  Depending on the settings it is possible that Octolapse will not take snapshots on some layers, so make sure you understand these settings before using them.

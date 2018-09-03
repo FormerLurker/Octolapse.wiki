@@ -70,8 +70,8 @@ Use caution and never leave your printer unattended.
 * Add **pre or post roll frames** (not videos yet, sorry) to your snapshot preventing an abrupt start or finish.
 * Choose from several output formats including **MP4, AVI, FLV, VOB, GIF, and MPEG.**  *More coming soon, suggestions welcome.*
 * Upload and embed custom **watermark** images to your videos.
-* Add text overlay to your timelapses including the time elapsed, current time and current snapshot number.
-* Run *custom rendering scripts* per camera before or after rendering.
+* Add **custom text overlay** to your timelapses including the time elapsed, current time and current snapshot number.
+* Run **custom rendering scripts** per camera before or after rendering.
 * **Control the bitrate** of your video.
 * **Flip and rotate** your videos.
 * **Speed up your rendering** with thread control.
@@ -79,8 +79,9 @@ Use caution and never leave your printer unattended.
 * Slow camera or low frame rate?  Octolapse allows you to **set a snapshot delay** before taking a snapshot to allow your camera enough time to get a clear image.
 * **Control your camera settings** including: contrast, brightness, focus, white balance, pan, tilt, zoom, and much more.  You can apply your custom settings before each print.
 * **Rotate, flip, and transpose your snapshots**
-* Connect to an *External Camera (DSLR)* by using custom camera scripts.
-* *Trigger external equipment* via a script before or after taking a snapshot.  Could be used to trigger a *flash*, to actuate a servo, or anything else you can think of!
+* Connect to an **External Camera (DSLR)** by using custom camera scripts.
+* Use **GCODE** to capture a timelapse from your **3D Printer's built-in camera**.
+* **Trigger external equipment** via a script before or after taking a snapshot.  Could be used to trigger a **flash**, to actuate a servo, or anything else you can think of!
 
 # Usage
 [Learn how to start your first print here.](https://github.com/FormerLurker/Octolapse/wiki/Usage)  It's a good idea to read about the settings before using Octolapse.

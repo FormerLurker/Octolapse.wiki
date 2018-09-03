@@ -30,9 +30,18 @@ Determines the retraction and detraction speed for Octolapse moves. Also used to
 </details>
 
 ### First Layer Speed Multiplier
-The speed multiplier used to calculate the first layer printing speed.  This speed is calculated in the following way:
-```[First Layer Speed Multiplier] * [Default Printing Speed] = [First Layer Speed]```
-You must fill in the 'Default Printing Speed' for this to work.
+The speed multiplier used to calculate the first layer printing speed.  The first layer speed multiple affects the following speeds when using [Feature Detection](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection) for high quality prints:
+
+* Exterior Outline Speed
+* Interior Outline Speed
+* Solid Infill Speed
+* Support Speed
+* Printing Speed
+* Prime Pillar Speed
+* Ooze Shield Speed
+
+This speed is calculated in the following way:
+```[First Layer Speed Multiplier] * [Feature Speed] = [First Layer Speed]```
 
 ## Additions
 <details>

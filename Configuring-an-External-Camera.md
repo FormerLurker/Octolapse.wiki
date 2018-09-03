@@ -6,9 +6,9 @@ Octolapse now supports external cameras by calling an external script.  The scri
 
 First, install the newest version of OctoPrint (1.3.9 currently).  This is very important, so don't skip it!
 
-In order to access the new feature you need to download latest experimental version: 0.3.3rc3.dev0.  This is currently not available as a public release, but can be installed here for the time being:
+In order to access the new feature you need to download latest experimental version: 0.3.4rc1.dev0.  This is currently not available as a public release, but can be installed here for the time being:
 
-`https://github.com/FormerLurker/Octolapse/archive/eae5c49afe88ed2c3a4d490a92746b0f6b761e45.zip`
+`https://github.com/FormerLurker/Octolapse/archive/c1e849e2504423d6d436546501a851f2f515c17d.zip`
 
 Simply go into the plugin manager, click 'Get More' and enter the above url into the box labeled '... from URL'.  Restart when prompted.  After the restart, make sure you clear your browser cache by pressing ctrl + F5
 

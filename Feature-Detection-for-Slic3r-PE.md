@@ -34,4 +34,8 @@ When enabled Octolapse will allow snapshots while printer speed matches the 'Gap
 ## Movement (travel)
 When enabled Octolapse will allow snapshots while printer speed matches the 'Movement Speed', which controls X,Y and Z axis travel speeds within the printer profile. Enabling this feature can reduce print quality since snapshots might trigger on lift and move to/from exterior perimeters.
 
+## Wipe  
+When enabled Octolapse will allow snapshots while the printer speed matches a calculated 'Wipe' speed which equals 80% of the travel speed.
+
 ## First Layer
+When enabled Octolapse will allow snapshots to be taken on first layer features.

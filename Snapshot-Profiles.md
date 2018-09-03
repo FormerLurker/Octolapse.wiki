@@ -72,14 +72,10 @@ Here you can control when and how Octolapse triggers a snapshot based on the cur
 
 [See this link](https://github.com/FormerLurker/Octolapse/wiki/Extruder-State) for more information about the extruder state quality settings.
 
-
 ### Feature Detection
-
 Feature Detection is a great new way to dramatically reduce or even eliminate artifacts that can be caused while taking snapshots with Octolapse.  Here you can tell Octolapse to only take snapshots over areas of your print that are less critical to quality, like infill or interior perimeters.  
 
 [See this link](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection) for more information about feature detection.
-
-## Advanced Trigger Options
 
 ## Position Restrictions
 Create circular or rectangular positions where Octolapse is allowed or forbidden to take a snapshot.  Create as many as you like.  Optionally you can allow Octolapse to calculate an intersection between regions and the current extursion path, allowing you to take a snapshot even while extruding a single line in a single command.

@@ -9,7 +9,7 @@
 --[Printer](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles)<br/>
 ---[Cura Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
 ---[Simplify 3D Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
----[Slic3r Prusa Edition Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
+---[Slic3r PE Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
 ---[Other Slicer Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
 --[Stabilization](https://github.com/FormerLurker/Octolapse/wiki/Stabilizations-Profiles)<br/>
 --[Snapshot](https://github.com/FormerLurker/Octolapse/wiki/Snapshot-Profiles)<br/>

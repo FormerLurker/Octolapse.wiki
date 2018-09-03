@@ -26,5 +26,8 @@
 * [Quality-Position Restrictions](https://github.com/FormerLurker/Octolapse/wiki/Position-Restrictions)
 ***
 [**Rendering Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Rendering-Profiles)<br/>
+***
 [**Camera Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles)<br/>
+***
 [**Debug Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)<br/>
+

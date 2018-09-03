@@ -6,17 +6,17 @@
 [Settings](https://github.com/FormerLurker/Octolapse/wiki/Settings)<br/>
 -[Main Settings](https://github.com/FormerLurker/Octolapse/wiki/Main-Settings)<br/>
 -**Profiles**<br/>
---[Printer](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles)<br/>
+--[**Printer**](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles)<br/>
 ---[Cura Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
 ---[Simplify 3D Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
 ---[Slic3r PE Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
 ---[Other Slicer Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
---[Stabilization](https://github.com/FormerLurker/Octolapse/wiki/Stabilizations-Profiles)<br/>
---[Snapshot](https://github.com/FormerLurker/Octolapse/wiki/Snapshot-Profiles)<br/>
----**Print Quality**<br/>
+--[**Stabilization**](https://github.com/FormerLurker/Octolapse/wiki/Stabilizations-Profiles)<br/>
+--[**Snapshot**](https://github.com/FormerLurker/Octolapse/wiki/Snapshot-Profiles)<br/>
+---Print Quality<br/>
 ----[Extruder State](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection)<br/>
 ----[Feature Detection](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection)<br/>
 ----[Position Restrictions](https://github.com/FormerLurker/Octolapse/wiki/Position-Restrictions)<br/>
---[Rendering](https://github.com/FormerLurker/Octolapse/wiki/Rendering-Profiles)<br/>
---[Camera](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles)<br/>
---[Debug](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)<br/>
+--[**Rendering**](https://github.com/FormerLurker/Octolapse/wiki/Rendering-Profiles)<br/>
+--[**Camera**](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles)<br/>
+--[**Debug**](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)<br/>

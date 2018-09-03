@@ -30,4 +30,4 @@
 [**Camera Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles)<br/>
 ***
 [**Debug Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)<br/>
-
+<br/>

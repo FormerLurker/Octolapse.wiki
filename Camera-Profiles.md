@@ -16,7 +16,7 @@ and clicking on the 'Camera' tab.
 </details>
 
 ## Camera Types
-Three types of cameras are supported in Octolapse:  Webcams, external (script) cameras, and Gcode triggered cameras.
+Three types of cameras are supported in Octolapse:  [Webcams](#webcams), [external (script/DSLR)](#external-camera---script) cameras, and [Gcode triggered cameras](#gcode-camera).
 
 ### Webcams
 Webcams must be accessible via http or https and must deliver jpg images (currently).  Octolapse supports mjpegstreamer, yawcam, or any other streaming server or camera that can provide an image via a browser link.

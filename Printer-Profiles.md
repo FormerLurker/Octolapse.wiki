@@ -13,6 +13,8 @@ and clicking on the 'Printer' tab.
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/assets/img/settings_profile_printer.png|alt=The printer tab]]
 </details>
 
+<hr/>
+
 ## Current Slicer Settings
 
 Octolapse requires some information from your slicer in order to perform some critical actions like lifting and retracting before movement, and to properly detect the extruder state and the currently printing features.  It is extremely important that you fill in all of the values exactly.
@@ -27,15 +29,14 @@ Octolapse will be easier to configure if you select the slicer you are using.  Y
 
 #### Cura Settings
 [See this link](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings) for info on configuring Octolapse for use with Cura.
-
 #### Simplify 3D Settings
 [See this link](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Simplify-3D-Settings) for info on configuring Octolapse for use with Simplify 3D.
-
 #### Slic3r Prusa Edition
 [See this link](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Slic3r-Prusa-Edition-Settings) for info on configuring Octolapse for use with Slic3r Prusa Edition.
-
 #### Other Slicer Types
 For all other slicers, [See this link](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Other-Slicer-Settings) for info on configuring Octolapse with a generic slicer.
+
+<hr/>
 
 ## Axis Settings
 

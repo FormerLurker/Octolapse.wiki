@@ -68,6 +68,19 @@ The speed at which skirts and brims will be printed.
 
 If the travel speed is above this value, z moves will be printed at this speed, else the travel speed will be used.
 
+### Number of Slower Layers
+The number of layers that will print more slowly.  Cura will start each feature at the 'Initial Layer Print Speed' and will increase it gradually until the entered number of layers has been printed
+
+If you are using 'Feature Detection' (high quality mod) and are using a 'Number of Slower Layers' that is greater than 0, Octolapse will detect all slow features as being printed for the very first layer, since they will all use the same speed setting for that layer.  Similarly, for the next few slow layers it's possible that Octolapse will confuse some features if the 'slow layer speed' just happens to match another feature speed.
+
+Print Features Affected by this setting:
+* Travel - Scales up from the Initial Layer Travel Speed
+* Print Speed - Scales up from the Initial Layer Print Speed
+* Infill - Scales up from the Initial Layer Print Speed
+* Outer Wall - Scales up from the Initial Layer Print Speed
+* Inner Wall - Scales up from the Initial Layer Print Speed
+* Top/Bottom - Scales up from the Initial Layer Print Speed
+
 ## Travel
 
 <details>

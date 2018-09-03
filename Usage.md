@@ -2,7 +2,8 @@
 
 1.  Is the proper version of OctoPrint installed and configured correctly?  [If not, here are the instructions.](https://octoprint.org/download/).  Note that Octolapse requires OctoPrint 1.3.7 or higher.
 2.  Is Octolapse installed?  [If not, you can learn how to install Octolapse here.](https://github.com/FormerLurker/Octolapse/wiki/Installation)  Make sure you follow the [Steps prior to installation](https://github.com/FormerLurker/Octolapse/wiki/Installation#steps-prior-to-installation) and the [Steps after installation](https://github.com/FormerLurker/Octolapse/wiki/Installation#steps-after-installation)
-3.  Have you done a [test print with test mode enabled?](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles#test-mode)  This is recommended.
+3.  Have you copied your current slicer settings into your Octolapse printer profile?  You should update your profile settings any time you change your slicer settings for best results.  [See this link for details.](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles#current-slicer-settings)
+4.  Have you done a [test print with test mode enabled?](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles#test-mode)  This is recommended.
 
 # Start Your Octolapse!
 

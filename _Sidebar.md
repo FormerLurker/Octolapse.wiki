@@ -1,27 +1,18 @@
-[Home](https://github.com/FormerLurker/Octolapse/wiki)
-
-[Installation](https://github.com/FormerLurker/Octolapse/wiki/Installation)
-
-[Troubleshooting](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting)
-
-[Usage](https://github.com/FormerLurker/Octolapse/wiki/Usage)
-
-[Octolapse Tab](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab)
-
-[Settings](https://github.com/FormerLurker/Octolapse/wiki/Settings)
-
--[Main Settings](https://github.com/FormerLurker/Octolapse/wiki/Main-Settings)
-
--Profiles
-
---[Printer](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles)
-
---[Stabilization](https://github.com/FormerLurker/Octolapse/wiki/Stabilizations-Profiles)
-
---[Snapshot](https://github.com/FormerLurker/Octolapse/wiki/Snapshot-Profiles)
-
---[Rendering](https://github.com/FormerLurker/Octolapse/wiki/Rendering-Profiles)
-
---[Camera](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles)
-
---[Debug](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)
+[Home](https://github.com/FormerLurker/Octolapse/wiki)<br/>
+[Installation](https://github.com/FormerLurker/Octolapse/wiki/Installation)<br/>
+[Troubleshooting](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting)<br/>
+[Usage](https://github.com/FormerLurker/Octolapse/wiki/Usage)<br/>
+[Octolapse Tab](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab)<br/>
+[Settings](https://github.com/FormerLurker/Octolapse/wiki/Settings)<br/>
+-[Main Settings](https://github.com/FormerLurker/Octolapse/wiki/Main-Settings)<br/>
+-**Profiles**<br/>
+--[Printer](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles)<br/>
+---[Cura Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
+---[Simplify 3D Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
+---[Slic3r Prusa Edition Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
+---[Other Slicer Specific Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles---Cura-Settings)<br/>
+--[Stabilization](https://github.com/FormerLurker/Octolapse/wiki/Stabilizations-Profiles)<br/>
+--[Snapshot](https://github.com/FormerLurker/Octolapse/wiki/Snapshot-Profiles)<br/>
+--[Rendering](https://github.com/FormerLurker/Octolapse/wiki/Rendering-Profiles)<br/>
+--[Camera](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles)<br/>
+--[Debug](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)<br/>

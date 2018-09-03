@@ -1,10 +1,10 @@
-[Home](https://github.com/FormerLurker/Octolapse/wiki)<br/>
-[Installation](https://github.com/FormerLurker/Octolapse/wiki/Installation)<br/>
-[Troubleshooting](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting)<br/>
-[Usage](https://github.com/FormerLurker/Octolapse/wiki/Usage)<br/>
-[Octolapse Tab](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab)<br/>
-[Settings](https://github.com/FormerLurker/Octolapse/wiki/Settings)<br/>
-[Main Settings](https://github.com/FormerLurker/Octolapse/wiki/Main-Settings)<br/>
+[**Home**](https://github.com/FormerLurker/Octolapse/wiki)<br/>
+[**Installation**](https://github.com/FormerLurker/Octolapse/wiki/Installation)<br/>
+[**Troubleshooting**](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting)<br/>
+[**Usage**](https://github.com/FormerLurker/Octolapse/wiki/Usage)<br/>
+[**Octolapse Tab**](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab)<br/>
+[**Settings**](https://github.com/FormerLurker/Octolapse/wiki/Settings)<br/>
+[**Main Settings**](https://github.com/FormerLurker/Octolapse/wiki/Main-Settings)<br/>
 ***
 [**Printer Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles)
 

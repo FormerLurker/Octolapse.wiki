@@ -88,7 +88,12 @@ Here you can control how often your snapshots are deleted.  You can even disable
 Note that currently ALL snapshots are deleted, not just the snapshots for the current timelapse!  Sorry about that, but I hope to improve this later.
 
 ### Clean Snapshots After Rendering
-When this is enabled, Octolapse will delete ALL snapshots after a successful render operation.  This includes any snapshots from OTHER TIMELAPSES, not just the current one.
+When this is enabled, Octolapse will delete ALL snapshots after a successful render operation.  This applies to every camera used where a timelapse is generated.
+
+Warning:  Snapshots NOT removed after rendering success must be deleted manually!
 
 ### Clean Snapshots After Rendering Failure
-When this is enabled, Octolapse will delete ALL snapshots after a failed render operation.  Enable this if you don't plan to ever access the temporary timelapses.  If you disable this option you'll have a chance to access the images after an unexpected rendering failure.  However, make sure you download the images BEFORE starting a new timelapse, else they may be deleted by Octolapse, depending on these settings.
+When this is enabled, Octolapse will delete ALL snapshots after rendering has failed.  This applies to every camera used where a timelapse is generated.
+
+Warning:  Snapshots NOT removed after rendering failure must be deleted manually!
+

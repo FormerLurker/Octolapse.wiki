@@ -1,11 +1,13 @@
 Your printer profile within Octolapse can be customized to work with Cura, making it easier and more intuitive to copy your slicer settings into Octolapse.  All of the controls have been tailored to match Cura as closely as possible.  Just select 'Cura' from the 'Slicer Type' drop down within your current printer profile.  This will also customize the 'Feature Detection' print quality settings within your snapshot profile to match Cura's terminology.
 
-## Cura Material Settings
 <details>
 	<summary>click to see Cura settings within the Octolapse printer profile</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura.png|alt=Printer Profile - Cura Settings]]
         <br/>
 </details>
+
+
+## Cura Material Settings
 <details>
 	<summary>click to see the material settings within the Cura slicer</summary>
 	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_cura_material.png|alt=Printer Profile - Cura Material Settings]]

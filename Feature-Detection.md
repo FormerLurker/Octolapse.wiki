@@ -20,7 +20,7 @@ Here Octolapse detects that Perimeters, Small Perimeters and External Perimeters
 
 In this example we are using 'Slic3r PE' as our slicer type.  Looking at the settings that control the speeds for these features we see the following:
 <div align="center">
-    <img src="ttps://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_slic3r_pe_perimeter_speed_settings_nonunique.png" alt="Non-Unique Speed Settings"/>
+    <img src="https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_slic3r_pe_perimeter_speed_settings_nonunique.png" alt="Non-Unique Speed Settings"/>
     <div> 
         <i>Perimeters (interior perimeters), Small Perimeters and External Perimeters are all set to 60 mm/sec (3600 mm/min).</i>
     </div>

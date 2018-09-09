@@ -8,7 +8,7 @@ Feature detection works best if every feature is set to a unique speed.  If more
 ## How to detect and fix non-unique speeds
 If you have any non-unique speeds you will see a similar error message while entering your slicer speeds within your Octolapse printer profile:
 <div align="center">
-    <img src="ttps://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_non_unique_speeds.png" alt="Non-Unique Speed Error"/>
+    <img src="https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_non_unique_speeds.png" alt="Non-Unique Speed Error"/>
     <div> 
         <i>Octolapse detects that Perimeters, Small Perimeters and External Perimeters will all print at 3600 mm-min.</i>
     </div>

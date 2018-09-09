@@ -26,7 +26,7 @@ In this example we are using 'Slic3r PE' as our slicer type.  Looking at the set
     </div>
     <br/>
 </div>
-Here you can see that the speeds for all of these features is identical.  You can adjust these speeds in your slicer very slightly so that they are all unique without affecting your print quality.  I'm going to adjust the speeds so that they vary by 0.1 mm/sec, which should have a negligible affect on print quality.  
+Here you can see that the speeds for all of these features are identical.  You can adjust these speeds in your slicer very slightly so that they are all unique without affecting your print quality.  I'm going to adjust the speeds so that they vary by 0.1 mm/sec, which should have a negligible affect on print quality.  
 
 <div align="center">
     <img src="https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_slic3r_pe_perimeter_speed_settings_from_slicer_unique.png" alt="Non-Unique Speed Settings"/>

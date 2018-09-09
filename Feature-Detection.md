@@ -10,7 +10,7 @@ If you have any non-unique speeds you will see a similar error message while ent
 <div align="center">
     <img src="https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_non_unique_speeds.png" alt="Non-Unique Speed Error"/>
     <div> 
-        <i>Octolapse detects that Perimeters, Small Perimeters and External Perimeters will all print at 3600 mm-min.</i>
+        <i>Non-Unique Speed Warnings</i>
     </div>
     <br/>
 </div>
@@ -22,7 +22,7 @@ In this example we are using 'Slic3r PE' as our slicer type.  Looking at the set
 <div align="center">
     <img src="https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_slic3r_pe_perimeter_speed_settings_nonunique.png" alt="Non-Unique Speed Settings"/>
     <div> 
-        <i>Perimeters (interior perimeters), Small Perimeters and External Perimeters are all set to 60 mm/sec (3600 mm/min).</i>
+        <i>Non-Unique Speeds in Slic3r PE</i>
     </div>
     <br/>
 </div>
@@ -31,7 +31,7 @@ Here you can see that the speeds for all of these features are identical.  You c
 <div align="center">
     <img src="https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_slic3r_pe_perimeter_speed_settings_from_slicer_unique.png" alt="Non-Unique Speed Settings"/>
     <div> 
-        <i>Perimeter (interior perimeters), Small Perimeter and External Perimeter speeds are now unique within Slic3r PE.</i>
+        <i>Unique Speeds in Slic3r PE</i>
     </div>
     <br/>
 </div>
@@ -39,7 +39,7 @@ Now we have to copy these settings into our Octolapse printer profile like so:
 <div align="center">
     <img src="https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_slic3r_pe_perimeter_speed_settings_unique.png" alt="Non-Unique Speed Settings"/>
     <div> 
-        <i>Perimeter (interior perimeters), Small Perimeter and External Perimeter speeds are now unique within your Octolapse printer profile.</i>
+        <i>All unique speeds in Octolapse printer profile!</i>
     </div>
     <br/>
 </div>

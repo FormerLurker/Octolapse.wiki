@@ -32,6 +32,7 @@
 [**Debug Profile Settings**](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles)<br/>
 ***
 **Tutorials**
+* [Basic Configuration Tutorial Video](https://youtu.be/sDyg9lMqMG8)
 * [Configuring an External Cameras (DSLR)](https://github.com/FormerLurker/Octolapse/wiki/Configuring-an-External-Camera)
 * [Configuring Multiple Cameras](https://github.com/FormerLurker/Octolapse/wiki/Configuring-Multiple-Cameras)
 

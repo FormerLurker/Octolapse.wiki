@@ -10,7 +10,9 @@ In order to access the new feature you need to install the latest pre-release ve
 
 `https://github.com/FormerLurker/Octolapse/archive/v0.3.4rc1.dev2.zip`
 
-Simply go into the plugin manager, click 'Get More' and enter the above url into the box labeled '... from URL'.  Restart when prompted.  After the restart, make sure you clear your browser cache by pressing ctrl + F5
+Simply go into the plugin manager, click 'Get More' and enter the above url into the box labeled '... from URL'.  Restart when prompted.  After the restart, make sure you clear your browser cache by pressing ctrl + F5.
+
+Next open your current octolapse printer profile settings.  Under '[Current Slicer Settings](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles#current-slicer-settings)' select your slicer from the '[slicer type](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles#slicer-type)' drop down box.  Now copy all of the settings listed from your slicer into your Octolapse profile.  If you see 'non-unique speed warnings' and would like to use the new 'Layer Change - High Quality' snapshot trigger, [see this link](https://github.com/FormerLurker/Octolapse/wiki/Feature-Detection#unique-speeds) for instructions on how to clear the warnings.
 
 ## Step 2 - OctoPi Installation
 Similar steps would be needed for a non/raspberry pi Linux setup.  This example install uses [GPhoto2](http://gphoto.org/) to acquire the images from your DSLR.  I had some trouble with installation on my pi, so let me know if you have problems installing.

@@ -29,8 +29,7 @@ If you want to install a specific branch, see 'Manually installing a specific br
 2.  Make sure your webcam is working by editing the default camera profile and clicking the 'Test Camera Snapshot' button.
 3.  Unload any filament from your printer, and run a short print in 'Test Mode' to make sure things are working.  [See Test Mode in the wiki for instructions.](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles#test-mode)
 
-<a href="https://youtu.be/sDyg9lMqMG8" target="_blank">Here is a video covering basic configuration of v0.3.4</a>
-
+[Here is a video covering basic configuration of v0.3.4](https://youtu.be/sDyg9lMqMG8)
 
 ## Manually Install a specific branch via the Plugin Manager
 1.  Open and sign into Octoprint. 

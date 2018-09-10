@@ -47,10 +47,14 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/asse
 
 ## Notes about branches as of 2018-03-14:
 
-master - `https://github.com/FormerLurker/Octolapse/archive/master.zip` - Currently contains the most recent version: Octolapse V0.3.0. This branch is compatible with OctoPrint 1.3.7 and above.  
+### master
+```https://github.com/FormerLurker/Octolapse/archive/master.zip``` - Currently contains the most recent version: Octolapse V0.3.0. This branch is compatible with OctoPrint 1.3.7 and above.  
 
-rc/maintenance - `https://github.com/FormerLurker/Octolapse/archive/rc/maintenance.zip` - This branch contains pre-release versions of Octolapse that are (usually) nearly ready for production.  These are more thoroughly tested than the rc/devel branch but less tested than the master branch.
+### rc/maintenance 
+```https://github.com/FormerLurker/Octolapse/archive/rc/maintenance.zip``` - This branch contains pre-release versions of Octolapse that are (usually) nearly ready for production.  These are more thoroughly tested than the rc/devel branch but less tested than the master branch.
 
-rc/devel - `https://github.com/FormerLurker/Octolapse/archive/rc/devel.zip` - This repository contains development work that usually involves preparing for a new rc/maintenance release.  Additionally, any bugs found within an rc/maintenance will be first fixed and applied to the rc/devel build before carrying over to rc/maintenance
+### rc/devel 
+```https://github.com/FormerLurker/Octolapse/archive/rc/devel.zip``` - This repository contains development work that usually involves preparing for a new rc/maintenance release.  Additionally, any bugs found within an rc/maintenance will be first fixed and applied to the rc/devel build before carrying over to rc/maintenance
 
-devel - `https://github.com/FormerLurker/Octolapse/archive/devel.zip` - This is the 'bleeding edge' branch.  You can expect to find bugs or breaking changes at any time here.  I don't recommend you install Octolapse from this branch unless you've been specifically told to do so within a support ticket.
+### devel
+```https://github.com/FormerLurker/Octolapse/archive/devel.zip``` - This is the 'bleeding edge' branch.  You can expect to find bugs or breaking changes at any time here.  I don't recommend you install Octolapse from this branch unless you've been specifically told to do so within a support ticket.

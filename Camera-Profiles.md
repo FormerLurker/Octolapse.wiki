@@ -168,7 +168,7 @@ Parameters:
 ## Custom Image Preferences
 When enabled, Octolapse will attempt to apply your custom settings to the camera before every print.  Not all cameras are capable of using all of the settings, sorry.
 
-Currently Octolapse only supports mjpegstreamer and will NOT let you enable these features unless it detects that the camera is running from mjpegstreamer and that control.htm is accessible (read the notes below to see how to do this).
+As of Octolapse V0.3.4, Custom Image Preferences are only supported if you are using a webcam stream with mjpegstreamer.  Octolapse will NOT let you enable these features unless it detects that the camera is running from mjpegstreamer and that control.htm is accessible (read the notes below to see how to do this).
 
 ### Required octopi.txt changes to use custom image preferences
 

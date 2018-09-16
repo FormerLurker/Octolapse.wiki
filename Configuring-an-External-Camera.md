@@ -32,9 +32,9 @@ sudo apt-get install libgphoto2-dev
 The next step is to add gphoto2 to the list of programs that can run without sudo.  Otherwise you'll need to use sudo and enter your password to acquire an image.  Type the following command to edit the sudoers file:
 
 ```
-sudo nano /etc/sudoers
+sudo visudo
 ```
-That will open an instance of nano that should look something like this if you are using octopi:
+That will open an editor that should look something like this if you are using octopi:
 ````
 #
 # This file MUST be edited with the 'visudo' command as root.

@@ -158,6 +158,18 @@ Now we need to add execute permission to the script with the following command
 chmod +x take-snapshot.sh
 ```
 
+Finally, we can test our script by entering in the following command (it's long, so make sure you copy everything):
+```
+/home/pi/scripts/take-snapshot.sh 1 1 "" "/home/pi/scripts" "" "/home/pi/scripts/test.jpg"
+```
+you should see the following output:
+```
+New file is in location /capt0000.jpg on the camera
+Saving file as /home/pi/scripts/test.jpg
+Deleting file /capt0000.jpg on the camera
+```
+If you enter `ls` you should see test.jpg in the current directory. You can delete the test image by entering `rm test.jpg`.
+
 ## Step 6 - Configure Octolapse
 
 We're almost done!  Open OctoPrint and open your Octolapse camera profile.  Change the drop down box at the top of the page from 'Webcam' to 'External Camera - Script'

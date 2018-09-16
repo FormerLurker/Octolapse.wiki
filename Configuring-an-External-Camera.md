@@ -65,7 +65,7 @@ root    ALL=(ALL:ALL) ALL
 #includedir /etc/sudoers.d
 
 ````
-add the following lines to the end of the file:
+add the following lines to the VERY END of the file:
 ````
 # allow gphoto2 to run without sudo
 pi ALL = (root) NOPASSWD: /usr/bin/gphoto2

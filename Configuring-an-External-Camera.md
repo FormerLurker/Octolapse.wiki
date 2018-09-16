@@ -143,7 +143,7 @@ fi
 
 # IMPORTANT - You must add gphoto2 to your /etc/sudoers file in order to execute gphoto2 without sudo
 # otherwise the following line will fail.
-gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+sudo gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
 
 if [ ! -f "${SNAPSHOT_FULL_PATH}" ];
 then

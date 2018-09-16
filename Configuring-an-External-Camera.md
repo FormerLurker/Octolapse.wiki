@@ -115,6 +115,14 @@ Octolapse will soon ship with some default scripts, but for now they need to be 
 
 Below you will find a script that will trigger a snapshot, download the image from the camera's internal RAM to the pi, and move it into the proper directory with the proper name.  This method preserves all of the functionality of Octolapse that you normally enjoy when using a webcam, including image transformations, post processing, snapshot preview, rendering, etc.  
 
+Now we need to create our snapshot script.  I put my script in /home/pi/scripts like so:
+```
+cd /home/pi/scripts
+
+nano take-snapshot.sh
+```
+This will open the nano editor.  Copy the following script and paste it into the nano editor by pressing the right mouse key.
+
 IMPORTANT NOTE:  The very first line `#!/bin/sh` is important, and must be included.
 ```
 #!/bin/sh
@@ -143,29 +151,12 @@ then
   exit 1
 fi
 ```
-
-If for some reason you absolutely cannot add gphoto2 to the /etc/sudoers file, you can replace this line:
-```
-gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
-```
-
-with this one:
-```
-echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
-```
-This is absolutely not recommended, ESPECIALLY if your pi (or pc) is accessible via the internet!  I may even remove these instructions at some point.
-
-Now we need to create our snapshot script.  I put my script in /home/pi/scripts like so:
-
-`cd /home/pi/scripts`
-
-`nano take-snapshot.sh`
-
-Paste in the script above and press ctrl + o and then Enter to save.  Then press ctrl + x to exit.
+Now we need to save the script.  Press ctrl + o and then Enter to save.  Then press ctrl + x to exit.
 
 Now we need to add execute permission to the script with the following command
-
-`chmod +x take-snapshot.sh`
+```
+chmod +x take-snapshot.sh
+```
 
 ## Step 6 - Configure Octolapse
 
@@ -195,6 +186,19 @@ Second, open up the 'Rendering' profile.  Consider turning up the bitrate to 15M
 
 Third, if you have a multicore computer (Pi3), you may want to turn up the rendering threads.  Rendering an ultra high res timelapse can take a very long time, especially on a pi running only a single thread.  Ideally you would use one thread per core.  Be sure NOT to attempt a new print while Octolapse is rendering unless you are sure there is plenty of processing power.  If you MUST print while you are rendering, make sure to leave 1 or 2 open cores when you set the rendering threads (do this at your own risk!).
 
+## Notes about running gphoto2 with sudo
+If for some reason you absolutely cannot add gphoto2 to the /etc/sudoers file, you can replace this line of the take-snapshot.sh script:
+```
+gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+```
+
+with this one:
+```
+echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+```
+Enter your password where it says PUT_YOUR_PASSWORD_HERE, but make sure you leave both quotation marks!  
+
+This procedure is absolutely not recommended, ESPECIALLY if your pi (or pc) is accessible via the internet!  I may even remove these instructions at some point.
 
 # Windows Installation
 

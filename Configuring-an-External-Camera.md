@@ -2,7 +2,7 @@ Note:  These instructions are in beta.  Please notify me with any issues or corr
 
 Octolapse now supports external cameras by calling an external script.  The script is responsible for acquiring an image.  Optionally the script can put the resulting image in the proper place so that Octolapse can render the resulting timelapse.
 
-## Installing the Latest Octolapse and OctoPrint
+## Step 1 - Installing the Latest Octolapse and OctoPrint
 
 First, install the newest version of OctoPrint (1.3.9 currently).  This is very important, so don't skip it!
 
@@ -27,6 +27,59 @@ Note:  If you have problems with the above install command you might need to ins
 ```
 sudo apt-get install libgphoto2-dev
 ```
+## Step 3 - Configure /etc/sudoers file
+The next step is to add gphoto2 to the list of programs that can run without sudo.  Otherwise you'll need to use sudo and enter your password to acquire an image.  Type the following command to edit the sudoers file:
+
+```
+sudo nano /etc/sudoers
+```
+That will open an instance of nano that should look something like this if you are using octopi:
+````
+#
+# This file MUST be edited with the 'visudo' command as root.
+#
+# Please consider adding local content in /etc/sudoers.d/ instead of
+# directly modifying this file.
+#
+# See the man page for details on how to write a sudoers file.
+#
+Defaults        env_reset
+Defaults        mail_badpass
+Defaults        secure_path="/root/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+
+# Host alias specification
+
+# User alias specification
+
+# Cmnd alias specification
+
+# User privilege specification
+root    ALL=(ALL:ALL) ALL
+
+# Allow members of group sudo to execute any command
+%sudo   ALL=(ALL:ALL) ALL
+
+# See sudoers(5) for more information on "#include" directives:
+
+#includedir /etc/sudoers.d
+
+````
+add the following lines to the end of the file:
+````
+# allow gphoto2 to run without sudo
+pi ALL = (root) NOPASSWD: /usr/bin/gphoto2
+````
+Note that you can copy and paste into nano by moving the cursor to the position you want to insert the rule (the very bottom in this case) and right clicking once to paste.
+
+Now press ctrl+O (o as in output) to save your changes, and then press ctrl+z to exit.
+
+Next, we need to reboot the pi so that the sudoers file change takes effect.  You can do that by entering the following command:
+```
+sudo reboot
+```
+You'll now need to wait for your pi to reboot, then re-connect via ssh.
+
+Step 4 - Test your camera
 
 Now plug in your DSLR via usb, power it up, and execute the following command to make sure GPhoto2 is detecting your camera:
 
@@ -44,6 +97,7 @@ If there are no cameras detected you will get the following output:
 Model                          Port
 ----------------------------------------------------------
 ```
+In this case you should move to the [official gphoto2 site](http://gphoto.org/) and try to find a solution.  Make sure you check the [list of compatible cameras](gphoto.org/doc/remote/).
 
 If things are working you should be able to run the following command to acquire an image:
 
@@ -53,12 +107,14 @@ Your camera should take a picture and save it on the camera.  You should also be
 
 `gphoto2 --capture-image-and-download`
 
-You should now see a new image in the current folder.  If you have problems here they will need to be corrected before continuing.
+You should now see a new image in the current folder by entering the `ls` command.  If you have problems here they will need to be corrected before continuing.
 
-Now you will need to create a script to download your images.  Below is a sample script I used on my pi that creates the proper directory if it doesn't exist, and saves the resulting image to the new directory:
+## Step 5 - Create a snapshot script
+Octolapse will soon ship with some default scripts, but for now they need to be created manually.   As soon as these scripts are available I will update these instructions.
 
+Below you will find a script that will trigger a snapshot, download the image from the camera's internal RAM to the pi, and move it into the proper directory with the proper name.  This method preserves all of the functionality of Octolapse that you normally enjoy when using a webcam, including image transformations, post processing, snapshot preview, rendering, etc.  
 
-
+IMPORTANT NOTE:  The very first line `#!/bin/sh` is important, and must be included.
 ```
 #!/bin/sh
 # Put the arguments sent by Octolapse into variables for easy use
@@ -76,11 +132,9 @@ then
   mkdir -p "${SNAPSHOT_DIRECTORY}"
 fi
 
-# if sudo is not required (it shouldn't be, but I couldn't get it to work without it)
-# uncomment this line and comment out the next
-# gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
-# Capture and download a snapshot with sudo
-echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+# IMPORTANT - You must add gphoto2 to your /etc/sudoers file in order to execute gphoto2 without sudo
+# otherwise the following line will fail.
+gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
 
 if [ ! -f "${SNAPSHOT_FULL_PATH}" ];
 then
@@ -88,23 +142,14 @@ then
   exit 1
 fi
 ```
-For some reason I can't get gphoto2 to work without using sudo, but it could be an installation problem.  I could download images within the shell, but the image download failed with a permissions error when running through Octolapse (even though creating the directory worked fine).  You can either:
 
-1.  Put your root password (the same one you use for SSH) in the above script.
-
-or
-
-2.  comment out this line
-
-`echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"`
-
-and uncomment this line
-
+If for some reason you absolutely cannot add gphoto2 to the /etc/sudoers file, you can replace this line:
 `gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"`
+with this one:
+`echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"`
+This is absolutely not recommended, ESPECIALLY if your pi (or pc) is accessible via the internet!  I may even remove these instructions at some point.
 
-by removing the # at the front of the line.
-
-I put my script in /home/pi/scripts like so:
+Now we need to create our snapshot script.  I put my script in /home/pi/scripts like so:
 
 `cd /home/pi/scripts`
 

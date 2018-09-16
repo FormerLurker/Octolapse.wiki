@@ -68,7 +68,7 @@ root    ALL=(ALL:ALL) ALL
 add the following lines to the VERY END of the file:
 ````
 # allow gphoto2 to run without sudo
-pi ALL =(root) NOPASSWD: /usr/bin/gphoto2
+pi ALL = (root) NOPASSWD: /usr/bin/gphoto2
 ````
 Note that you can copy and paste into nano by moving the cursor to the position you want to insert the rule (the very bottom in this case) and right clicking once to paste.
 

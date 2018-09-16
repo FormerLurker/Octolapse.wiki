@@ -201,7 +201,7 @@ Third, if you have a multicore computer (Pi3), you may want to turn up the rende
 ## Notes about running gphoto2 with sudo
 If for some reason you absolutely cannot add gphoto2 to the /etc/sudoers file, you can replace this line of the take-snapshot.sh script:
 ```
-gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+sudo gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
 ```
 
 with this one:

@@ -1,6 +1,7 @@
 Note:  These instructions are in beta.  Please notify me with any issues or corrections, or just to say things worked for you.
 
 Octolapse now supports external cameras by calling an external script.  The script is responsible for acquiring an image.  Optionally the script can put the resulting image in the proper place so that Octolapse can render the resulting timelapse.
+# Linux (octopi) installation instructions
 
 ## Step 1 - Installing the Latest Octolapse and OctoPrint
 
@@ -79,7 +80,7 @@ sudo reboot
 ```
 You'll now need to wait for your pi to reboot, then re-connect via ssh.
 
-Step 4 - Test your camera
+## Step 4 - Test your camera
 
 Now plug in your DSLR via usb, power it up, and execute the following command to make sure GPhoto2 is detecting your camera:
 
@@ -161,7 +162,9 @@ Now we need to add execute permission to the script with the following command
 
 `chmod +x take-snapshot.sh`
 
-Open OctoPrint and open your Octolapse camera profile.  Change the drop down box at the top of the page from 'Webcam' to 'External Camera - Script'
+## Step 6 - Configure Octolapse
+
+We're almost done!  Open OctoPrint and open your Octolapse camera profile.  Change the drop down box at the top of the page from 'Webcam' to 'External Camera - Script'
 
 Next enter the following for 'Snapshot Acquire Script'
 
@@ -169,12 +172,25 @@ Next enter the following for 'Snapshot Acquire Script'
 
 Set the 'Snapshot Delay' to 0 since the script won't exit until the photo is taken and downloaded.  It's a good idea to turn the snapshot timeout up to 10000 (10 seconds) while you are testing to make sure your camera has enough time to take and download the photo, especially at higher resolutions.  Finally save your profile.
 
-That should be it as far as configuration goes!  Now run a short test print.  You should hear your camera snapping away during the snapshot phase.  Also, there should be some snapshots going into a new folder created within the following directory:
+## Step 7 - Test Print
+That should be it as far as configuration goes!  Now run a short test print.  Change your 'debug profile' within Octolapse to Test Print - Full Diagnostic.  This option will cause a diagnostic lot to be recorded.  Additionally, test mode will prevent your printer from heating up (bed and extruder) and will strip off all extrusion commands, so you won't waste any time or plastic.  I strongly recommend you unload your filament, though, just in case there is a bug or glitch in the test mode code.  
+
+Octolapse should now run as usual, but should acquire an image from your DSLR instead of the usual webcam.  You should hear your camera snapping away during the snapshot phase.  Also, there should be some snapshots going into a new folder created within the following directory:
 ```
 /home/pi/.octoprint/data/octolapse/snapshots/SOME_GUID_HERE/THE_CAMERA_GUID_HERE
 ```
-If images aren't going into the above directory you may need to use the 'sudo' version above.  I need to figure that out.
+If you are having trouble at this point, you might consider opening an issue [here](https://github.com/FormerLurker/Octolapse/issues/new).  Be sure to submit plugin_octolapse.log and your settings.json file, as is requested in the standard issue template.  Please note any deviations from the above instructions.
 
-## Windows Installation
+## Step 8 - Finishing up
+Now that you've completed your test print, check out the resulting timelapse (it might take a while to render).  You're probably noticing that the quality isn't quite as high as you'd expect.  Never fear, this can be corrected!
+
+First, set the debug profile to 'No Logging'.  There is no reason to log if you aren't having problems.  In fact, the logger can write tons of data which might be interfering with your print, so only use it when necessary.
+
+Second, open up the 'Rendering' profile.  Consider turning up the bitrate to 15M or 20M.  The resulting video will be much larger.  I do NOT recommend that you use the H264 codec for DSLR timelapses, because it often results in a malloc error for some reason.  If anyone has any information about why this could happen (happens even on my workstation), please let me know!
+
+Third, if you have a multicore computer (Pi3), you may want to turn up the rendering threads.  Rendering an ultra high res timelapse can take a very long time, especially on a pi running only a single thread.  Ideally you would use one thread per core.  Be sure NOT to attempt a new print while Octolapse is rendering unless you are sure there is plenty of processing power.  If you MUST print while you are rendering, make sure to leave 1 or 2 open cores when you set the rendering threads (do this at your own risk!).
+
+
+# Windows Installation
 
 The instructions for this are coming soon!

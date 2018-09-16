@@ -145,13 +145,14 @@ fi
 ```
 
 If for some reason you absolutely cannot add gphoto2 to the /etc/sudoers file, you can replace this line:
-
-`gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"`
+```
+gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+```
 
 with this one:
-
-`echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"`
-
+```
+echo "PUT_YOUR_PASSWORD_HERE" | sudo -S gphoto2 --capture-image-and-download --filename "${SNAPSHOT_FULL_PATH}"
+```
 This is absolutely not recommended, ESPECIALLY if your pi (or pc) is accessible via the internet!  I may even remove these instructions at some point.
 
 Now we need to create our snapshot script.  I put my script in /home/pi/scripts like so:

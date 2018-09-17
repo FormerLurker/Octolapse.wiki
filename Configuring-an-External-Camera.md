@@ -101,7 +101,7 @@ If there are no cameras detected you will get the following output:
 Model                          Port
 ----------------------------------------------------------
 ```
-In this case you should move to the [official gphoto2 site](http://gphoto.org/) and try to find a solution.  Make sure you check the [list of compatible cameras](gphoto.org/doc/remote/).
+In this case you should move to the [official gphoto2 site](http://gphoto.org/) and try to find a solution.  Make sure you check the [list of compatible cameras](http://gphoto.org/proj/libgphoto2/support.php).
 
 If things are working you should be able to run the following command to acquire an image:
 

@@ -3,6 +3,8 @@ Note:  These instructions are in beta.  Please notify me with any issues or corr
 Octolapse now supports external cameras by calling an external script.  The script is responsible for acquiring an image.  Optionally the script can put the resulting image in the proper place so that Octolapse can render the resulting timelapse.
 # Linux (octopi) installation instructions
 
+Watch a video version of this guild [here](https://youtu.be/J5SskYwP5JQ).
+
 ## Step 1 - Installing the Latest Octolapse and OctoPrint
 
 First, install the newest version of OctoPrint (1.3.9 currently).  This is very important, so don't skip it!

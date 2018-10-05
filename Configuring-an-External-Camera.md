@@ -73,11 +73,27 @@ add the following lines to the VERY END of the file:
 # allow 'sudo gphoto2' to run without supplying a password
 pi ALL = (root) NOPASSWD: /usr/bin/gphoto2
 ````
-Note that you can copy and paste into nano by moving the cursor to the position you want to insert the rule (the very bottom in this case) and right clicking once to paste.
+Remember that you can copy and paste into nano by moving the cursor to the position you want to insert the rule (the very bottom in this case) and right clicking once to paste.
 
 Now press ctrl+O (o as in output) to save your changes, and then press ctrl+z to exit.
 
-Next, we need to reboot the pi so that the sudoers file change takes effect.  You can do that by entering the following command:
+***
+**Important Note**: If you've installed gphoto2 a different way than described above, for example with the [gphoto2 updater script](https://github.com/gonzalo/gphoto2-updater), gphoto2 may not be in the /usr/bin/ directory.  Use the following command to find out where gphoto2 was installed:
+```
+whereis gphoto2
+```
+For example if whereis returns the following
+```
+gphoto2: /usr/local/bin/gphoto2
+```
+the last line of your sudoers file should look like this:
+```
+pi ALL = (root) NOPASSWD: /usr/local/bin/gphoto2
+```
+***
+
+Next, we need to reboot the pi so that the sudoers file change takes effect.  You can do that by entering the following 
+command:
 ```
 sudo reboot
 ```

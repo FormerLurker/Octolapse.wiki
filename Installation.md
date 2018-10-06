@@ -45,6 +45,33 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/asse
 7.  After OctoPrint reloads clear your browser's cache (instructions vary by browser, but typically pressing ctrl+f5 will work).
 8.  If you were using a version of Octolapse prior to 2.1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)
 
+## Keeping Octolapse Up-To-Date
+By default OctoPrint will notify you when there are changes to the latest stable version of Octolapse.  When a new version is detected, Octoprint will notify you with a popup message.
+
+### Track pre-release versions (version tracking)
+**If you are using Octolapse v0.3.3rc2 or above**, you can be notified when there are new pre-release versions of Octolapse available.  Follow these steps in order to receive the notifications:
+1. Open OctoPrint settings (wrench icon).
+2. Click on 'Software Update' from the left hand menu.
+3. Click on the settings icon (wrench icon to the right of the 'Current Versions' title).
+4. Set the 'OctoPrint version tracking' drop down to 'Release'.
+5. Set the 'OctoPrint Release Channel' to either 'Maintenance RCs' or 'Devel RCs'
+   1. _Devel RCs_ - These Development Release Candidates are the first pre-release versions available.  These will almost always have some code that has not been tested by users.  If enhancements or bug-fixes are added to Octolapse, they will be applied here first.
+   2. _Maintenance RCs_ - If a Development Release Candidate appears to be stable, it will be promoted to a 'Maintenance Release Candidate' for further testing.  These 
+6. Click 'Save'.
+
+
+### Manually Checking for Updates
+Octoprint's software update plugin will only check for updates periodically (the current default is once per day).  You can manually check for updates at any time by following these steps:
+
+1. Open OctoPrint settings (wrench icon).
+2. Click on 'Software Update' from the left hand menu.
+3. Expand the 'Advanced Options'.
+4. Click on 'Force check for update'.
+
+If any updates are available you will receive a notification.
+
+
+
 ## Notes about branches as of 2018-03-14:
 
 ### master

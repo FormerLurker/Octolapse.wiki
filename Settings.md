@@ -1,6 +1,6 @@
 ## Editing
 
-To edit Octolapse settings, sign into Octoprint and click on the settings (wrench) icon at the top of the page.  Click on 'Octolapse Plugin' under 'Plugins' on the left-hand side.  You should now see the Octolapse setup screen.  You can disable or enable Octolapse by checking 'Enable Octolapse'.  You can also restore all of the default settings here by clicking the 'restore all default settings'.
+To edit Octolapse settings, sign into Octoprint and click on the settings (wrench/spanner) icon at the top of the page.  Click on 'Octolapse Plugin' under 'Plugins' on the left-hand side.  You should now see the Octolapse setup screen.  You can disable or enable Octolapse by checking 'Enable Octolapse'.  You can also restore all of the default settings here by clicking the 'restore all default settings'.
 
 With the exception of the Main tab, Octolapse's settings are contained within profiles.  You can add/edit/delete/copy profiles on the Octolapse tabs.  You can set the current profile by clicking the star icon.  The current profile will be in bold with a star icon in front of it.  You can also [quickly change the current profiles within the main Octolapse tab.](https://github.com/FormerLurker/Octolapse/wiki/Octolapse-Tab#change-profiles-quickly)
 

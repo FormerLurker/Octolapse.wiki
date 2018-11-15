@@ -23,13 +23,13 @@ https://raw.githubusercontent.com/FormerLurker/Octolapse/master/Extras/Wiki/asse
 9.  If you were using a version of Octolapse prior to v0.3.0rc1 you MUST restore the default settings, otherwise you may encounter strange issues.  [You can learn how to restore the default settings here.](https://github.com/FormerLurker/Octolapse/wiki/Settings#restoring-default-settings)  You can find the Octolapse version number from within the Octolapse settings in the About tab.
 
 If you want to install a specific branch, see 'Manually installing a specific branch' below
-### Steps after installation
+### Steps after installation - Configuration
+[***Here is a video covering basic configuration of v0.3.4***](https://youtu.be/sDyg9lMqMG8)
 1.  Make sure to select or add the appropriate printer profile.  Only the listed printers have been tested.  Check your slicer settings and your printer's documentation for the appropriate values for your printer.  Note that non-cartesian printers are NOT yet supported, and printers with center origins or inverted axes have NOT been tested.  Use extreme caution when attempting to add an unsupported printer.  
 2.  Copy your slicer's settings into your printer profile.  [See this link](https://github.com/FormerLurker/Octolapse/wiki/Printer-Profiles#current-slicer-settings) for instructions relating to several common slicers.
 2.  Make sure your webcam is working by editing the default camera profile and clicking the 'Test Camera Snapshot' button.
 3.  Unload any filament from your printer, and run a short print in 'Test Mode' to make sure things are working.  [See Test Mode in the wiki for instructions.](https://github.com/FormerLurker/Octolapse/wiki/Debug-Profiles#test-mode)
 
-[Here is a video covering basic configuration of v0.3.4](https://youtu.be/sDyg9lMqMG8)
 
 ## Manually Install a specific branch via the Plugin Manager
 1.  Open and sign into Octoprint. 

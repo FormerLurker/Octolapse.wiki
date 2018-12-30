@@ -122,6 +122,8 @@ That should be it as far as configuration goes!  Now run a short test print.  Ch
 
 Octolapse should now run as usual, but should acquire an image from your DSLR instead of the usual webcam, and it will not download any images to your server.  It should take substantially less time to acquire images now that the images aren't being downloaded.  You should hear your camera snapping away during the snapshot phase.  When the test print is completed, check your DSLR to make sure the snapshots are located within the camera's SD card.
 
+## Troubleshooting
+
 If you are having trouble at this point, you might consider opening an issue [here](https://github.com/FormerLurker/Octolapse/issues/new).  Be sure to submit plugin_octolapse.log and your settings.json file, as is requested in the standard issue template.  Please note any deviations from the above instructions or anything else you feel is relevant.  Before creating an issue please re-read the guide to make sure nothing obvious is wrong, look through [Octolapse Issues page](https://github.com/FormerLurker/Octolapse/issues) and check the [gphoto2 website](http://gphoto.org/) and [issues on the gphoto2 github page](https://github.com/gphoto/gphoto2/issues).  It's possible that workarounds already exist!
 
 ## Windows Installation

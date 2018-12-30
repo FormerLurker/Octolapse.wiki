@@ -1,9 +1,11 @@
 ## Shortening DSLR Capture Time
 The previous DSLR guide explained how to capture and download images taken with a DSLR while preserving all of the functionality of Octolapse, including snapshot previews and rendering the final timelapse video.  However, downloading via USB can be very slow, especially for ultra high resolution images.  In some extreme cases I've seen DSLR snapshots that take 10 to 15 seconds download, which can really affect your print quality.  I've discovered a few ways to reduce the download time, sometimes dramatically, and will share some of them here:
 
-1.  Reduce the size of the captured image
-2.  Prevent image download entirely
+1.  [Reduce the size of the captured image](https://github.com/FormerLurker/Octolapse/wiki/Reducing-DSLR-Capture-Time/_edit#reduce-the-size-of-the-captured-image)
+2.  [Prevent image download entirely](https://github.com/FormerLurker/Octolapse/wiki/DSLR-Image-Capture-With-No-Download)
 3.  Defer image download until after the print has completed * preferred option
+
+Click on the options above to learn more.
 
 ### Reduce the Size of the Captured Image
 Most (all?) digital cameras have settings that can change the size of the images that are captured.  You can try one of the following:

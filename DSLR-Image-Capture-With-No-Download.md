@@ -1,10 +1,10 @@
 Note:  These instructions are in beta.  Please notify me with any issues or corrections, or just to say things worked for you.
 
 ## Before Using This Guide
-This guide assumes you have read and performed all of the steps in the [Configuring an External Camera](https://github.com/FormerLurker/Octolapse/wiki/Configuring-an-External-Camera) tutorial.  If you have not done so, complete the guide now.
+This guide assumes you have read and performed all of the steps in the [Configuring an External Camera](https://github.com/FormerLurker/Octolapse/wiki/Configuring-an-External-Camera) tutorial.  If you have not done so, complete the guide at least up to and including step 4.
 
 ## Prevent Image Download and Rendering
-It is possible to prevent Octolapse from downloading the images from your camera entirely.  Unfortunately this means that you will have to render your timelapse manually, and you won't get any snapshot previews within the Octolapse tab.  However, if you want to render your videos manually from images stored on your camera's SD card, this is the guide for you!  
+It is possible to prevent Octolapse from downloading the images from your camera to your server entirely.  Unfortunately this means that you will have to render your timelapse manually, and you won't get any snapshot previews within the Octolapse tab.  However, if you want to render your videos manually from images stored on your camera's SD card, this is the guide for you!  
 
 First we have to add a new script, which we'll call our 'Camera Initialization Script'.  This script will tell your camera to save all images to the SD card instead of to internal memory.  IMPORTANT NOTE - Some cameras do NOT support configuration via GPhoto2.  We will run some tests during this tutorial to see if things are working properly.
 

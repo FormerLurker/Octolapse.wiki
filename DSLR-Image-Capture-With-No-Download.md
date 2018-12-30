@@ -100,7 +100,7 @@ Second, make sure the 'Camera Type' drop down box at the top of the page from 'W
 Next, type in the following for the 'Snapshot Acquire Script' setting:
 
 ```
-/home/pi/scripts/take-snapshot.sh
+/home/pi/scripts/trigger-snapshot.sh
 ```
 Set the 'Snapshot Delay' setting to 0.  This will reduce the total snapshot time since it is unlikely that you will need a delay before attempting to take a snapshot when using a DSLR.
 

@@ -17,7 +17,7 @@ cd /home/pi/scripts
 ```
 Next, create a new script file with the nano editor like so:
 ```
-nano initialize_camera_save_to_sd.sh
+nano initialize-camera-save-to-sd.sh
 ```
 This will open the nano editor.  Copy the following script and paste it into the nano editor by pressing the right mouse key.
 

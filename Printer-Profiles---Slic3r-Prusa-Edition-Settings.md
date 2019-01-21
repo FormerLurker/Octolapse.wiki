@@ -29,7 +29,7 @@ Determines the detraction speed for Octolapse moves.  Also used to detect detrac
 Can be found in 'Print Settings->Speed section in Slic3r PE.
 <details>
 	<summary>click to see the speed settings within Slic3r PE</summary>
-	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_slic3r_pe_retraction.png|alt=Printer Profile - Slic3r PE Extruder - Retraction Settings]]
+	[[https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/Extras/Wiki/assets/img/printer_profile_slic3r_pe_speeds.png|alt=Printer Profile - Slic3r PE Extruder - Retraction Settings]]
         <br/>
 </details>
 

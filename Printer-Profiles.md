@@ -35,7 +35,7 @@ For all other slicers, [See this link](https://github.com/FormerLurker/Octolapse
 
 ## Axis Settings
 
-Set the default axis mode, control detraction/retraction speed and length. Used for both snapshot GCode generation and position/state detection.
+Set the default axis mode, control deretraction/retraction speed and length. Used for both snapshot GCode generation and position/state detection.
 
 ### Slicer Speed Settings
 It is very important that you copy all speed Octolapse needs to know about your axis speeds so that it can retract, lift, and travel at the proper speeds.  Improper settings here can slow down your prints and reduce quality, so be sure to check your slicer settings for the correct settings.  
@@ -45,8 +45,8 @@ This option allows you to switch between millimeters per minute (mm/min) and mil
 Also called travel speed.  This is the speed Octolapse will use for travel when taking a snapshot.  It is also used detect movement/travel for 'feature detection' within the snapshot profile.
 #### Retraction Speed
 This is the speed Octolapse will use when retracting.  It is also used detect movement/travel for 'feature detection' within the snapshot profile.
-#### Detraction Speed
-This is the speed Octolapse will use for detracting. If you are unsure of this setting, use the retraction speed.  It is also used detect movement/travel for 'feature detection' within the snapshot profile.
+#### Deretraction Speed
+This is the speed Octolapse will use for deretracting. If you are unsure of this setting, use the retraction speed.  It is also used detect movement/travel for 'feature detection' within the snapshot profile.
 #### Z Movement Speed
 When performing a Z-Hop, Octolapse will use the speed provided here.  This value can be hard to find without looking through sliced gcode, but is generally the same as the Movement (travel) speed.  It is also used detect movement/travel for 'feature detection' within the snapshot profile.
 #### Perimeter Speed
@@ -124,10 +124,10 @@ Note that some printers prime directly on the bed (Prusa MK2/MK3 as an example),
 ### Suppress Snapshot Command When Disabled
 This feature will prevent the snapshot pseudo-gcode command from being sent to the printer even when Octolapse is not enabled.  Note that this setting will NOT work if Octolapse is disabled through the plugin manager, but only through the Octolapse main settings or on the Octolapse tab.
 
-### Use Retraction/Detraction Settings for Firmware Retract/Detract
-When enabled Octolapse will assume that your firmware is set to use the same retraction/detraction settings (except z-lift) as your Octolapse profile. It is always a good idea to include an M207 and or M208 in your start gcode if you are using firmware retract/detract so that Octolapse knows what values to use when tracking position.
+### Use Retraction/Deretraction Settings for Firmware Retract/Deretract
+When enabled Octolapse will assume that your firmware is set to use the same retraction/deretraction settings (except z-lift) as your Octolapse profile. It is always a good idea to include an M207 and or M208 in your start gcode if you are using firmware retract/deretract so that Octolapse knows what values to use when tracking position.
 
-### Use Z-Hop (Z-Lift) settings for Firmware Retract/Detract
-When enabled Octolapse will assume that your firmware is set to use the same zlift value for retraction/detraction settings as your Octolapse profile. It is always a good idea to include an M207 and or M208 in your start gcode if you are using firmware retract/detract so that Octolapse knows what values to use when tracking position.
+### Use Z-Hop (Z-Lift) settings for Firmware Retract/Deretract
+When enabled Octolapse will assume that your firmware is set to use the same zlift value for retraction/deretraction settings as your Octolapse profile. It is always a good idea to include an M207 and or M208 in your start gcode if you are using firmware retract/deretract so that Octolapse knows what values to use when tracking position.
 
 If this setting ONLY if you are using firmware zlift! If your gcode is performing zlift manually (g0/g1) using absolute coordinates, your nozzle may crash into your part. When in doubt, leave this unchecked!. 

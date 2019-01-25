@@ -21,7 +21,7 @@ Controls the retraction distance for Octolapse moves.  Also used for 'Extruder S
 Determines the retraction speed for Octolapse moves.  Also used to detect retraction within the snapshot 'Feature Detection' quality settings.
 
 ### Retraction Prime Speed
-Determines the detraction (prime) speed for Octolapse moves.  Also used to detect detraction within the snapshot 'Feature Detection' quality settings.
+Determines the deretraction (prime) speed for Octolapse moves.  Also used to detect deretraction within the snapshot 'Feature Detection' quality settings.
 
 ## Cura Speed Settings
 Determines the travel and lift speeds for Octolapse moves.  These settings are also used in conjunction with the 'Feature Detection' quality settings within the snapshot profile.  These can be used to dramatically increase print quality when using Octolapse.

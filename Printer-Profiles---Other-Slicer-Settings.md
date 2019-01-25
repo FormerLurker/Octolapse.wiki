@@ -24,8 +24,8 @@ Determines the movement (travel) and speeds for Octolapse moves.  These settings
 ### Retraction Speed
 Determines the retraction speed for Octolapse moves. Also used to detect retraction within the snapshot 'Feature Detection' quality settings.
 
-### Detraction Speed
-Determines the detraction speed for Octolapse moves. Also used to detect detraction within the snapshot 'Feature Detection' quality settings.
+### Deretraction Speed
+Determines the deretraction speed for Octolapse moves. Also used to detect deretraction within the snapshot 'Feature Detection' quality settings.
 
 ### Print Speed
 The general printing speed.  Also used to detect general printing within the snapshot profile's 'Feature Detection' quality settings.

@@ -5,7 +5,7 @@ When enabled Octolapse will allow snapshots while printer speed matches the 'Nor
 When enabled Octolapse will allow snapshots while printer speed matches the 'Retract Speed' within the printer profile. Enabling this feature can reduce print quality since snapshots might trigger on retraction.
 
 ## Prime
-When enabled Octolapse will allow snapshots while printer speed matches the 'Prime Speed' within the printer profile. Enabling this feature can reduce print quality since snapshots might trigger on detraction.
+When enabled Octolapse will allow snapshots while printer speed matches the 'Prime Speed' within the printer profile. Enabling this feature can reduce print quality since snapshots might trigger on deretraction.
 
 ## Infill
 When enabled Octolapse will allow snapshots while printer speed matches the 'Infill Speed' within the printer profile. Enabling this feature can increase print quality greatly since infill is not visible and is therefore very suitable for capturing a snapshot. It is VERY important that this feature is printed at a unique speed, and that no other slicer speed matches this setting. This feature is enabled by default within the 'High Quality' profiles.

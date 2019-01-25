@@ -1,8 +1,8 @@
 ## Retraction
 When enabled Octolapse will allow snapshots while printer speed matches the 'Retraction Speed' within the printer profile. Enabling this feature can reduce print quality since snapshots might trigger on retraction.
 
-## Detraction
-When enabled Octolapse will allow snapshots while printer speed matches the 'detraction Speed' within the printer profile. Enabling this feature can reduce print quality since snapshots might trigger on detraction.
+## Deretraction
+When enabled Octolapse will allow snapshots while printer speed matches the 'deretraction Speed' within the printer profile. Enabling this feature can reduce print quality since snapshots might trigger on deretraction.
 
 ## Perimeters
 When enabled Octolapse will allow snapshots while printer speed matches the 'Perimeter Speed' within the printer profile. In general it is safe to enable this feature for high print quality as long as the perimeter speed is unique. This feature is enabled by default within the 'High Quality' profiles.

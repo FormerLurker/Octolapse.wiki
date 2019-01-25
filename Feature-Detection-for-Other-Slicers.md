@@ -9,8 +9,8 @@ When enabled Octolapse will allow snapshots while printer speed matches the 'Z M
 ## Retract
 When enabled Octolapse will allow snapshots while printer speed matches the 'Retract Speed' within the printer profile.  Enabling this feature can reduce print quality since snapshots might trigger on retraction.
 
-## Detract
-When enabled Octolapse will allow snapshots while printer speed matches the 'Retract Speed' within the printer profile.  Enabling this feature can reduce print quality since snapshots might trigger on detraction.
+## Deretract
+When enabled Octolapse will allow snapshots while printer speed matches the 'Retract Speed' within the printer profile.  Enabling this feature can reduce print quality since snapshots might trigger on deretraction.
 
 ## Normal Print Speed
 When enabled Octolapse will allow snapshots while printer speed matches the 'Normal Print Speed' within the printer profile.  Enabling this feature can reduce print quality since the normal print speed can be used for many different features.

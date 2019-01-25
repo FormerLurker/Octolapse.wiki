@@ -22,8 +22,8 @@ The height that Octolapse will lift before moving when 'Lift Before Move' is ena
 ### Retraction Speed
 Determines the retraction speed for Octolapse moves.  Also used to detect retraction within the snapshot 'Feature Detection' quality settings.
 
-### Detraction Speed
-Determines the detraction speed for Octolapse moves.  Also used to detect detraction within the snapshot 'Feature Detection' quality settings.
+### Deretraction Speed
+Determines the deretraction speed for Octolapse moves.  Also used to detect deretraction within the snapshot 'Feature Detection' quality settings.
 
 ## Speeds
 Can be found in 'Print Settings->Speed section in Slic3r PE.

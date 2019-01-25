@@ -20,7 +20,7 @@ Controls the retraction distance for Octolapse moves. Also used for 'Extruder St
 The height that Octolapse will lift before moving when 'Lift Before Move' is enabled within the snapshot profile. Also used to detect lifting for use with the 'Trigger on Z-Hop' only snapshot profile setting. If set to 0, lifting and lift detection will be disabled.
 
 ### Retraction Speed
-Determines the retraction and detraction speed for Octolapse moves. Also used to detect retraction/detraction within the snapshot 'Feature Detection' quality settings.
+Determines the retraction and deretraction speed for Octolapse moves. Also used to detect retraction/deretraction within the snapshot 'Feature Detection' quality settings.
 
 ## Layer
 <details>

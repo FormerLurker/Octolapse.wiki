@@ -75,20 +75,42 @@ Finally, we can test our scripts by entering in the following commands:
 ```
 /home/pi/scripts/initialize-camera-save-to-sd.sh
 ```
-you should see the following output:
+This command should complete without returning any messages.  If you see this error message:
 ```
-TODO:  FILL THIS IN
+*** Error: No camera found. ***
 ```
+please see the [troubleshooting section](https://github.com/FormerLurker/Octolapse/wiki/DSLR-Image-Capture-With-No-Download#troubleshooting) at the bottom of this guide.
+
 Next, enter the following commands to test image capture:
 ```
 /home/pi/scripts/trigger-snapshot.sh
+```
+This command should complete without returning any messages, and your camera should snap a picture.  Unplug your camera from the USB cable and make sure the test image was captured.
+
+Note:  Not all cameras support the 'trigger-snapshot' command unfortunately.  On my camera, the Nikon D5200, 'trigger-capture' returns after the snapshot is taken but before it is saved to SD.  Some cameras return BEFORE the image is taken.  In this case you may need to make some changes to trigger-snapshot.sh.  Specifically you'll need to add a ```sleep 1``` command right after ```gphoto2 --trigger-capture```, which would look like this:
 
 ```
+#!/bin/sh
+# Camera Capture Script - Leave on Camera, Don't download
+# Requires a camera initialization script with the following command:  gphoto2 --capture-image --set-config capturetarget=2
+# Written by: Formerlurker@pm.me
+# Put the arguments sent by Octolapse into variables for easy use
+SNAPSHOT_NUMBER=$1
+DELAY_SECONDS=$2
+DATA_DIRECTORY=$3
+SNAPSHOT_DIRECTORY=$4
+SNAPSHOT_FILENAME=$5
+SNAPSHOT_FULL_PATH=$6
 
-You should see the following output:
+# trigger the camera and exit immediately
+gphoto2 --trigger-capture
+
+# Wait for 1 second, you may need to adjust this value.  You want the lowest possible value
+# that gives you a stable timelapse.
+sleep 1  
 ```
-Todo:  Fill this out
-```
+
+That will cause the script to wait for 1 second before exiting, giving your camera time to take a snapshot.  You will have to experiment to determine how long to sleep.  You want to use the smallest possible value.  For example, if you determine that one half of a second is adequate, you can change your script to ```sleep 0.5```, or if one second isn't enough you could increase it to two seconds like this:  ```sleep 2```
 
 ### Step 4 - Configure Octolapse
 We're almost done!  Open OctoPrint and edit your current camera settings via the Octolapse tab.  
@@ -124,7 +146,8 @@ Octolapse should now run as usual, but should acquire an image from your DSLR in
 
 ## Troubleshooting
 
-If you are having trouble at this point, you might consider opening an issue [here](https://github.com/FormerLurker/Octolapse/issues/new).  Be sure to submit plugin_octolapse.log and your settings.json file, as is requested in the standard issue template.  Please note any deviations from the above instructions or anything else you feel is relevant.  Before creating an issue please re-read the guide to make sure nothing obvious is wrong, look through [Octolapse Issues page](https://github.com/FormerLurker/Octolapse/issues) and check the [gphoto2 website](http://gphoto.org/) and [issues on the gphoto2 github page](https://github.com/gphoto/gphoto2/issues).  It's possible that workarounds already exist!
+I will improve this troubleshooting tutorial soon.  For now if you have problems, please [see this issue](https://github.com/FormerLurker/Octolapse/issues/315) and add your comments and questions there.
+Be sure to include any terminal output and your camera profile settings from [step 4](https://github.com/FormerLurker/Octolapse/wiki/DSLR-Image-Capture-With-No-Download#step-4---configure-octolapse).  Please note any deviations from the above instructions or anything else you feel is relevant.  Before creating an issue please re-read the guide to make sure nothing obvious is wrong, look through [Octolapse Issues page](https://github.com/FormerLurker/Octolapse/issues) and check the [gphoto2 website](http://gphoto.org/) and [issues on the gphoto2 github page](https://github.com/gphoto/gphoto2/issues).  It's possible that workarounds already exist!
 
 ## Windows Installation
 

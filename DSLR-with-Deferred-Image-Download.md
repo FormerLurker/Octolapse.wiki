@@ -174,7 +174,7 @@ Now move to the 'Custom Camera Scripts' section and set the 'Before Print Start 
 /home/pi/scripts/initialize-camera-erase-all-images.sh
 ```
 
-Set the 'After Render Script' setting to the following path:
+Set the 'Before Render Script' setting to the following path:
 ```
 /home/pi/scripts/download-from-camera-and-rename.sh
 ```

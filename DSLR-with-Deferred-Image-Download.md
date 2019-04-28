@@ -57,6 +57,7 @@ Choice: 0 Internal RAM
 Choice: 1 Memory card
 END
 ```
+If your options aren't the same as mine (Memory card = 1) you will have to adjust the initialize-camera-erase-all-images.sh script accordingly.
 ## Step 2 - Create trigger snapshot script
 Next, we will need to create a new script to take the actual snapshot.  Again, we need to create a new file with the nano editor like so:
 ```

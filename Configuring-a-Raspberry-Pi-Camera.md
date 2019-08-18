@@ -1,6 +1,6 @@
-UNDER CONSTRUCTION
+# UNDER CONSTRUCTION
 
-This page is about a feature that is not yet available in any current release.  
+This page is about a feature that is not yet available in any current release. This feature will be available starting with Octolapse V0.4rc1dev0.
 
 Starting with Octolapse V0.4, the Raspberry Pi camera (tested on the V2 camera) is fully supported.  You can now control the camera settings directly within Octolapse!
 
@@ -8,28 +8,61 @@ Starting with Octolapse V0.4, the Raspberry Pi camera (tested on the V2 camera) 
 
 Follow the steps below to get your Raspberry Pi Camera (tested with the V2) working with the new custom image preference screen:
 
-1.  Connect to your Raspberry Pi.  You can do this one of two ways:
-    Connect a keyboard, mouse and monitor directly to your pi.
+## Step 1 - Connect to your Raspberry Pi.  You can do this one of two ways:
+    
+1.  Connect a keyboard, mouse and monitor directly to your pi.
+2.  Connect to a terminal (you can [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) if you are working in Windows).  To connect, open putty, click on the 'Session' category.  Then enter the IP address of your pi in the **Host Name (or IP address)** box.  Select **SSH** from the **Connection Type** radio button list, and make sure the **Port** is 22.  Then click **Open**.
 
-    or
+![Connect to your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/connect_via_putty.jpg?raw=true)
 
-    Connect to a terminal (you can [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) if you are working in Windows).  To connect, open putty, click on the 'Session' category.  Then enter the IP address of your pi in the **Host Name (or IP address)** box.  Select **SSH** from the **Connection Type** radio button list, and make sure the **Port** is 22.  Then click **Open**.
+## Step 2 -  Sign into your pi.  
+Once you are connected to your PI, you will be asked to sign in.  The default user name is **pi** and the default password is **raspberry**.
 
-2.  Sign into your pi.  The default user name is **pi** and the default password is **raspberry**.  **I strongly recommend that you change your password if you are using the default.  You can use the command [**passwd**]() to change your password.
+![Sign into your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/sign_in.jpg?raw=true)
 
-3.  Upgrade your Software and Firmware
+**Note:  The cursor will NOT change while typing in your password, which makes it difficult to enter correctly.  Alternatively, you can copy your password and paste it into putty with a single right click.**
 
-It is very important that your raspberry pi is on the latest firmware and is running the latest software/distribution.  The required driver does not exist in some older versions.  To upgrade your raspberry pi, enter each of the following commands followed by the enter key:
+### Optional Step - Change Password
+
+I strongly recommend that you change your password if you are using the default.  You can use the command [**passwd**]() to change your password.
+
+![Change your rpi password.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/change_password.jpg?raw=true)
+
+## Step 3 -  Upgrade Your Raspberry Pi Software
+
+It is very important that your raspberry pi is on the latest firmware and is running the latest software/distribution.  The required driver does not exist in some older versions.  
+
+The following commands may take a while to complete.  You will probably need to enter your password (the same one you used to connect) at least once when prompted.
+
+**Note:  You can paste copied text into putty with a single right click.**
+
+To upgrade your raspberry pi, enter each of the following commands followed by the enter key:
 
 ```
 sudo apt-get update
+```
+
+![Update installed applications.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/apt-get_update.jpg?raw=true)
+
+You might be asked to confirm the updates at some point.  If so, press **Y** to confirm.
+```
 sudo apt-get dist-upgrade
+```
+
+![Update your distribution.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/apt-get_dist_upgrade.jpg?raw=true)
+
+You might be asked to confirm the updates at some point.  If so, press **Y** to confirm.
+
+```
 sudo reboot
 ```
 
-The first two commands will take a while to complete.  You will need to enter your password (the same one you used to connect) when prompted.  The ```reboot``` command will reboot your pi.  If you are using putty, your session will end with an error.  Wait a few minutes for your pi to reboot, then connect again by following [step 1](#Setting-up-your-Raspberry-Pi-Camera) above.  If you are using putty, you can restart your connection by right clicking over the title bar (it will say PuTTY (inactive) in the title bar) and selecting **restart session**.  You will be prompted to sign in again if your pi has booted completely.
+![Reboot your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/reboot.jpg?raw=true)
 
-3.  Edit your octopi.txt file using the following command:
+The ```reboot``` command will reboot your pi.  If you are using putty, your session will end with an error.  Wait a few minutes for your pi to reboot, then connect again by following [step 1](#Setting-up-your-Raspberry-Pi-Camera) above.  If you are using putty, you can restart your connection by right clicking over the title bar (it will say PuTTY (inactive) in the title bar) and selecting **restart session**.  You will be prompted to sign in again if your pi has booted completely.
+
+## Step 4 -  Edit Your octopi.txt File 
+Open your octopi.txt file with the nano editor by entering the following command:
 
 ```
 sudo nano /boot/octopi.txt

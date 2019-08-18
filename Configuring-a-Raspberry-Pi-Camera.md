@@ -234,8 +234,30 @@ If you do not see the edit pencil, custom image preferences have not been proper
 
 Here you will find a couple of options regarding how the image preferences will display.  Feel free to toggle between **Single Column** and **Two Column** Mode.  You can also switch between the default and custom image preference screen.  Please note that this guide assumes you are using two column mode, and using the custom page, so your settings should look like this:
 
+![Custom, two-column mode is enabled.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/image_preferences/raspicam/custom_two_column_layout.jpg?raw=true)
 
+For the Raspberry Pi camera, the first thing you will want to do is increase the **Video Bitrate**.  Increase the value by moving the slider next to this control all the way to the right until.  It should look similar to this once you are finished:
 
-For the Raspberry Pi camera, the first thing you will want to do is increase the 
+![Codec controls with video bitrate maxed.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/image_preferences/raspicam/codec_controls.jpg?raw=true)
 
-For the Raspberry pi camera, the first thing you want to 
+You should immediately notice an improvement in your image quality.  Try moving the slider slowly up and down to see the effect.  Note that higher bitrates mean more bandwidth will be used, so keep this in mind.
+
+Next you will want to adjust your exposure.  Start by setting the **Scene Mode** to **None**.  Then select **Manual Mode** from the **Auto Exposure** drop down box.  You will now be able to adjust the **Exposure Time, Absolute** setting.  You want to use as low an exposure setting as possible while maintaining good image quality.  Here is an example of what you might end up with (your exact settings might vary):
+
+![Manual exposure with a low exposure time.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/image_preferences/raspicam/exposure_manual_low.jpg?raw=true)
+
+Next you can play around with the rest of the settings.  If you run into trouble, you can click the **Defaults** button at the bottom to restore all of the default camera settings.  When you are finished adjusting your image, click 'Save' at the bottom to store the settings and close the popup.
+
+**Congratulations!  Your Rasberry Pi Camera is all configured!**
+
+## Other useful things to know
+
+Your camera settings will all be automatically applied when your Raspberry Pi reboots, and when a new print starts.  You can adjust your camera settings at any time, but be sure to save them when you're finished.
+
+Clicking **Cancel** while editing custom image preferences will undo any settings you have applied by re-applying the old settings.
+
+You can always press the **Apply All Settings Now** button to ensure that every setting shown is applied to the camera image.  It is possible for the camera to become out-of-sync with the Octolapse settings, and this button will correct the problem.
+
+The other interesting button you might want to use is the **Stabilize Extruder** button, which will move your extruder to the snapshot position.  This works as long as you are not using the 'Snap To Print' smart trigger option, and as long as stabilization is not disabled.  **Make sure your printer bed is clear before using this feature, else you may run into your print!**.
+
+Note that the 'Home Axis Gcode Script' within the printer profile will be executed before your extruder moves into position.  You can edit this script within your current **Printer Profile**.  It is important that your printer is homed and in absolute mode before Octolapse can stabilize safely, so make sure that your printer is in absolute xyz mode by using a ```G90``` command, and that it has been moved to the home position (usually accomplished via a ```G28``` command).  

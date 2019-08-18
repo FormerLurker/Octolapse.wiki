@@ -19,7 +19,7 @@ The following slicers currently support Automatic Configuration Settings:
 
 Edit your printer printer profile, find the **Slicer Type** drop down and select **Automatic Configuration**.  
 
-![Enabling Automatic Slicer Settings](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/automatic_slicer_settings/slicer_type_dropdown_automatic.jpg?raw=true)
+![Enabling Automatic Slicer Settings](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/printer/slicer_type/automatic/slicer_type_dropdown_automatic.jpg?raw=true)
 
 If you are using Cura, be sure to follow [install the Cura settings script](#install-the-cura-settings-script).
 
@@ -29,30 +29,30 @@ Unlike the other supported browsers, Cura will not work without some minor adjus
 1. Open Cura
 2. Open the **Help** menu and select **About**.
 
-  ![Access Cura's about dialog.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/automatic_slicer_settings/cura_help_about.jpg)
+  ![Access Cura's about dialog.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/slicers/cura/cura_help_about.jpg)
 
 3. Record the version number.
 4. Open the **Settings** menu, expand the **Printer** sub-menu, and select **Manage Printers**
 
-![Open the Manage Printers dialog.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/automatic_slicer_settings/cura_manage_printers.jpg?raw=true)
+![Open the Manage Printers dialog.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/slicers/cura/cura_manage_printers.jpg?raw=true)
 
 5.  Select your printer from the **Local Printers** list and click **Machine Settings**.
 
-![Machine Settings.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/automatic_slicer_settings/cura_manage_printer.jpg?raw=true)
+![Machine Settings.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/slicers/cura/cura_manage_printer.jpg?raw=true)
 
 6.  If you are using Cura 4.2 or above, copy the following script:
 
-    [Cura Script for Version 4.2 or Greater](https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/octoprint_octolapse/data/scripts/gcode/cura/settings_output_v4.2.gcode)
+    [Cura Script for Version 4.2 or Greater](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/slicers/cura/settings_output_v4.2.gcode)
 
     If you are using Cura 4.1 or below, copy the following script:
 
-    [Cura Script for Version 4.1 and below](https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/octoprint_octolapse/data/scripts/gcode/cura/settings_output.gcode)
+    [Cura Script for Version 4.1 and below](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/slicers/cura/settings_output.gcode)
 
 7.  Paste the copied script into the top of the Start G-code text box as shown below:
 
-    ![Start G-code location.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/automatic_slicer_settings/start_gcode.jpg?raw=true)
+    ![Start G-code location.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/slicers/cura/start_gcode.jpg?raw=true)
 
-    ![Cura script added to Start G-code.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/automatic_slicer_settings/start_gcode_cura_script_added.jpg?raw=true)
+    ![Cura script added to Start G-code.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/slicers/cura/start_gcode_cura_script_added.jpg?raw=true)
 
 8.  Make sure you reslice your gcode file before you print.  Otherwise the settings won't be in there!
 

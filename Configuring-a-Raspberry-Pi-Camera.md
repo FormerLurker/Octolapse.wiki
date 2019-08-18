@@ -10,12 +10,14 @@ Follow the steps below to get your Raspberry Pi Camera (tested with the V2) work
 
 ## Step 1 - Connect to your Raspberry Pi
 
-You can do this one of two ways:
+You can connect to your Raspberry Pi one of two ways:
     
 1.  Connect a keyboard, mouse and monitor directly to your pi.
 2.  Connect to a terminal (you can [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) if you are working in Windows).  To connect, open putty, click on the 'Session' category.  Then enter the IP address of your pi in the **Host Name (or IP address)** box.  Select **SSH** from the **Connection Type** radio button list, and make sure the **Port** is 22.  Then click **Open**.
 
 ![Connect to your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/connect_via_putty.jpg?raw=true)
+
+**Note:  Other ways of connecting to your Pi exist, but are not covered in this guide.**
 
 ## Step 2 -  Sign into your Raspberry Pi.  
 Once you are connected to your PI, you will be asked to sign in.  The default user name is **pi** and the default password is **raspberry**.

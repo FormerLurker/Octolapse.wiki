@@ -184,13 +184,58 @@ Click the edit icon next to your your Raspberry Pi camera profile.
 
 This will open up the existing camera profile settings.  If you want to rename your profile, feel free to do so now.
 
-Next, make sure that you are not using an imported profile by selecting `Select a value'
+Next, make sure that you are not using an imported profile by selecting `Not Selected' from the dropdown box.
+
+![Make sure "no profile to import" is selected.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/import_profile_not_selected.jpg?raw=true)
+
+Make sure that the **Camera Type** dropdown box is set to **Webcam**.  Your settings will look something like this:
+
+![Camera type and address](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/camera_type_and_addresses.jpg?raw=true)
+
+Now we need to verify the **Snapshot Address Template**.  Make sure your camera can take snapshots by clicking on the 'Test' button.  If it is successful, it will look like this:
+
+![Camera test success!](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/test_camera_settings_success.jpg?raw=true)
+
+If your test has failed, follow [this guide](https://github.com/FormerLurker/Octolapse/wiki/Camera-Profiles#base-address) for determining your webcam addresses.  The link is somewhat old, and will be replaced soon (if not, create an issue and remind me please!)
+
+## Step 7 - Enabling Custom Image Preferences
+
+Find the **Custom Image Preferences** section within the camera profile, and check the **Enabled** check box.  If you see an error like this, follow the [troubleshooting guide here](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting#i-cant-enable-custom-image-preferences)::
+
+![Enable custom image preferences failed.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/enable_custom_image_preferences_failed.jpg?raw=true)
+
+If custom image preferences were successfully enabled, you will see two new options: **Apply Preferences at Startup** and **Apply Preferences Before Print Start**.  Enable them both.
+
+If everything is working properly, you will be able to see your camera stream right under the **Apply Preferences Before Print Start** setting, which will look similar to this:
+
+![An example of a working camera stream.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/image_preferences/raspicam/camera_stream.jpg?raw=true)
+
+If the stream is not working you will see something like this:
+
+![This camera stream failed to load.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/image_preferences/raspicam/camera_stream_failed.jpg?raw=true)
+
+If your camera stream will not load, see [this troubleshooting guide](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting#i-can-enable-custom-image-preferences-but-my-camera-stream-will-not-load).
+
+Finally, save your profile by clicking on the **Save** button at the very bottom.
+
+## Step 8 - Editing your camera's image preferences
+
+Dialing in your camera settings is **very** important for getting a high quality timelapse.  Before you start, it is important that you have adequate lighting.  Good lighting is **critical** for getting a high quality timelapse, and it might even improve your print quality by reducing the snapshot acquisition time!  Photography LEDs work great, but cheap LEDs that use low frequency pulse width modulation (PWM) might result in a lot of flicker in your final timelapse.  Incandescent and halogen bulbs will work well, but they use a lot more power than LED lights.  In general, you will want your lighting to be much brighter than is necessary to just see your prints.
+
+I also recommend that you close any blinds in the room with the printer, because the light levels in the room may vary, messing up the exposure and leading to a lower quality timelapse.
+
+Once you have improved your lighting, it's time to adjust the camera settings.
+
+Open the Octolapse tab, and select your camera from the drop down box.  Then click the edit pen in the upper right hand corner of the **Latest Snapshot** image:
+
+![Edit image preferences from the Octolapse tab.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/tab/image_preferences_edit.jpg?raw=true)
+
+If you do not see the edit pencil, custom image preferences have not been properly enabled.  Go back to [step 7](#Step-7---Enabling-Custom-Image-Preferences).
+
+Here you will find a couple of options regarding how the image preferences will display.  Feel free to toggle between **Single Column** and **Two Column** Mode.  You can also switch between the default and custom image preference screen.  Please note that this guide assumes you are using two column mode, and using the custom page, so your settings should look like this:
 
 
 
-Make sure your camera can take snapshots by clicking on the 'Test' button.
+For the Raspberry Pi camera, the first thing you will want to do is increase the 
 
-Make sure the **Customize Profile** box is checked withing the **Import Camera Profile** section.
-
-Now verify your Base Address, Camera Address and Stream address settings.  They will probably look something like this:
-
+For the Raspberry pi camera, the first thing you want to 

@@ -152,7 +152,7 @@ sudo reboot
 
 ![Reboot your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/reboot.jpg?raw=true)
 
-You may need to enter your password again if prompted.  If you are using putty, your session will end with an error.  Wait a few minutes for your pi to reboot, then connect again by following [step 1](#Setting-up-your-Raspberry-Pi-Camera) above.  If you are using putty, you can restart your connection by right clicking over the title bar (it will say PuTTY (inactive) in the title bar) and selecting **restart session**.  You will be prompted to sign in again if your pi has booted completely.
+You may need to enter your password again if prompted.  If you are using putty, your session will end with an error.  Wait until your Raspberry Pi has rebooted completely, and verify that OctoPrint is ready by opening it in a new browser window.
 
 ## Step 6 - OPTIONAL - Add a new camera profile
 

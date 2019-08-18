@@ -120,6 +120,8 @@ While you're here, you might want to adjust your camera's resolution and framera
 camera_usb_options="-r 1920x1080 -f 30"
 ```
 
+Make sure to remove any # characters from the beginning of the line!
+
 and the end result will look something like this:
 
 ![1080P at 30 FPS](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/image_preferences/raspicam/1080p_30fps.jpg?raw=true)

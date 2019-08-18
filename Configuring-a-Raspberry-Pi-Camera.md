@@ -72,7 +72,7 @@ sudo nano /boot/octopi.txt
 
 You may be prompted to enter your password.  After the command completes, you will see the nano text editor.  Use the arrow keys and edit this section (it may look slightly different than what is pictured here, but it should be close):
 
-![Default camera settings in octopi.txt](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/custom_image_preferences/octopi.txt_camera_auto.jpg?raw=true)
+![Default camera settings in octopi.txt](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/octopi.txt_camera_auto.jpg?raw=true)
 
 Change the following text towards the top of the file (note that it may say **auto** and not **raspi**:
 ```
@@ -83,9 +83,15 @@ to
 camera="usb"
 ```
 
-Be careful to remove any # characters from the beginning of the line!  
+Be careful to remove any # characters from the beginning of the line!  It should look like this when you are finished:
 
-Next, using the arrow keys move down to the bottom of the octopi.txt file and change the following text
+![Octopi.txt configured for a usb camera.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/octopi.txt_camera_usb.jpg?raw=true)
+
+Next, using the arrow keys move down to the bottom of the octopi.txt file and find the following section: 
+
+![Octopi.txt without access to control.htm.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/octopi.txt_disabled_image_preferences.jpg?raw=true)
+
+change the following text
 
 ```
 #camera_http_webroot="./www-octopi"
@@ -99,7 +105,11 @@ camera_http_webroot="./www"
 camera_http_options=""
 ```
 
+It should look like this when you are finished:
+
 Be careful to remove any # characters at the beginning of the lines!
+
+![octopi.txt with control.htm access enabled.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/octopi.txt_enable_image_preferences.jpg?raw=true)
 
 Now we want to save the file and exit nano.  Hold down the ```ctrl``` key and press the letter O (so ctrl+O) to save the file.  Press enter to confirm.  Then press ctrl+Z to exit.
 
@@ -113,11 +123,11 @@ Open up your modules file in the nano editor with the following command:
 sudo nano /etc/modules
 ```
 
-![Open modules file in the nano editor.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/raspi_cam/edit_modules.jpg?raw=true)
+![Open modules file in the nano editor.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/edit_modules.jpg?raw=true)
 
 and press the enter key.  You should see something similar to the following:
 
-![Contents of the /etc/modules file.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/raspi_cam/modules_without_picam_driver.jpg?raw=true)
+![Contents of the /etc/modules file.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/modules_without_picam_driver.jpg?raw=true)
 
 At the very bottom of the file add the following text:
 
@@ -127,7 +137,7 @@ bcm2835-v4l2
 
 When you are complete your /etc/modules file should look like this:
 
-![ect/modules file with the Raspberry Pi camera driver added.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/raspi_cam/modules_add_picam_driver.jpg?raw=true)
+![ect/modules file with the Raspberry Pi camera driver added.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/modules_add_picam_driver.jpg?raw=true)
 
 Hold down the ```ctrl``` key and press the letter O (so ctrl+O) to save the file.  Press enter to confirm.  Then press ctrl+Z to exit.
 
@@ -144,7 +154,6 @@ Press enter to reboot your pi.
 4.  Configuring your Raspberry Pi camera within Octolapse
 
 Using your browser, open OctoPrint and click on the Octolapse tab.
-
 
 
 Click the edit icon next to your camera profile (or you can add a new profile by clicking on the **Cameras** link, and then clicking 'Add Profile...' button within the camera profiles tab).  Make sure your camera can take snapshots by clicking on the 'Test' button.

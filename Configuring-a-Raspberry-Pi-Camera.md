@@ -68,6 +68,8 @@ Open your octopi.txt file with the nano editor by entering the following command
 sudo nano /boot/octopi.txt
 ```
 
+![Open octopi.txt in nano.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/open_octopi.txt.jpg?raw=true)
+
 You may be prompted to enter your password.  After the command completes, you will see the nano text editor.  Use the arrow keys and edit this section (it may look slightly different than what is pictured here, but it should be close):
 
 ![Default camera settings in octopi.txt](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/custom_image_preferences/octopi.txt_camera_auto.jpg?raw=true)
@@ -80,27 +82,39 @@ to
 ```
 camera="usb"
 ```
-Be careful to remove any # characters from the beginning of the line!  Next, change the following text
+
+Be careful to remove any # characters from the beginning of the line!  
+
+Next, using the arrow keys move down to the bottom of the octopi.txt file and change the following text
+
 ```
 #camera_http_webroot="./www-octopi"
 #camera_http_options="-n"
 ```
 
-to this (be careful to remove any # characters at the beginning of the line):
+to this:
 
 ```
 camera_http_webroot="./www"
-
 camera_http_options=""
 ```
 
-Hold down the ```ctrl``` key and press the letter O (so ctrl+O) to save the file.  Press enter to confirm.  Then press ctrl+Z to exit.
+Be careful to remove any # characters at the beginning of the lines!
+
+Now we want to save the file and exit nano.  Hold down the ```ctrl``` key and press the letter O (so ctrl+O) to save the file.  Press enter to confirm.  Then press ctrl+Z to exit.
 
 4.  Edit the modules file and add the raspberry pi camera driver.
-Enter the following command:
+
+Next we will add the Raspberry Pi Camera Driver to your modules file, which will cause it to be loaded at boot.  
+
+Open up your modules file in the nano editor with the following command:
+
 ```
 sudo nano /etc/modules
 ```
+
+![Open modules file in the nano editor.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/raspi_cam/edit_modules.jpg?raw=true)
+
 and press the enter key.  You should see something similar to the following:
 
 ![Contents of the /etc/modules file.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/raspi_cam/modules_without_picam_driver.jpg?raw=true)
@@ -123,11 +137,15 @@ Finally, reboot your pi by entering the following command:
 sudo reboot
 ```
 
+![Reboot your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/reboot.jpg?raw=true)
+
 Press enter to reboot your pi.
 
 4.  Configuring your Raspberry Pi camera within Octolapse
 
-Using your browser, open Octoprint and click on the Octolapse tab.
+Using your browser, open OctoPrint and click on the Octolapse tab.
+
+
 
 Click the edit icon next to your camera profile (or you can add a new profile by clicking on the **Cameras** link, and then clicking 'Add Profile...' button within the camera profiles tab).  Make sure your camera can take snapshots by clicking on the 'Test' button.
 

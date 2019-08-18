@@ -116,7 +116,7 @@ Be careful to remove any # characters at the beginning of the lines!  It should 
 
 Now we want to save the file and exit nano.  Hold down the ```ctrl``` key and press the letter O (so ctrl+O) to save the file.  Press enter to confirm.  Then press ctrl+Z to exit.
 
-## Step 5  Edit the modules file and add the Raspberry Pi camera driver
+## Step 5 - Edit the modules file and add the Raspberry Pi camera driver
 
 Next we will add the Raspberry Pi Camera Driver to your modules file, which will cause it to be loaded at boot.  
 

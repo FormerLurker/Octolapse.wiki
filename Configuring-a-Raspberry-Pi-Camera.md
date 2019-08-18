@@ -4,31 +4,33 @@ This page is about a feature that is not yet available in any current release. T
 
 Starting with Octolapse V0.4, the Raspberry Pi camera (tested on the V2 camera) is fully supported.  You can now control the camera settings directly within Octolapse!
 
-# Setting up your Raspberry Pi Camera
+# Setting up your Raspberry Pi camera
 
 Follow the steps below to get your Raspberry Pi Camera (tested with the V2) working with the new custom image preference screen:
 
-## Step 1 - Connect to your Raspberry Pi.  You can do this one of two ways:
+## Step 1 - Connect to your Raspberry Pi
+
+You can do this one of two ways:
     
 1.  Connect a keyboard, mouse and monitor directly to your pi.
 2.  Connect to a terminal (you can [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) if you are working in Windows).  To connect, open putty, click on the 'Session' category.  Then enter the IP address of your pi in the **Host Name (or IP address)** box.  Select **SSH** from the **Connection Type** radio button list, and make sure the **Port** is 22.  Then click **Open**.
 
 ![Connect to your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/connect_via_putty.jpg?raw=true)
 
-## Step 2 -  Sign into your pi.  
+## Step 2 -  Sign into your Raspberry Pi.  
 Once you are connected to your PI, you will be asked to sign in.  The default user name is **pi** and the default password is **raspberry**.
 
 ![Sign into your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/sign_in.jpg?raw=true)
 
 **Note:  The cursor will NOT change while typing in your password, which makes it difficult to enter correctly.  Alternatively, you can copy your password and paste it into putty with a single right click.**
 
-### Optional Step - Change Password
+### Optional step - change you password
 
 I strongly recommend that you change your password if you are using the default.  You can use the command [**passwd**]() to change your password.
 
 ![Change your rpi password.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/change_password.jpg?raw=true)
 
-## Step 3 -  Upgrade Your Raspberry Pi Software
+## Step 3 -  Upgrade your Raspberry Pi software
 
 It is very important that your raspberry pi is on the latest firmware and is running the latest software/distribution.  The required driver does not exist in some older versions.  
 
@@ -61,7 +63,7 @@ sudo reboot
 
 The ```reboot``` command will reboot your pi.  If you are using putty, your session will end with an error.  Wait a few minutes for your pi to reboot, then connect again by following [step 1](#Setting-up-your-Raspberry-Pi-Camera) above.  If you are using putty, you can restart your connection by right clicking over the title bar (it will say PuTTY (inactive) in the title bar) and selecting **restart session**.  You will be prompted to sign in again if your pi has booted completely.
 
-## Step 4 -  Edit Your octopi.txt File 
+## Step 4 -  Edit your octopi.txt file 
 Open your octopi.txt file with the nano editor by entering the following command:
 
 ```
@@ -74,11 +76,8 @@ You may be prompted to enter your password.  After the command completes, you wi
 
 ![Default camera settings in octopi.txt](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/octopi.txt_camera_auto.jpg?raw=true)
 
-Change the following text towards the top of the file (note that it may say **auto** and not **raspi**:
-```
-#camera="raspi"
-```
-to
+Change the following text towards the top of the file that looks like either `#camera="auto"` or `#camera="raspi"` to this:
+
 ```
 camera="usb"
 ```
@@ -113,7 +112,7 @@ Be careful to remove any # characters at the beginning of the lines!
 
 Now we want to save the file and exit nano.  Hold down the ```ctrl``` key and press the letter O (so ctrl+O) to save the file.  Press enter to confirm.  Then press ctrl+Z to exit.
 
-4.  Edit the modules file and add the raspberry pi camera driver.
+## Step 5  Edit the modules file and add the Raspberry Pi camera driver
 
 Next we will add the Raspberry Pi Camera Driver to your modules file, which will cause it to be loaded at boot.  
 
@@ -149,14 +148,47 @@ sudo reboot
 
 ![Reboot your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/reboot.jpg?raw=true)
 
-Press enter to reboot your pi.
+Press enter to reboot your pi.  You may need to enter your password again if prompted.
 
-4.  Configuring your Raspberry Pi camera within Octolapse
+## Step 6 - OPTIONAL - Add a new camera profile
 
-Using your browser, open OctoPrint and click on the Octolapse tab.
+If you don't want to change the settings of an existing camera profile, perhaps because you have multiple cameras, the steps below will walk you through adding a new camera profile.  If you only have one camera, you can skip this step and move on to [Step 7](#step-7---editing-and-configuring-your-raspberry-pi-camera-profile).
+
+Open up OctoPrint in a browser window, and click on the Octolapse tab.
+
+![The Octolapse tab with current settings expanded.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/tab/octolapse_tab_expanded.jpg?raw=true)
+
+Make sure the **Current Settings** are expanded.  If they are not visible, click on the **Current Settings** link.
+
+Then open up the camera profiles page within the Octolapse settings by clicking on the 'Cameras' link:
+
+![Open the camera profiles page.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/shortcut_to_camera_profiles_edit.jpg?raw=true)
+
+Next click on the **Add Profile...** button.
+
+![Add a new camera profile.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/add_new_camera_profile.jpg?raw=true)
+
+Name your profile **Raspi Camera**, or something similar, and click on the **Save** button.
+
+![Name and save your new camera profile.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/rename_and_save_new_camera_profile.jpg?raw=true)
+
+Now exit the OctoPrint settings popup by clicking **Cancel** at the bottom right hand corner.
+
+![Close Octolapse settings popup.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/close_octolapse_settings.jpg?raw=true)
+
+## Step 7 - Editing and configuring your Raspberry Pi camera profile
+
+Click the edit icon next to your your Raspberry Pi camera profile.
+
+![Edit your camera profile.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/edit_camera_profile.jpg?raw=true)
+
+This will open up the existing camera profile settings.  If you want to rename your profile, feel free to do so now.
+
+Next, make sure that you are not using an imported profile by selecting `Select a value'
 
 
-Click the edit icon next to your camera profile (or you can add a new profile by clicking on the **Cameras** link, and then clicking 'Add Profile...' button within the camera profiles tab).  Make sure your camera can take snapshots by clicking on the 'Test' button.
+
+Make sure your camera can take snapshots by clicking on the 'Test' button.
 
 Make sure the **Customize Profile** box is checked withing the **Import Camera Profile** section.
 

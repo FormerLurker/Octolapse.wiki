@@ -114,3 +114,6 @@ If that doesn't help, please submit an issue [here.](https://github.com/FormerLu
 
 This guide is not complete.  If you have this problem, please create a new issue [here](https://github.com/FormerLurker/Octolapse/issues/new).
 
+# I can enable custom image preferences, but my camera stream will not load
+
+This guide is not complete.  If you have this problem, please create a new issue [here](https://github.com/FormerLurker/Octolapse/issues/new).

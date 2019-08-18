@@ -222,7 +222,9 @@ Find the **Custom Image Preferences** section within the camera profile, and che
 
 ![Enable custom image preferences failed.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/enable_custom_image_preferences_failed.jpg?raw=true)
 
-If custom image preferences were successfully enabled, you will see two new options: **Apply Preferences at Startup** and **Apply Preferences Before Print Start**.  Enable them both.
+If custom image preferences were successfully enabled, you will see two new options: **Apply Preferences at Startup** and **Apply Preferences Before Print Start**.  Enable them both.  Your settings should now look like this:
+
+![Custom Image Preferences are enabled and will be applied after boot and before a print starts.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/enable_custom_image_preferences.jpg?raw=true)
 
 If everything is working properly, you will be able to see your camera stream right under the **Apply Preferences Before Print Start** setting, which will look similar to this:
 

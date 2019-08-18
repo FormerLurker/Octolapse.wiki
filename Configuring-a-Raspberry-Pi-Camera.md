@@ -114,6 +114,18 @@ Be careful to remove any # characters at the beginning of the lines!  It should 
 
 ![octopi.txt with control.htm access enabled.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/octopi.txt_enable_image_preferences.jpg?raw=true)
 
+While you're here, you might want to adjust your camera's resolution and framerate.  Find the **camera_usb_options** section and edit those now.  For example, if you want a 1080P image at 30 frames per second, you would use the following:
+
+```
+camera_usb_options="-r 1920x1080 -f 30"
+```
+
+and the end result will look something like this:
+
+![1080P at 30 FPS](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/image_preferences/raspicam/1080p_30fps.jpg?raw=true)
+
+**Note:  The higher the resolution and framerate, the more bandwidth and CPU power will be used.  Higher frame rates will reduce the image acquisition time (possibly improving quality, especially when using a smart trigger with snap-to-print enabled).  Also, some versions of firefox will have trouble showing a high framerate mjpegstream, but chrome seems to do just fine.  Your mileage may vary, but if you have problems, try lowering your framerate from 30 frames per second to 10 frames per second.
+
 Now we want to save the file and exit nano.  Hold down the ```ctrl``` key and press the letter O (so ctrl+O) to save the file.  Press enter to confirm.  Then press ctrl+Z to exit.
 
 ## Step 5 - Edit the modules file and add the Raspberry Pi camera driver
@@ -204,7 +216,7 @@ If your test has failed, follow [this guide](https://github.com/FormerLurker/Oct
 
 ## Step 7 - Enabling Custom Image Preferences
 
-Find the **Custom Image Preferences** section within the camera profile, and check the **Enabled** check box.  If you see an error like this, follow the [troubleshooting guide here](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting#i-cant-enable-custom-image-preferences)::
+Find the **Custom Image Preferences** section within the camera profile, and check the **Enabled** check box.  If you see an error like this, follow the [troubleshooting guide here](https://github.com/FormerLurker/Octolapse/wiki/Troubleshooting#i-cant-enable-custom-image-preferences):
 
 ![Enable custom image preferences failed.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/camera/enable_custom_image_preferences_failed.jpg?raw=true)
 

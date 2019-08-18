@@ -110,4 +110,7 @@ Mac - Press "Command + Shift + R"
 
 If that doesn't help, please submit an issue [here.](https://github.com/FormerLurker/Octolapse/issues)
 
+# I can't enable custom image preferences
+
+This guide is not complete.  If you have this problem, please create a new issue [here](https://github.com/FormerLurker/Octolapse/issues/new).
 

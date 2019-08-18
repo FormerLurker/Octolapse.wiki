@@ -49,6 +49,8 @@ sudo apt-get update
 ![Update installed applications.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/apt-get_update.jpg?raw=true)
 
 You might be asked to confirm the updates at some point.  If so, press **Y** to confirm.
+
+Next we will upgrade the distribution.  Enter the following command and press the **Enter** key.
 ```
 sudo apt-get dist-upgrade
 ```
@@ -56,6 +58,8 @@ sudo apt-get dist-upgrade
 ![Update your distribution.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/apt-get_dist_upgrade.jpg?raw=true)
 
 You might be asked to confirm the updates at some point.  If so, press **Y** to confirm.
+
+Now reboot your pi for the update to take effect by entering the following command, followed by the **Enter** key:
 
 ```
 sudo reboot
@@ -66,7 +70,7 @@ sudo reboot
 The ```reboot``` command will reboot your pi.  If you are using putty, your session will end with an error.  Wait a few minutes for your pi to reboot, then connect again by following [step 1](#Setting-up-your-Raspberry-Pi-Camera) above.  If you are using putty, you can restart your connection by right clicking over the title bar (it will say PuTTY (inactive) in the title bar) and selecting **restart session**.  You will be prompted to sign in again if your pi has booted completely.
 
 ## Step 4 -  Edit your octopi.txt file 
-Open your octopi.txt file with the nano editor by entering the following command:
+Open your octopi.txt file with the nano editor by entering the following command followed by the **Enter** key:
 
 ```
 sudo nano /boot/octopi.txt
@@ -106,9 +110,7 @@ camera_http_webroot="./www"
 camera_http_options=""
 ```
 
-It should look like this when you are finished:
-
-Be careful to remove any # characters at the beginning of the lines!
+Be careful to remove any # characters at the beginning of the lines!  It should look like this when you are finished:
 
 ![octopi.txt with control.htm access enabled.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/octopi.txt_enable_image_preferences.jpg?raw=true)
 
@@ -118,7 +120,7 @@ Now we want to save the file and exit nano.  Hold down the ```ctrl``` key and pr
 
 Next we will add the Raspberry Pi Camera Driver to your modules file, which will cause it to be loaded at boot.  
 
-Open up your modules file in the nano editor with the following command:
+Open up your modules file in the nano editor with the following command followed by the **Enter** key:
 
 ```
 sudo nano /etc/modules
@@ -126,7 +128,7 @@ sudo nano /etc/modules
 
 ![Open modules file in the nano editor.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/edit_modules.jpg?raw=true)
 
-and press the enter key.  You should see something similar to the following:
+You should see something similar to the following:
 
 ![Contents of the /etc/modules file.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/modules_without_picam_driver.jpg?raw=true)
 
@@ -142,7 +144,7 @@ When you are complete your /etc/modules file should look like this:
 
 Hold down the ```ctrl``` key and press the letter O (so ctrl+O) to save the file.  Press enter to confirm.  Then press ctrl+Z to exit.
 
-Finally, reboot your pi by entering the following command:
+Finally, reboot your pi by entering the following command followed by the **Enter** key:
 
 ```
 sudo reboot
@@ -150,7 +152,7 @@ sudo reboot
 
 ![Reboot your Raspberry Pi.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/putty/reboot.jpg?raw=true)
 
-Press enter to reboot your pi.  You may need to enter your password again if prompted.
+You may need to enter your password again if prompted.  If you are using putty, your session will end with an error.  Wait a few minutes for your pi to reboot, then connect again by following [step 1](#Setting-up-your-Raspberry-Pi-Camera) above.  If you are using putty, you can restart your connection by right clicking over the title bar (it will say PuTTY (inactive) in the title bar) and selecting **restart session**.  You will be prompted to sign in again if your pi has booted completely.
 
 ## Step 6 - OPTIONAL - Add a new camera profile
 

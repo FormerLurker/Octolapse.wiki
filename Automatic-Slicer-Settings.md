@@ -7,7 +7,7 @@ Starting with Octolapse V0.4, slicer settings can be extracted directly from you
 ## Compatible Slicers
 The following slicers currently support Automatic Configuration Settings:
 
-* Cura -[requires simple configuration change within your slicer](#cura-settings-extraction)
+* Cura -[requires simple configuration change within your slicer](#install-the-cura-settings-script)
 * Simplify 3D
 * Slic3r
 * Slic3r PE

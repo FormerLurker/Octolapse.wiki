@@ -31,7 +31,7 @@ IMPORTANT NOTE:  The very first line `#!/bin/sh` is important, and must be inclu
 # Put the arguments sent by Octolapse into variables for easy use
 CAMERA_NAME=$1
 # Set camera to save images to flash memory
-gphoto2 --set-config capturetarget=2
+gphoto2 --set-config capturetarget=1
 ```
 Now we need to save the script.  Press ctrl + o and then Enter to save.  Then press ctrl + x to exit.
 
@@ -50,7 +50,7 @@ IMPORTANT NOTE:  The very first line `#!/bin/sh` is important, and must be inclu
 ```
 #!/bin/sh
 # Camera Capture Script - Leave on Camera, Don't download
-# Requires a camera initialization script with the following command:  gphoto2 --capture-image --set-config capturetarget=2
+# Requires a camera initialization script with the following command:  gphoto2 --capture-image --set-config capturetarget=1
 # Written by: Formerlurker@pm.me
 # Put the arguments sent by Octolapse into variables for easy use
 SNAPSHOT_NUMBER=$1
@@ -92,7 +92,7 @@ Note:  Not all cameras support the 'trigger-snapshot' command unfortunately.  On
 ```
 #!/bin/sh
 # Camera Capture Script - Leave on Camera, Don't download
-# Requires a camera initialization script with the following command:  gphoto2 --capture-image --set-config capturetarget=2
+# Requires a camera initialization script with the following command:  gphoto2 --capture-image --set-config capturetarget=1
 # Written by: Formerlurker@pm.me
 # Put the arguments sent by Octolapse into variables for easy use
 SNAPSHOT_NUMBER=$1

@@ -35,6 +35,23 @@ gphoto2 --set-config capturetarget=1
 ```
 Now we need to save the script.  Press ctrl + o and then Enter to save.  Then press ctrl + x to exit.
 
+#### Note about the capturetarget setting
+The config options vary by camera and by the gphoto2 version.  You can run the following command to see what options for capturetarget are available on your camera:
+```
+gphoto2 --get-config capturetarget
+```
+Here's what my camera reports after running this command:
+```
+Label: Capture Target
+Readonly: 0
+Type: RADIO
+Current: Memory card
+Choice: 0 Internal RAM
+Choice: 1 Memory card
+END
+```
+If your options aren't the same as mine (Memory card = 1) you will have to adjust the initialize-camera-save-to-sd.sh script accordingly.
+
 Now we need to add execute permission to the script with the following command
 ```
 chmod +x initialize-camera-save-to-sd.sh

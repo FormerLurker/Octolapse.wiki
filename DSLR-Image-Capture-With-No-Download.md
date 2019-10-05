@@ -15,6 +15,24 @@ I put my script in /home/pi/scripts by navigating to the following directory:
 ```
 cd /home/pi/scripts
 ```
+
+#### Determine the appropriate capturetarget setting
+The config options vary by camera and by the gphoto2 version.  You can run the following command to see what options for capturetarget are available on your camera:
+```
+gphoto2 --get-config capturetarget
+```
+Here's what my camera reports after running this command:
+```
+Label: Capture Target
+Readonly: 0
+Type: RADIO
+Current: Memory card
+Choice: 0 Internal RAM
+Choice: 1 Memory card
+END
+```
+If your options aren't the same as mine (Memory card = 1) you will have to adjust the initialize-camera-save-to-sd.sh script accordingly.
+
 Next, create a new script file with the nano editor like so:
 ```
 nano initialize-camera-save-to-sd.sh
@@ -31,26 +49,11 @@ IMPORTANT NOTE:  The very first line `#!/bin/sh` is important, and must be inclu
 # Put the arguments sent by Octolapse into variables for easy use
 CAMERA_NAME=$1
 # Set camera to save images to flash memory
+# IMPORTANT:  The capturetarget setting may vary.  Run 'gphoto2 --get-config capturetarget' to determine the appropriate setting
 gphoto2 --set-config capturetarget=1
 ```
+**IMPORTANT NOTE:**  Make **ABSOLUTELY SURE** that you have used the proper capturetarget settings we determined from the previous step.  If this is wrong images will not be saved to your SD or internal memory!
 Now we need to save the script.  Press ctrl + o and then Enter to save.  Then press ctrl + x to exit.
-
-#### Note about the capturetarget setting
-The config options vary by camera and by the gphoto2 version.  You can run the following command to see what options for capturetarget are available on your camera:
-```
-gphoto2 --get-config capturetarget
-```
-Here's what my camera reports after running this command:
-```
-Label: Capture Target
-Readonly: 0
-Type: RADIO
-Current: Memory card
-Choice: 0 Internal RAM
-Choice: 1 Memory card
-END
-```
-If your options aren't the same as mine (Memory card = 1) you will have to adjust the initialize-camera-save-to-sd.sh script accordingly.
 
 Now we need to add execute permission to the script with the following command
 ```

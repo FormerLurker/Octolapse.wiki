@@ -1,3 +1,6 @@
+**_UNDER CONSTRUCTION_**
+This page is still under construction.  Things will change here a lot over the next days and weeks, so be sure to keep checking in!
+
 Have an idea for a cool new octolapse feature?  Are you using a slicer that is not currently supported by Octolapse?  Is your printer not listed in the Make/Model dropdown in the Octolapse printer profile page?  If the answer is yes to any of these questions, you may want to create a feature request.
 
 To best explain your idea, please follow the suggestions below for creating a new feature request.

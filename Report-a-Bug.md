@@ -1,4 +1,5 @@
-**This page is under construction**
+**_UNDER CONSTRUCTION_**
+This page is still under construction.  Things will change here a lot over the next days and weeks, so be sure to keep checking in!
 
 Have you found a bug?  Please note the following very important steps:
 

@@ -7,13 +7,13 @@ Starting with Octolapse V0.4, slicer settings can be extracted directly from you
 ## Compatible Slicers
 The following slicers currently support Automatic Configuration Settings:
 
-* Cura -[requires simple configuration change within your slicer](#install-the-cura-settings-script)
-* Simplify 3D
-* Slic3r
-* Slic3r PE
-* PrusaSlicer
+* **Cura** -[requires simple configuration change within your slicer](#install-the-cura-settings-script)
+* Simplify 3D - Should work out-of-the-box.  
+* Slic3r, Slic3r PE and PrusaSlicer - Will work out-of-the-box in single extruder mode, but **will NOT** yet work in multi-material mode.
 
-**Note:  If you do NOT have one of these slicers, Automatic Configuration will not work.  Use the _Other_ slicer type option instead.**
+If you do NOT have one of these slicers, Automatic Configuration **will not work**.  Use the _Other_ slicer type option instead.
+
+**Important Notes:**  If you have multiple extruders or a multi-material printer, Octolapse may extract settings for the wrong extruder/material when using Cura or Simplify 3D.  This problem is currently being worked on, but will take some time to fix.
 
 ## Enabling Automatic Slicer Configuration
 

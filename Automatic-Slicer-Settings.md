@@ -42,7 +42,7 @@ Unlike the other supported browsers, Cura will not work without some minor adjus
 
 6.  If you are using Cura 4.2 or above, copy the following script:
 
-    [Cura Script for Version 4.2 or Greater](https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/octoprint_octolapse/data/scripts/gcode/cura/settings_output_v4.2.gcode)
+    [Cura Script for Version 4.2 or Greater](https://raw.githubusercontent.com/FormerLurker/Octolapse/devel/octoprint_octolapse/data/scripts/gcode/cura/4.2+/settings_output.gcode)
 
     If you are using Cura 4.1 or below, copy the following script:
 

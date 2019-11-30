@@ -9,7 +9,7 @@ For the most part this problem is usually related to either the start GCode in y
 2.  Set your XYZ mode within Octolapse to 'Absolute' or 'Relative' within the Octolapse printer profile.  If you are SURE that your printer's XYZ axis will always be in either relative or absolute mode, you can set this here without adding G90/G91 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
 
 ## For Extruder (E), choose one of the following options:
-1.  Set your extruder axis mode in your start gcode.  This usually involves adding a M84(Absolute) or M83(Relative) command to the start GCode.  Which code you need depends on your slicer settings.   [_See 'Modifying your start gcode' below for more information._](#modifying-your-start-gcode)
+1.  Set your extruder axis mode in your start gcode.  This usually involves adding a M82(Absolute) or M83(Relative) command to the start GCode.  Which code you need depends on your slicer settings.   [_See 'Modifying your start gcode' below for more information._](#modifying-your-start-gcode)
 2.  Set your E axis mode to 'Absolute' or 'Relative' within the Octolapse printer profile.  If you are SURE that your printer's E axis will always be in either relative or absolute mode, you can set this here without adding M84/M83 to your start gcode.  I don't recommend this option and believe that requiring an explicit gcode to set the mode and adding the proper GCode to the start GCode is a better and safer option.
 
 ### Modifying your start gcode

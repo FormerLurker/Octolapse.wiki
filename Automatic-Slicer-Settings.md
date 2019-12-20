@@ -64,6 +64,8 @@ Unlike the other supported slicers, Cura will not work without some minor adjust
 
     ![Cura script added to Start G-code.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/slicers/cura/start_gcode_cura_script_added.jpg?raw=true)
 
+Note that you can also place the script in the End G-code if you prefer.  Octolapse will search the first and last 1000 lines of gcode for your settings, and will stop searching when it finds all of the required settings.  This means that Octolapse will find your settings a bit faster if they are located within your Start G-code (but not much faster).
+
 8.  Make sure you reslice your gcode file before you print.  Otherwise the settings won't be in there!
 
 ## Notes about the settings script

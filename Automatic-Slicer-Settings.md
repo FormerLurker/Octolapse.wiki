@@ -24,10 +24,13 @@ Edit your printer printer profile, find the **Slicer Type** drop down and select
 
 ![Enabling Automatic Slicer Settings](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/printer/slicer_type/automatic/slicer_type_dropdown_automatic.jpg?raw=true)
 
-If you are using Cura, be sure to follow [install the Cura settings script](#install-the-cura-settings-script).
+If you are using a multi-material printer, make sure to set your default extruder.  If Octolapse doesn't receive a tool change command, it will assume you are using the selected extruder.  This is important for some printers that allow you to select your tool on-the-fly after starting your print.
+![Set the Default Extruder](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/printer/slicer_type/automatic/default_extruder.jpg)
 
-## Install the Cura Settings Script
-Unlike the other supported browsers, Cura will not work without some minor adjustments.  This guide assumes your printer is already correctly configured and that you are running Cura version 3.x up to 4.2.x (Octolapse may work with other versions too).  Follow these steps to add your cura settings to your gcode files so that Octolapse can access them:  
+
+## If you are using Cura follow these steps
+
+Unlike the other supported slicers, Cura will not work without some minor adjustments.  This guide assumes your printer is already correctly configured and that you are running Cura version 3.x up to 4.2.x (Octolapse may work with other versions too).  Follow these steps to add your cura settings to your gcode files so that Octolapse can access them:  
 
 1. Open Cura
 2. Open the **Help** menu and select **About**.

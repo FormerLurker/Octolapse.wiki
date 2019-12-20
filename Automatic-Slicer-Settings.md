@@ -4,16 +4,19 @@ This page is about a feature that is not yet available in any current release.
 
 Starting with Octolapse V0.4, slicer settings can be extracted directly from your gcode file.  This means no more copying your slicer settings into Octolapse before every print!  This is one of my favorite features, especially since it makes it much easier for new users to get Octolapse working quickly.  It also eliminates typos and missing/incorrect settings.
 
+## Important Note about Multi-Material/Multi-Extruder printers
+If you have multiple extruders or a multi-material printer, know that support is beta.  I have only been able to test this on a single setup (Prusa MMU2), and have NEVER tried this on a multi-extruder printer since I do not have access to one.  There could be major issues with settings extraction and stabilization that could cause print failures, or in the worst case, hardware/printer damage.  Please use caution when using Octolapse with a multi-material printer, and report any problems immediately by creating an issue.
+
 ## Compatible Slicers
 The following slicers currently support Automatic Configuration Settings:
 
 * **Cura** -[requires simple configuration change within your slicer](#install-the-cura-settings-script)
 * Simplify 3D - Should work out-of-the-box.  
-* Slic3r, Slic3r PE and PrusaSlicer - Will work out-of-the-box in single extruder mode, but **will NOT** yet work in multi-material mode.
+* Slic3r, Slic3r PE and PrusaSlicer - Will work out-of-the-box.
 
 If you do NOT have one of these slicers, Automatic Configuration **will not work**.  Use the _Other_ slicer type option instead.
 
-**Important Notes:**  If you have multiple extruders or a multi-material printer, Octolapse may extract settings for the wrong extruder/material when using Cura or Simplify 3D.  This problem is currently being worked on, but will take some time to fix.
+**Note about multi-material/multi-extruder printers** - It is possible you will encounter problems when using automatic mode on multi-extruder/multi-material printers.  Please report any issues you find.
 
 ## Enabling Automatic Slicer Configuration
 

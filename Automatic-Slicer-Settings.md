@@ -24,9 +24,16 @@ Edit your printer printer profile, find the **Slicer Type** drop down and select
 
 ![Enabling Automatic Slicer Settings](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/printer/slicer_type/automatic/slicer_type_dropdown_automatic.jpg?raw=true)
 
-If you are using a multi-material printer, make sure to set your default extruder.  If Octolapse doesn't receive a tool change command, it will assume you are using the selected extruder.  This is important for some printers that allow you to select your tool on-the-fly after starting your print.
+If you are using Cura, be sure to follow the additional steps [in this section](https://github.com/FormerLurker/Octolapse/wiki/Automatic-Slicer-Settings/_edit#if-you-are-using-cura-follow-these-steps), else automatic settings **will not work**.  Also, be sure to read the next section if you are using a multi-materal/multi-extruder printer.
+
+## Multi-material/multi-extruder - Set the default extruder
+
+If you are using a multi-material printer, make sure to set your default extruder.  If Octolapse doesn't receive a tool change command, it will assume you are using the default extruder for the entire print.  This is important for printers that support the ```Tx``` and ```T?``` commands, like the Prusa MMU2.
+
 ![Set the Default Extruder](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/settings/profiles/printer/slicer_type/automatic/default_extruder.jpg)
 
+## If you are using Slic3r, Slic3r PE, or Prusa Slicer
+See [this guild](https://github.com/FormerLurker/Octolapse/wiki/V0.4-Slic3r,-Slic3r-PE-and-PrusaSlicer) for enabling verbose gcode output (it is super simple), and get a boost in quality when using the smart layer trigger!
 
 ## If you are using Cura follow these steps
 

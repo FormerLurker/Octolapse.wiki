@@ -11,8 +11,8 @@ If you have multiple extruders or a multi-material printer, know that support is
 The following slicers currently support Automatic Configuration Settings:
 
 * **Cura** -[requires simple configuration change within your slicer](#install-the-cura-settings-script)
-* Simplify 3D - Should work out-of-the-box.  
-* Slic3r, Slic3r PE and PrusaSlicer - Will work out-of-the-box.
+* **Simplify 3D** - Should work out-of-the-box.  
+* **Slic3r, Slic3r PE** and PrusaSlicer - Will work out-of-the-box.
 
 If you do NOT have one of these slicers, Automatic Configuration **will not work**.  Use the _Other_ slicer type option instead.
 

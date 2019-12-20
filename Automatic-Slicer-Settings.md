@@ -44,7 +44,8 @@ Unlike the other supported browsers, Cura will not work without some minor adjus
 ![Machine Settings.](https://github.com/FormerLurker/Octolapse/blob/devel/Extras/Wiki/assets/img/slicers/cura/cura_manage_printer.jpg?raw=true)
 
 6.  If you are using a **multi-material/multi-extruder** printer with cura:
-    read [this brief guide](https://github.com/FormerLurker/Octolapse/wiki/V0.4---Multi-Material-Cura-Settings-Scripts) to determine which script you need to use.
+
+    [Read this brief guide to determine which script you need to use.](https://github.com/FormerLurker/Octolapse/wiki/V0.4---Multi-Material-Cura-Settings-Scripts)
 
     If you are using **Cura 4.2 or above**, copy the following script:
 

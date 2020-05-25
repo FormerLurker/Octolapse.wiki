@@ -16,7 +16,7 @@ If you cannot afford to leave a tip or just don't want to, that is fine too!  Oc
 
 1.  Share your Octolapse videos, and be sure to leave a link and explain that the timelapses were captured with Octolapse and OctoPrint (you will be asked how you made the timelapse, so this will also save you some time answering questions).  This is not necessary, but it is greatly appreciated.
 2.  Subscribe to my [youtube channel](https://youtube.com/c/FormerLurker).
-3.  Post any bugs you find to the [Issues Page][V0.4---Reporting-An-Issue].  I would like to eliminate as many bugs as possible!
+3.  Post any bugs you find to the [Issues Page](V0.4---Reporting-An-Issue).  I would like to eliminate as many bugs as possible!
 4.  Participate in the [OctoPrint Community Forums](https://community.octoprint.org/), and help all the noobs get OctoPrint and Octolapse working and help expand the hobby.  The more people use OctoPrint and Octolapse, the better the software will become!
 5.  If you've created a working and tested printer profile for any printers that aren't in the make/model list, please send it to me!  I want to make it as easy as possible for new users to get their printers configured quickly.
 6.  Help me make this documentation better!  Octolapse has a LOT of documentation, guides, tips, etc., both here in the Wiki and integrated with the Octolapse plugin.  If you find inaccuracies, typos, gaps, or have ideas for improvement, I'd love to hear about them.

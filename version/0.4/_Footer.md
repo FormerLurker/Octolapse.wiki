@@ -10,7 +10,7 @@ If you have a great new guide, see a typo, or have other suggestions for improvi
 
 # Support Octolapse
 
-Consider supporting Octolapse by becoming a [Patron](https://www.patreon.com/bePatron?u=9588101), a [Github Sponsor](https://github.com/sponsors/FormerLurker), or by [sending some coffee/beer money] (https://paypal.me/formerlurker), I would REALLY appreciate it.  Almost all of the donations go towards offsetting the cost of development, which are substantial.  Plus it always makes my day!
+Consider supporting Octolapse by becoming a [Patron](https://www.patreon.com/bePatron?u=9588101), a [Github Sponsor](https://github.com/sponsors/FormerLurker), or by [sending some coffee/beer money](https://paypal.me/formerlurker), I would REALLY appreciate it.  Almost all of the donations go towards offsetting the cost of development, which are substantial.  Plus it always makes my day!
 
 If you cannot afford to leave a tip or just don't want to, that is fine too!  Octolapse is [free and open source](https://raw.githubusercontent.com/FormerLurker/Octolapse/master/LICENSE)<!-- @IGNORE PREVIOUS: link --> after all.  There are other ways you can help ensure that Octolapse continues to be updated and improved:
 

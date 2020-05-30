@@ -21,5 +21,3 @@
 * [**Get Pre-Release Notifications**](V0.4---Get-PreRelease-Notifications)
 * [**Reporting an Issue**](V0.4---Reporting-An-Issue)
 * [**Requesting a Feature**](V0.4---Request-A-New-Feature)
-
-<br/>

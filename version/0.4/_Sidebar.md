@@ -18,6 +18,8 @@
 * [**Enabling Automatic Slicer Settings**](v0.4---Creating-And-Configuring-Your-Printer-Profile)
 * [**Enable Custom Image Preferences**](V0.4---Enabling-Camera-Controls)<br/>
 * [**Configuring a DSLR**](V0.4---Configuring-a-DSLR)
+* [**Configure a DSLR with No Image Download**](V0.4---Configuring-a-DSLR-With-No-Download)
+* [**Configure a DSLR with Deferred Image Download**](V0.4---Configuring-a-DSLR-With-Deferred-Download)
 * [**Get Pre-Release Notifications**](V0.4---Get-PreRelease-Notifications)
 * [**Reporting an Issue**](V0.4---Reporting-An-Issue)
 * [**Requesting a Feature**](V0.4---Request-A-New-Feature)

@@ -13,7 +13,13 @@
 * [**Rendering**](V0.4---Profiles---Rendering)<br/>
 * [**Camera**](V0.4---Profiles---Camera)<br/>
 * [**Logging**](V0.4---Profiles---Logging)<br/>
+## Guides
+* [**Creating and Configuring a Printer Profile**](v0.4---Creating-And-Configuring-Your-Printer-Profile)
+* [**Enabling Automatic Slicer Settings**](v0.4---Creating-And-Configuring-Your-Printer-Profile)
+* [**Enable Custom Image Preferences**](V0.4---Enabling-Camera-Controls)<br/>
+* [**Configuring a DSLR**](V0.4---Configuring-a-DSLR)
+* [**Get Pre-Release Notifications**](V0.4---Get-PreRelease-Notifications)
+* [**Reporting an Issue**](V0.4---Reporting-An-Issue)
+* [**Requesting a Feature**](V0.4---Request-A-New-Feature)
 
-**Tutorials**<br/>
-Coming Soon
 <br/>
